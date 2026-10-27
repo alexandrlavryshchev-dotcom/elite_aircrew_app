@@ -23,7 +23,7 @@
     "topic": "Seguridad",
     "text": "De producirse fuego en la cabina de pasajeros, éste debe ser atacado por:",
     "options": ["Por el TCP más antiguo", "Por el Sobrecargo", "Por el Tripulante de mayores aptitudes", "Por el primer TCP que lo vea"],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "tcp_034",
@@ -35,7 +35,7 @@
       "No pasa nada porque el horno tiene un extintor automático",
       "Decírselo al Sobrecargo para que avise al Comandante"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "tcp_035",
@@ -75,7 +75,7 @@
     "topic": "Seguridad",
     "text": "Según la norma europea, los fuegos de clase C son:",
     "options": ["Combustibles sólidos", "Fuegos con riesgo eléctrico", "Gases inflamables", "Líquidos inflamables"],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_040",
@@ -149,7 +149,7 @@
     "topic": "Seguridad",
     "text": "Tras realizar una evacuación de emergencia y observar que no se ha producido un incendio ni explosión, ¿dónde deberemos permanecer?",
     "options": ["Lejos de los restos del avión", "Cerca de los restos del avión", "Escondidos", "En un lugar con sombra"],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "tcp_047",
@@ -189,7 +189,7 @@
     "topic": "Seguridad",
     "text": "¿Qué longitud, como mínimo, deben tener las señales tierra-aire para ser efectivas?",
     "options": ["Cualquier tamaño es efectivo", "10 m como mínimo", "18 m como mínimo", "Símbolos no inferiores a 2,5 m"],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "tcp_052",
@@ -262,7 +262,7 @@
       "2 destellos cortos, 3 largos, 2 cortos",
       "3 destellos cortos, 2 largos, 1 corto"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "tcp_061",
@@ -328,7 +328,7 @@
     "topic": "Seguridad",
     "text": "El primer factor de supervivencia a considerar en zonas frías es:",
     "options": ["El viento aumenta el frío", "Mantenerse con ropa ajustada al cuerpo", "Restregarse nieve en los miembros congelados", "Beber mucho alcohol"],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "tcp_069",

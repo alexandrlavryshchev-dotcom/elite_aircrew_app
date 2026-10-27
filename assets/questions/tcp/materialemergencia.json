@@ -16,7 +16,7 @@
       "Sujetar por el mango y hablar directamente",
       "Sujetar por el mango y, una vez seleccionado el botón en ON, pulsar el botón 'pulsar para hablar'"
     ],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "tcp_073",
@@ -52,14 +52,14 @@
       "4L en LOW y 6L en HIGH",
       "2L en LOW y 3L en HIGH"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "tcp_076",
     "topic": "Seguridad",
-    "text": "¿Cuántos detectores de humo hay en cada lavabo?",
+    "text": "git¿Cuántos detectores de humo hay en cada lavabo?",
     "options": ["1", "2", "Depende del modelo de avión", "Ninguno"],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "tcp_077",
@@ -119,7 +119,7 @@
       "La apertura desde el exterior desarma la rampa de evacuación",
       "Los equipos de emergencia no deben manipular las puertas sin permiso del comandante"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_082",
@@ -205,14 +205,14 @@
     "topic": "Seguridad",
     "text": "¿Hasta qué altitud de presión de cabina está certificada la PBE AIR LIQUIDE?",
     "options": ["14.000ft", "25.000ft", "20.000ft", "10.000ft"],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "tcp_090",
     "topic": "Seguridad",
     "text": "¿Cuál es la autonomía de las PBE?",
     "options": ["10 minutos al menos", "25 minutos al menos", "15 minutos al menos", "5 minutos al menos"],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "tcp_091",
@@ -322,7 +322,7 @@
     "topic": "Seguridad",
     "text": "¿Hasta qué altitud de cabina está certificada la PBE modelo AVOX SYSTEM?",
     "options": ["25.000ft", "15.000ft", "40.000ft", "30.000ft"],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "tcp_141",
@@ -355,7 +355,7 @@
       "Tanto el hacha como la pata de cabra son herramientas con aislamiento eléctrico",
       "Ni el hacha ni la pata de cabra tienen ningún tipo de aislamiento eléctrico"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "tcp_145",
@@ -391,7 +391,7 @@
       "Adultos y niños mayores de 6 años",
       "Adultos y niños mayores de 12 años"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "tcp_148",
@@ -415,7 +415,7 @@
       "Estudiantes de medicina, estudiantes paramédicos, estudiantes técnicos en emergencias médicas, auxiliares de enfermería, médicos, enfermeros, paramédicos y técnicos en emergencias médicas",
       "Personal del servicio médico de la compañía"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_150",

@@ -4,21 +4,21 @@
     "topic": "Seguridad",
     "text": "¿Cuántos megáfonos debe llevar un avión de 80 asientos de pasajeros?",
     "options": ["4", "3", "2", "1"],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "tcp_002",
     "topic": "Seguridad",
     "text": "¿Cuántos megáfonos debe llevar un avión de 100 asientos de pasajeros?",
     "options": ["4", "3", "2", "1"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "tcp_003",
     "topic": "Seguridad",
     "text": "En caso de 200 asientos o más, una de las dos hachas puede ser sustituida por:",
     "options": ["Un extintor", "Una barra de pata de cabra", "Un botiquín", "Nada, solo es necesario un hacha"],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "tcp_004",
@@ -30,7 +30,7 @@
       "No puede usar ninguno",
       "Dependiendo de la emergencia podrá utilizar el botiquín médico"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "tcp_005",
@@ -92,7 +92,7 @@
       "Los directivos de la Compañía aérea a la que pertenece el avión",
       "Cualquier persona"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "tcp_011",
@@ -111,7 +111,7 @@
       "Posibilidad de realizar un procedimiento de emergencia",
       "Riesgo de turbulencia severa"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_013",
@@ -231,7 +231,7 @@
       "Presión entre 1.800 y 3.000 psi",
       "Presión entre 2.800 y 3.000 psi"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "tcp_023",
@@ -255,7 +255,7 @@
       "Sacándolas de su alojamiento para poder comprobar su iluminación",
       "Comprobar que el testigo se enciende a intervalos inferiores a 10 segundos"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "tcp_025",
@@ -286,7 +286,7 @@
       "Avisar a cockpit y preparar el FAK",
       "Todas las respuestas son correctas"
     ],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "tcp_028",

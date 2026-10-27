@@ -9,7 +9,7 @@
       "Presencia, anclaje y gatillo oíble.",
       "Presencia, anclaje, asa de transporte y gatillo oíble."
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_202",
@@ -28,7 +28,7 @@
     "topic": "Equipos y Emergencias",
     "text": "¿Cuánto dura el extintor del lavabo?",
     "options": ["9 segundos.", "12 segundos.", "15 minutos.", "15 segundos."],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "tcp_204",
@@ -78,14 +78,14 @@
     "topic": "Normativa TCP",
     "text": "¿Cuántos TCP hacen falta para un avión con 103 asientos abajo y 87 arriba?",
     "options": ["3 TCP abajo y 2 arriba.", "2 TCP abajo y 3 arriba.", "4 TCP.", "5 TCP."],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "tcp_209",
     "topic": "Operaciones",
     "text": "¿Cómo deben estar las señales FSB y NS durante repostaje con pax a bordo?",
     "options": ["FSB on NS off.", "FSB off NS off.", "FSB on NS on.", "FSB off NS on."],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "tcp_210",
@@ -104,7 +104,7 @@
     "topic": "Fuego",
     "text": "¿Qué clase de fuego es la clase C?",
     "options": ["Líquidos inflamables.", "Sólido.", "Eléctrico.", "Gases."],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "tcp_212",
@@ -228,7 +228,7 @@
     "topic": "Supervivencia",
     "text": "¿Cómo evitamos mareo en supervivencia?",
     "options": ["Bolsas.", "Pastillas.", "Comiendo todo.", "Bebiendo líquidos."],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "tcp_224",
@@ -278,7 +278,7 @@
       "Cambiar de asiento.",
       "Entrelazar manos detrás de la cabeza."
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "tcp_229",
@@ -338,7 +338,7 @@
       "2 en cada piso.",
       "3 TCP."
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "tcp_234",
@@ -350,7 +350,7 @@
       "DEPA con escolta.",
       "INAD con escolta."
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "tcp_235",
@@ -381,7 +381,7 @@
     "topic": "Fuego",
     "text": "TCP necesarios para fuego a bordo:",
     "options": ["4 TCP.", "2 TCP.", "3 TCP.", "2 TCP y 1 SC."],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "tcp_238",
@@ -424,7 +424,7 @@
     "topic": "Emergencias",
     "text": "¿Cuándo ocurren emergencias previstas?",
     "options": ["Despegue/aterrizaje.", "Descenso.", "Cualquier momento.", "Solo en tierra."],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "tcp_242",
@@ -512,6 +512,6 @@
     "topic": "Fuego",
     "text": "El segundo TCP en un fuego se convierte en:",
     "options": ["Back up.", "Fire fighter.", "Vigilante.", "Comunicador."],
-    "correctIndex": 0
+    "correctIndex": 3
   }
 ]
