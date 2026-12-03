@@ -81,7 +81,7 @@
     "topic": "Examen 1",
     "text": "¿Qué se define como “tiempo de vuelo” en el Convenio de Tokio referente al comandante?",
     "options": ["Al tiempo que transcurre desde el despegue hasta el aterrizaje", "Al tiempo que transcurre desde el cierre hasta la apertura de puertas", "Al tiempo que transcurre desde que se presenta en el aeropuerto hasta que lo abandona", "Al tiempo que transcurre desde el inicio del embarque hasta el final del desembarque del pasaje"],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_13",
@@ -95,7 +95,7 @@
     "topic": "Examen 1",
     "text": "¿Qué documentación de carácter personal debe llevar consigo un TCP?",
     "options": ["Tarjeta de compañía, pasaporte, visados exigidos y certificado internacional de vacunación", "DNI (o carné de conducir), pasaporte, visados exigidos y certificado internacional de vacunación", "Tarjeta de compañía, pasaporte, licencia de TCP y certificado internacional de vacunación exigido", "Tarjeta de compañía, tarjeta de la Seguridad Social, pasaporte, visados exigidos y licencia de TCP"],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "examen_15",
@@ -193,14 +193,14 @@
     "topic": "Examen 1",
     "text": "En el tratamiento de la hiperventilación sería correcto:",
     "options": ["Administrar oxígeno y controlar el ritmo cardiaco", "Poner una bolsa sobre la boca y nariz del pasajero, haciéndole reinhalar su propio CO2 y controlar el ritmo respiratorio", "Hasta que no se ponga cianótico, el cuerpo lo compensa", "Colocar tumbado, tranquilizar y poner oxígeno"],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_29",
     "topic": "Examen 1",
     "text": "Cómo podremos evitar el mareo de los pasajeros en determinadas situaciones límite:",
     "options": ["Colocando una bolsa anti mareo", "Tumbándolos y elevando las piernas", "Dándoles agua", "Administrando pastillas anti mareo"],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "examen_30",
@@ -228,14 +228,14 @@
     "topic": "Examen 1",
     "text": "El oxígeno de primeros auxilios en un avión:",
     "options": ["Está contenido en las PSU", "Se encuentra en una botella individual que trasladan los TCPs cuando es necesario", "Está bajo los asientos y se saca en las emergencias", "Hay que solicitarlo a la compañía antes de embarcar"],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_34",
     "topic": "Examen 1",
     "text": "La hipoxia, en general, se soluciona:",
     "options": ["Bajando la altitud", "Subiendo la altitud", "Efectuando reposo", "Recibiendo oxígeno"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_35",
@@ -284,7 +284,7 @@
     "topic": "Examen 1",
     "text": "¿Qué significa la clave alfabética X?",
     "options": ["Venenoso", "Corrosivo", "Comburente", "Irritante"],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen_42",
@@ -326,7 +326,7 @@
     "topic": "Examen 1",
     "text": "¿Cuál es el número mínimo de extintores portátiles que ha de llevar una aeronave configurada con 101 asientos de pasajeros?",
     "options": ["1", "2", "3", "4"],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_48",

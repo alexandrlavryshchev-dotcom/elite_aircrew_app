@@ -2,351 +2,584 @@
   {
     "id": "examen3_1",
     "topic": "Examen 3",
-    "text": "Se requerirá tripulación de cabina de pasajeros siempre que se opere una aeronave y esté configurada de la siguiente manera:",
-    "options": ["Para llevar pasajeros únicamente.", "Para el transporte de un mínimo de 50 pasajeros.", "Certificada para transportar más de 19 pasajeros.", "Cuando sea mixta, pasajeros y carga."],
-    "correctIndex": 2
+    "text": "Si la válvula out-flow se cierra:",
+    "options": [
+      "La presión de cabina disminuye.",
+      "No existe dicha válvula.",
+      "La válvula out-flow no regula las presiones.",
+      "La presión de cabina aumenta."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen3_2",
     "topic": "Examen 3",
-    "text": "¿A qué altitud de presión de cabina se presentan las mascarillas automáticamente?",
-    "options": ["A los 25.000 pies.", "A los 10.000 pies.", "A los 14.000 pies.", "Cuando la active el comandante."],
-    "correctIndex": 2
+    "text": "En el ala de una aeronave llamamos borde de salida a:",
+    "options": [
+      "El final del perfil del ala.",
+      "La línea del perfil del ala que sale a continuación del borde de ataque.",
+      "El comienzo del perfil del ala.",
+      "Donde termina el extrados."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_3",
     "topic": "Examen 3",
-    "text": "¿Dónde se encuentran los spoilers?",
-    "options": ["En el intradós del ala.", "En el extradós del ala.", "En el borde de ataque.", "Las respuestas a y c son correctas"],
+    "text": "Las superficies de control primarias con las que un piloto mantiene el control de una aeronave son:",
+    "options": [
+      "Timón de profundidad, alerones, timón de dirección, flaps y slats.",
+      "Timón de profundidad, alerones y timón de dirección.",
+      "Flaps y slats.",
+      "Flaps, slats y spoiler."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen3_4",
     "topic": "Examen 3",
-    "text": "Las cuatro fuerzas que intervienen en un avión son:",
-    "options": ["Empuje, intensidad, gravedad y resistencia.", "Empuje, sustentación, gravedad y resistencia.", "Peso, resistencia, aerodinámica y sustentación.", "Peso, resistencia, sustentación y empuje."],
-    "correctIndex": 3
+    "text": "Un motor turbofan de doble flujo:",
+    "options": [
+      "Tiene mayor empuje.",
+      "Hace más ruido.",
+      "Es más silencioso.",
+      "Tiene menor empuje."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_5",
     "topic": "Examen 3",
-    "text": "Si un pasajero en vuelo está indispuesto (vómitos, diarrea y dolor abdominal). pensaremos que está padeciendo de:",
-    "options": ["gastroenteritis", "infarto de miocardio", "diabetes", "Todas las respuestas son falsas"],
-    "correctIndex": 0
+    "text": "El meridiano tomado como referencia es:",
+    "options": [
+      "El meridiano de Cáncer.",
+      "El meridiano de Greenwich.",
+      "El trópico de Cáncer.",
+      "El meridiano de Heimlich."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_6",
     "topic": "Examen 3",
-    "text": "En un avión ¿A qué nos referimos con la envergadura?",
-    "options": ["A la distancia medida entre una punta de un ala y la punta del otro ala", "A la distancia entre el morro del avión y la cola del mismo", "A la superficie o área de las alas, incluyendo la parte del ala que puede estar cubierta por el fuselaje o góndolas de los motores", "A la distancia entre la superficie en la cual se apoya la aeronave y su parte más alejada de dicha superficie."],
-    "correctIndex": 0
+    "text": "Según los polos geográficos, el Polo Norte es aquel desde el cual:",
+    "options": [
+      "En donde terminan todos los paralelos.",
+      "Veríamos girar a la Tierra en el mismo sentido que las agujas del reloj.",
+      "Veríamos girar a la Tierra en sentido opuesto a las agujas del reloj.",
+      "Se termina la Tierra por el Norte."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_7",
     "topic": "Examen 3",
-    "text": "Con respecto al P.A. de un avión, podemos decir que:",
-    "options": ["Es un sistema de comunicación a los pasajeros, que debe funcionar independientemente del sistema de interfono.", "Debe ser de fácil acceso, para su utilización inmediata desde cada puesto de los TCP.", "Ser audible e inteligible en todos los asientos para pasajeros, aseos y asientos y puestos de trabajo de la tripulación.", "Todas las respuestas con correctas."],
+    "text": "¿Qué diferencia horaria existe entre 2 puntos separados 25º de latitud?",
+    "options": [
+      "1 hora.",
+      "Depende que sean norte o sur.",
+      "2 horas.",
+      "Es la misma hora."
+    ],
     "correctIndex": 3
   },
   {
     "id": "examen3_8",
     "topic": "Examen 3",
-    "text": "Con respecto a la LINTERNA DE EMERGENCIA (EFL), su chequeo es el siguiente:",
-    "options": ["Ubicación correcta", "Linterna precintada.", "Indicador luz roja parpadeante, con una frecuencia entre 6 y 10 segundos.", "Todas son correctas."],
-    "correctIndex": 3
+    "text": "En aeronáutica, hablando de altitud y altura, hemos de saber que:",
+    "options": [
+      "En aeronáutica solo se utiliza la palabra altitud de vuelo.",
+      "Que la altitud se refiere a la distancia desde el nivel del mar y la altura desde la superficie terrestre.",
+      "Que la altitud se refiere a la distancia desde la superficie terrestre y la altura desde el nivel del mar."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_9",
     "topic": "Examen 3",
-    "text": "La botella portátil de O2 de primeros auxilios, se chequea de la siguiente manera:",
-    "options": ["Ubicación correcta y comprobar que hay mascarillas.", "Comprobar que la aguja del manómetro no está por debajo de 1.500 psi.", "Las respuestas a) y b) son correctas.", "Todas las respuestas son falsas."],
-    "correctIndex": 2
+    "text": "¿Qué es una nube?",
+    "options": [
+      "Una cosa blanca que flota en la atmósfera formada de agua.",
+      "Una condensación del vapor de agua en una masa de aire."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_10",
     "topic": "Examen 3",
-    "text": "En cockpit, existe un equipo de suministro de oxígeno para la tripulación de vuelo. Su nombre es QUICK DONNING MASK. Con respecto a su chequeo señalar lo siguiente:",
-    "options": ["Lo chequea la tripulación de vuelo.", "Lo chequean los TCP, teniendo en cuenta que todas las posiciones (100%, NORMAL, EMERGENCY), funcionan correctamente.", "No requiere chequeo previo por parte de ningún miembro de la tripulación.", "No existe dicho sistema de oxígeno en cockpit."],
-    "correctIndex": 0
+    "text": "Cuando las presiones tienen forma más o menos elíptica y ésta aumenta desde fuera hacia el centro se llama:",
+    "options": [
+      "Ciclón.",
+      "Tornado.",
+      "Anticiclón.",
+      "Borrasca."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_11",
     "topic": "Examen 3",
-    "text": "El sistema de asegurado de un TCP, situado en cada uno de los trasportines, debe estar equipado con:",
-    "options": ["Un cinturón de seguridad con arneses para cada asiento. Se chequea abrochando y desabrochando el cinturón para comprobar su correcto funcionamiento, y pegando un tirón fuerte de los arneses para comprobar su sujeción.", "Únicamente con un cinturón de seguridad. No se chequea antes del vuelo.", "Un cinturón de seguridad con arneses para cada asiento. No se chequea por parte de los TCP. Lo hace el equipo de mantenimiento en cada escala.", "Todas las respuestas son verdaderas."],
-    "correctIndex": 0
+    "text": "El origen de la CEAC está en:",
+    "options": [
+      "La conferencia de La Haya.",
+      "El convenio de Chicago.",
+      "El convenio de Estrasburgo.",
+      "La conferencia de París."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen3_12",
     "topic": "Examen 3",
-    "text": "Una compañía aérea, no operará un avión con una configuración máxima aprobada de más de 60 asientos, si no está equipada con megáfonos portátiles.",
-    "options": ["Es correcto. Especificando que entre 60 y 99 asientos, debe haber 1 megáfono.", "Es correcto. Especificando que entre 61 y 120 asientos debe haber 1 megáfono.", "Es correcto. Especificando que entre 61 y 99 asientos debe haber 1 megáfono, y de 100 asientos en adelante, 2 megáfonos.", "Todas las respuestas son verdaderas."],
-    "correctIndex": 2
+    "text": "Para que una compañía pueda nombrar a un TCP como Sobrecargo, la normativa europea requiere:",
+    "options": [
+      "Que la tripulación de cabina esté formada por más de un miembro, que tenga como mínimo 1 año de experiencia como tripulante operativo y que tenga una licencia tipo I.",
+      "Que la tripulación esté formada por más de un miembro y que tenga experiencia como mínimo de un año como tripulante.",
+      "Que tenga 3 años de experiencia como mínimo como tripulante operativo y que haya superado el curso correspondiente.",
+      "Que la tripulación de cabina esté formada por más de un miembro, que tenga como mínimo 1 año de experiencia como tripulante operativo y que haya superado el curso correspondiente."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen3_13",
     "topic": "Examen 3",
-    "text": "Cuando hablamos de SEGURIDAD en las operaciones aéreas, en España hay que señalar la existencia de los siguientes programas:",
-    "options": ["Programa Nacional de Seguridad (PNS).", "Programa Nacional de Calidad (PNC)", "Programa Nacional de Formación (PNF)", "Todas son ciertas."],
-    "correctIndex": 3
+    "text": "La Comisión de Investigación de Accidentes e Incidentes de Aviación Civil española es:",
+    "options": [
+      "CIAIAC.",
+      "SENASA.",
+      "OACI.",
+      "CEANITA."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_14",
     "topic": "Examen 3",
-    "text": "El Jet-lag aparece cuando:",
-    "options": ["Se cruzan más de 4 husos horarios de manera rápida", "El vuelo discurre a lo largo de la noche", "El Jet-lag aparece siempre", "Cuando tienes un vuelo de más de 3 horas"],
-    "correctIndex": 0
+    "text": "La validez máxima del reconocimiento médico para un TCP de 35 años, será de:",
+    "options": [
+      "2 años.",
+      "5 años.",
+      "5 meses.",
+      "10 años."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_15",
     "topic": "Examen 3",
-    "text": "Las nubes que asociamos a las tormentas son:",
-    "options": ["Cumulonimbos", "Estratocúmulos.", "Nimbo estratos.", "Cirros."],
-    "correctIndex": 0
+    "text": "Ningún miembro de la tripulación deberá consumir alcohol:",
+    "options": [
+      "Nunca.",
+      "Desde 8 horas antes de realizar el vuelo y durante el mismo."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_16",
     "topic": "Examen 3",
-    "text": "¿Qué mide el altímetro?",
-    "options": ["Indica la presión exterior.", "Indica la temperatura exterior.", "Indica la velocidad del avión con respecto al suelo.", "Indica en pies la altitud a la que está volando el avión."],
-    "correctIndex": 3
+    "text": "En una despresurización rápida, la secuencia de actuación del TCP ha de ser:",
+    "options": [
+      "Coger la primera máscara de oxígeno disponible, sentarse y asegurarse y una vez nivelado asistir al pasaje.",
+      "Sentarse y asegurarse, colocarse la máscara de oxígeno y asistir al pasaje.",
+      "Asistir al pasaje, colocarse la máscara de oxígeno y sentarse y asegurarse."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_17",
     "topic": "Examen 3",
-    "text": "¿A qué hace referencia el número de Mach?",
-    "options": ["Equivale a la velocidad del sonido", "Relaciona la velocidad del avión con la del sonido", "Sólo se utiliza en despegues y aterrizajes", "A la velocidad máxima en crucero"],
-    "correctIndex": 1
+    "text": "¿Qué han de comprobar los TCPs durante los chequeos previos al vuelo?",
+    "options": [
+      "El normal funcionamiento de los dispositivos de oxígeno de emergencia.",
+      "Que llevan su identificación en lugar visible.",
+      "La iluminación y el material de emergencia."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_18",
     "topic": "Examen 3",
-    "text": "¿Cuál es la fecha de caducidad de licencia de TCP?",
-    "options": ["La licencia de TCP no tiene fecha de caducidad, sin embargo, dejará de ser válida en el momento que el/la TCP no haya ejercido las atribuciones correspondientes durante los 60 meses anteriores en al menos un tipo de aeronave.", "La respuesta a) es correcta añadiendo que está supeditada a la caducidad del Certificado Médico Aeronáutico.", "El certificado de TCP caduca a los 3 meses", "No caduca nunca"],
+    "text": "¿En qué momento se asignan las posiciones que ocuparan los TCPs durante el vuelo?",
+    "options": [
+      "En el briefing.",
+      "En el debriefing."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen3_19",
     "topic": "Examen 3",
-    "text": "La maniobra de Valsalva estaría indicada su aplicación en:",
-    "options": ["Durante el descenso de la aeronave para equilibrar las presiones entre el oído medio y el ambiente.", "Durante el ascenso de la aeronave, para buscar el desequilibrio de presiones entre ambos oídos.", "No está recomendado realizarla en ninguna fase del vuelo.", "Durante el rodaje, para evitar un posible ataque de ansiedad."],
-    "correctIndex": 0
+    "text": "¿Cómo debe un TCP comprobar de forma correcta el material de emergencia asigando?",
+    "options": [
+      "De memoria, agilizando así la comprobación para no perder tiempo.",
+      "Con la lista de chequeo de material de emergencia en mano.",
+      "Siempre entre dos, por si uno se equivoca, y con la lista de chequeo de material de emergencia."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_20",
     "topic": "Examen 3",
-    "text": "¿Dónde se ponen las manos en una maniobra RCP?",
-    "options": ["En el centro del tórax", "En la zona interescapular.", "En la espalda del paciente, buscando siempre el inicio de la escápula.", "Todas son verdaderas."],
+    "text": "¿Quién es la persona que ordena el cierre de puertas antes de la puesta en marcha?",
+    "options": [
+      "El comandante dará la autorización para el cierre y el sobrecargo dará la orden a los TCPs por el PA.",
+      "El sobrecargo por PA.",
+      "El comandante por PA."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen3_21",
     "topic": "Examen 3",
-    "text": "Si estamos ante un pasajero que está sufriendo un ataque epiléptico:",
-    "options": ["Intentaremos reducirlo, para evitar sembrar el pánico entre el resto de los pasajeros.", "Le aflojaremos la ropa y evitaremos que se lesione durante el tiempo que se estén produciendo las convulsiones entre otras medidas de seguridad.", "Entre todos los TCP intentaremos sujetar sus extremidades inferiores, dejando los brazos libres para que los pueda mover.", "Se debe sujetar al pasajero entre todos los TCP, facilitándole toallas para que no se golpee la cabeza contra cualquier elemento del avión"],
+    "text": "¿Cuándo harán uso de los cinturones de seguridad los miembros de la tripulación?",
+    "options": [
+      "Siempre que se encienda la señal de cinturones se seguridad.",
+      "Durante el despegue y el aterrizaje y siempre que lo considere oportuno el comandante en beneficio de la seguridad.",
+      "Durante el despegue y el aterrizaje únicamente."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen3_22",
     "topic": "Examen 3",
-    "text": "En cuál de los siguientes podríamos utilizar líquidos para enfriar un fuego eléctrico:",
-    "options": ["En caso de fuego en una batería de litio.", "Fuego en un rack.", "Fuego en un horno.", "Fuego en el panel de circuits breakers."],
+    "text": "¿Las operaciones son consideradas como fase crítica por debajo de cuantos pies?",
+    "options": [
+      "10.000ft.",
+      "15.000ft.",
+      "8.000ft.",
+      "18.000ft."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen3_23",
     "topic": "Examen 3",
-    "text": "En caso de fuego en un pasajero:",
-    "options": ["Aplicaremos una descarga efectiva de BCF, evitando únicamente enfocar la misma hacia la cara del pasajero.", "Aplicaremos agua o cualquier líquido no ignífugo por encima del pasajero. Posteriormente le facilitaremos mantas para secarse.", "Aplicaremos una descarga de BCF desde la parte superior de su cabeza, ya que su contenido por pesar más que el aire baja sofocando el fuego a lo largo del cuerpo del pasajero.", "Impediremos que corra y se mueva por la cabina y le apagaremos el fuego con mantas y abrigos"],
+    "text": "¿Cada cuánto tiempo hay que realizar un chequeo de los lavabos?",
+    "options": [
+      "Cada 35 minutos.",
+      "Cada 25 minutos.",
+      "Un par de veces en la noche.",
+      "Cada 15 minutos."
+    ],
     "correctIndex": 3
   },
   {
     "id": "examen3_24",
     "topic": "Examen 3",
-    "text": "Quién será el responsable de atacar e informar de un fuego a bordo:",
-    "options": ["El TCP que lo vea en primer lugar.", "El TCP más veterano, porque tiene más experiencia en el uso de extintores.", "El sobrecargo ataca siempre el fuego, el TCP más cercano informa a cockpit de la situación.", "Es indiferente. Se puede pedir ayuda a los pasajeros más cercanos."],
+    "text": "Ante un pasajero a bordo que provoca disturbios y que está bajo los efectos del alcohol, un TCP debe:",
+    "options": [
+      "Tener una actitud firme advirtiéndole la necesidad de controlarse.",
+      "Lo mejor es ignorarlo y no servirle más alcohol.",
+      "Decírselo inmediatamente al sobrecargo para que él decida."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen3_25",
     "topic": "Examen 3",
-    "text": "Si en una situación de supervivencia necesitamos pedir ayuda, utilizaremos el símbolo:",
-    "options": ["X", "V", "TT", "Y"],
-    "correctIndex": 0
+    "text": "Las botellas de oxígeno portátiles:",
+    "options": [
+      "Deben permitir la administración de oxígeno a 3 L/m (LOW) y a 5 L/m (HI)",
+      "Deben contener 2500 PSI mínimo.",
+      "Deben permitir la administración de oxígeno a 2 L/m (LOW) y a 4 L/m (HI)."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_26",
     "topic": "Examen 3",
-    "text": "¿Cómo se denomina el ángulo formado por la dirección del eje longitudinal del avión y la dirección de su desplazamiento real sobre el terreno por causa del viento?",
-    "options": ["Opción 1", "Ángulo de Mach.", "Trayectoria", "Rumbo", "Deriva"],
-    "correctIndex": 4
+    "text": "¿A qué operación asociarían las siglas PSP?",
+    "options": [
+      "Pasajeros seleccionados para ayudar durante una evacuación.",
+      "Contenedor del oxígeno de emergencia.",
+      "Revisión del sistema contraincendios.",
+      "Revisión del sistema eléctrico."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_27",
     "topic": "Examen 3",
-    "text": "La OACI elaboró un documento que sirve de orientación a la hora de afrontar posibles incidentes relacionados con el transporte de MMPP por vía aérea. Este documento es:",
-    "options": ["Todas las respuestas son falsas.", "DOC 9284-AN/905", "DOC1749/84", "RD 1749/84"],
-    "correctIndex": 1
+    "text": "¿Cuál es la causa principal de la TVP, conocida también como síndrome de la clase turista?",
+    "options": [
+      "Haber buceado antes de tomar un vuelo.",
+      "Alteraciones producidas en el oído interno.",
+      "El enlentecimiento del vaciado gástrico por la presencia de gases.",
+      "El enlentecimiento de la circulación en las piernas, produciéndose una trombosis."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen3_28",
     "topic": "Examen 3",
-    "text": "De acuerdo con la clasificación europea, ¿de qué clase es un fuego cuyo combustible sea madera?",
-    "options": ["D", "C", "B", "A"],
-    "correctIndex": 3
+    "text": "La barosinusitis o aerosinusitis consiste en:",
+    "options": [
+      "Dolor en los senos o mamas por diferencia de presión.",
+      "Dolor en los senos paranasales en pasajeros con sinusitis.",
+      "Dolor de oídos por diferencia de presión.",
+      "Dolor de oídos en pasajeros con otitis."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_29",
     "topic": "Examen 3",
-    "text": "El servicio de control de tránsito aéreo, se compone a su vez de tres servicios operativos concretos. ¿Cuáles son?",
-    "options": ["Servicio de control, servicio de información de vuelo, servicio de alerta.", "Servicio de control, servicio de información de vuelo, servicio de alerta, servicio de rescate.", "Servicio de control, servicio de alerta, servicio de rescate.", "Servicio de control, servicio de información de vuelo, servicio de rescate."],
+    "text": "Ante una persona que presenta quemaduras por frío, nuestra actuación será:",
+    "options": [
+      "Lavar con agua templada, colocar gasa y envolver en tela/manta.",
+      "Poner pomadas antibióticas para evitar infecciones.",
+      "Calcular la superficie quemada y comunicarlo rápidamente.",
+      "Quitar rápidamente todas las ropas y vendar la zona."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen3_30",
     "topic": "Examen 3",
-    "text": "El principio de Responsabilidad Objetiva:",
-    "options": ["Surge en la norma española, concretamente en la LNA, en la que se explica que la razón de indemnizar tiene su base objetiva en el propio accidente o daño.", "Aparece por primera vez en el Convenio de Varsovia a la hora de delimitar la responsabilidad del transportista en el caso de accidente aéreo.", "Surge como adaptación de la LPPNA española a la hora de ratificar el Convenio de París de 1952, y explica que la responsabilidad de un accidente es objetiva en tanto y cuanto no existe un sujeto único responsable del accidente.", "La legislación española no contempla dicho término o principio."],
-    "correctIndex": 1
+    "text": "Para cubrir necesidades hídricas de los pasajeros, teniendo en cuenta la sequedad del ambiente y el agua que se pierde en vuelo, la cantidad de ésta a bordo, para vuelos de 3 horas ha de ser como mínimo de:",
+    "options": [
+      "1,5 litros/pasajero.",
+      "3 litros/pasajero.",
+      "2 litros/pasajero.",
+      "5 litros/pasajero"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_31",
     "topic": "Examen 3",
-    "text": "Con respecto al Procedimiento General de Fuegos:",
-    "options": ["Especifica que en caso de que no exista la absoluta certeza del origen del fuego, de su total extinción del fuego y del normal funcionamiento de los sistemas del avión se deberá aterrizar en el aeropuerto más próximo.", "Especifica que todos los TCP deberán inmediatamente abandonar las labores que estén realizando, y colaborar en la extinción del fuego.", "Especifica que se deben desconectar C/B de la zona del fuego e interruptores eléctricos, así como retirar las botellas de oxígeno próximas a la zona del fuego.", "Todas son correctas"],
-    "correctIndex": 3
+    "text": "El esternón se encuentra en:",
+    "options": [
+      "La columna.",
+      "El tórax.",
+      "La pierna.",
+      "El antebrazo."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_32",
     "topic": "Examen 3",
-    "text": "Cuando chequeamos el SMOKE HOOD, hay que tener en cuenta:",
-    "options": ["Su correcta ubicación.", "Caja precintada.", "Manómetro con aguja en zona roja.", "A y B son correctas"],
-    "correctIndex": 3
+    "text": "Cuando en una hemorragia la sangre procede de la nariz, hablamos de:",
+    "options": [
+      "Epistaxis.",
+      "Metrorragia.",
+      "Otorragia.",
+      "Hematemesis."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_33",
     "topic": "Examen 3",
-    "text": "¿Cuál es la actuación correcta durante un chequeo prevuelo de un extintor de Halon 1211?",
-    "options": ["Presencia, sujeción, precinto.", "Presencia, sujeción, precinto y D-ring colocados e intactos y manómetro con aguja en 1.500 psi.", "Presencia, sujeción, precinto y D-ring, colocados e intactos, manómetro con aguja entre 1200 y 1500 psi dependiendo del modelo.", "Presencia, sujeción, precinto y D-ring colocados e intactos y manómetro con aguja en arco verde."],
-    "correctIndex": 3
+    "text": "Un pasajero tiene dificultad respiratoria y no sabemos su origen:",
+    "options": [
+      "Sentado le aflojamos las ropas, le ponemos oxígeno y le vigilamos.",
+      "Le tumbamos rápidamente para evitar una lipotimia.",
+      "Le tomamos el pulso, observamos su coloración y nos sentamos a su lado.",
+      "Le tomamos la tensión, le ponemos en PLS y le vigilamos."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_34",
     "topic": "Examen 3",
-    "text": "Si utilizamos un extintor de BCF para apagar un fuego, ¿qué precauciones debemos tener después?",
-    "options": ["En caso de fuego no eléctrico, podríamos enfriar los rescoldos echando todo el hielo posible que tuviésemos en caso de no disponer de líquidos acuosos.", "En caso de fuego eléctrico, debemos enfriar los rescoldos rociándolos con agua.", "Abrir compartimentos, levantar revestimientos y echar cualquier líquido para eliminar un posible foco incandescente oculto.", "El extintor tipo BCF está prohibido en aeronaves en vuelo por su efecto perjudicial para la capa de ozono"],
+    "text": "¿Qué tipo de hipoxia es, de darse, la más habitual en vuelo?",
+    "options": [
+      "Anémica.",
+      "Histotóxica.",
+      "Hipoxica."
+    ],
     "correctIndex": 2
   },
   {
     "id": "examen3_35",
     "topic": "Examen 3",
-    "text": "Con respecto a la radiobaliza tipo KANNAD, señala la respuesta correcta:",
-    "options": ["Emite en frecuencia continua, 121.5MHz para uso civil, y 243.0MHz militar.", "Emite una tercera frecuencia, 406.0MHZ, pero en este caso, se trata de una frecuencia discontinua.", "La duración de la radiobaliza es de 48 horas emitiendo en frecuencia continua, y de 24 horas emitiendo en frecuencia discontinua", "Todas son correctas"],
-    "correctIndex": 3
+    "text": "Respecto del corazón, se llama vena a:",
+    "options": [
+      "Los vasos sanguíneos que entran en el corazón.",
+      "Los vasos sanguíneos que salen del corazón.",
+      "Los vasos sanguíneos que van hacia la cabeza.",
+      "Los vasos sanguíneos que van hacia los pulmones."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_36",
     "topic": "Examen 3",
-    "text": "¿Cuál de las siguientes características NO corresponde a un extintor de BCF o Halón?",
-    "options": ["Tiene una duración de 8 a 10 segundos", "Es más pesado que el aire", "Enfría los rescoldos", "Recomendado en fuegos eléctricos"],
+    "text": "El ICTUS o ACVA trombotico:",
+    "options": [
+      "Es una complicación de la diabetes.",
+      "Va acompañado siempre de hemorragia.",
+      "Es el resultado de una embolia o trombosis cerebral.",
+      "No suele tener importancia y es pasajera."
+    ],
     "correctIndex": 2
   },
   {
     "id": "examen3_37",
     "topic": "Examen 3",
-    "text": "En el caso de un fuego dentro del baño, y una vez comprobada que la puerta está fría, cuál de las siguientes acciones es correcta?",
-    "options": ["Comprobar condiciones en el interior del baño.", "Si se observa humo, buscar el origen del mismo y al encontrar llamas atacar a la base de las mismas. Si el fuego no es eléctrico, enfriar la zona con líquidos acuosos.", "Vigilancia permanente.", "Son todas correctas"],
-    "correctIndex": 3
+    "text": "Según su nivel de riesgo, el color de las etiquetas de clase 2 es:",
+    "options": [
+      "Verde, blanco y naranja.",
+      "Rojo, azul y blanco.",
+      "Rojo, verde y blanco.",
+      "Blanco, amarillo y rojo."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_38",
     "topic": "Examen 3",
-    "text": "En una despresurización a 50.000 ft de altura, contamos con un TUC de:",
-    "options": ["6-10 minutos", "3-5 minutos", "6-8 segundos", "15-20 segundos"],
-    "correctIndex": 2
+    "text": "Las mercancías peligrosas se dividen en:",
+    "options": [
+      "Clases y divisiones.",
+      "Tipos o subtipos.",
+      "Clases y grupos.",
+      "Mas o menos peligrosas."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_39",
     "topic": "Examen 3",
-    "text": "¿Dónde se sitúa la ozonosfera?",
-    "options": ["La troposfera", "La estratosfera.", "La termosfera.", "La ionosfera"],
+    "text": "La IT máxima que puede tener un bulto es de:",
+    "options": [
+      "1000.",
+      "10.",
+      "100.",
+      "1."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen3_40",
     "topic": "Examen 3",
-    "text": "Si se activa la alarma indicadora de humo en el lavabo con la puerta del lavabo cerrada, ésta nos estará indicando que:",
-    "options": ["Hay condición de humo en el lavabo", "Hay condición de fuego en el lavabo", "No nos indica nada si la puerta está fría", "Hay más de una persona metida en el baño"],
-    "correctIndex": 0
+    "text": "¿Qué símbolo utilizan las etiquetas de una mercancía que puede emitir radioactividad?",
+    "options": [
+      "Llama.",
+      "Calavera.",
+      "Tubo de ensayo goteando.",
+      "Turbina."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen3_41",
     "topic": "Examen 3",
-    "text": "¿Qué nombre reciben las máscaras de colocación rápidas para los pilotos ubicadas en cockpit?",
-    "options": ["MCR", "QDM", "PSE", "APU"],
-    "correctIndex": 1
+    "text": "Las mercancías de la división 6.2 corresponden a:",
+    "options": [
+      "Sustancias corrosivas.",
+      "Sustancias tóxicas.",
+      "Sustancias infecciosas.",
+      "Sustancias combuerentes."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_42",
     "topic": "Examen 3",
-    "text": "¿Qué indica el variómetro?",
-    "options": ["Variaciones en la velocidad horizontal (aceleraciones positivas o negativas).", "Variaciones en el régimen de ascenso y descenso (velocidad vertical).", "Variaciones en el régimen de motor.", "Variaciones en el flujo de combustible (consumo diario)."],
-    "correctIndex": 1
+    "text": "En los entrenamientos de conversión y/o diferencias, el operador garantizará:",
+    "options": [
+      "Que trate de los equipos de seguridad y supervivencia específicos del avión y que nos sea entregado en Manual de Operaciones de Emergencia a Bordo para poder consultarlo.",
+      "Que trate de los equipo de seguridad y supervivencia específicos del avión únicamente.",
+      "Que sea impartido por personas adecuadamente cualificadas y trate la ubicación, desmontaje y uso de todos los equipos de seguridad y supervivencia del avión, así como los procedimientos normales y de emergencia relativos al tipo y configuración de dicho avión."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_43",
     "topic": "Examen 3",
-    "text": "¿Debe una aeronave llevar EMK?",
-    "options": ["Siempre", "Si el avión tiene una configuración máxima aprobada de más de 60 asientos si nos alejamos más de 30 minutos de un aeropuerto que no disponga de asistencia médica.", "Si el avión tiene una configuración máxima aprobada de más de 30 asientos o si nos alejamos más de 60 minutos de un aeropuerto que no disponga de asistencia médica.", "Si el avión tiene una configuración máxima aprobada de más de 30 asientos o si nos alejamos más de 90 minutos de un aeropuerto que no disponga de asistencia médica."],
-    "correctIndex": 2
+    "text": "En casos imprevistos se podrá reducir el número de TCPs mínimo exigido:",
+    "options": [
+      "Sí, silo justifica la compañía y lo autoriza el comandante.",
+      "A condición de reducir el número  de pasajeros y de entregar un informe a la Autoridad competente.",
+      "Nunca se podrá reducir bajo ningún concepto.",
+      "Si no se cuenta con el número de TCPs, el vuelo no podrá salir nunca."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_44",
     "topic": "Examen 3",
-    "text": "¿Qué es el rumbo?",
-    "options": ["Es el camino que trazamos antes de comenzar a volar.", "La diferencia entre ruta magnética y ruta geográfica.", "Es la dirección donde apunta el eje longitudinal de la Tierra.", "Es la dirección donde apunta el eje longitudinal de la aeronave."],
+    "text": "En una aeronave para 142 pasajeros, embarcan un total de 98 pax ¿Cuál sería la tripulación mínima que debería llevar el mismo?",
+    "options": [
+      "2 TCPs sin sobrecargo.",
+      "2 TCPs de los cuales 1 hará la función de sobrecargo.",
+      "3 TCPs más 1 sobrecargo.",
+      "3 TCPs de los cuales 1 hará la función de sobrecargo."
+    ],
     "correctIndex": 3
   },
   {
     "id": "examen3_45",
     "topic": "Examen 3",
-    "text": "Si diéramos toda la vuelta a la Tierra por el ecuador recorreríamos:",
-    "options": ["8.365 km.", "20.000 km.", "40.000 km.", "60.000 km."],
-    "correctIndex": 2
+    "text": "Cuando se haya producido una descompresión, ¿para cuántos pasajeros ha de disponerse de oxígeno de primeros auxilios?",
+    "options": [
+      "Para un 100% de la capacidad total de la aeronave.",
+      "Para un 2% del pasaje y en ningún momento menos de una.",
+      "Para un 2% de la capacidad total de la aeronave.",
+      "Para un 10% del pasaje y en ningún caso menos de dos."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen3_46",
     "topic": "Examen 3",
-    "text": "¿Cuáles serán los pasos a seguir cuando nos encontremos con un fuego en la cabina de pasaje?",
-    "options": ["Avisar a la tripulación técnica.", "Buscar y atacar el origen del fuego con el extintor apropiado.", "Si se requiere, utilizar los equipos de protección. El hacha con permiso del Cmte.", "Mantener la comunicación con la cabina de mando además de todo lo anterior."],
+    "text": "Para una aeronave configurada con 150 asientos de pasajeros, la normativa marca que ha de llevar como mínimo 4 extintores portátiles a bordo. Estos estarán ubicados:",
+    "options": [
+      "Los 4 en cabina de pasajeros.",
+      "1 en cabina de mando, 1 en el lavabo y 2 en cabina de pasajeros.",
+      "2 en cabina de mando y 1 en cabina de pasajeros.",
+      "1 en cabina de mando y 3 en cabina de pasajeros."
+    ],
     "correctIndex": 3
   },
   {
     "id": "examen3_47",
     "topic": "Examen 3",
-    "text": "Los incendios clase C corresponden a…",
-    "options": ["Solidos químicos combustibles", "Gases en estado natural", "Fuegos eléctricos", "Papel, tapicería y cortinas"],
+    "text": "¿Podré en algún supuesto encontrar ubucadas en la cabina de pasajeros un hacha y una palanca de pata de cabra?",
+    "options": [
+      "No, nunca.",
+      "La palanca de pata de cabra no existe.",
+      "Sí, depende del número de asientos y de la compañía."
+    ],
     "correctIndex": 2
   },
   {
     "id": "examen3_48",
     "topic": "Examen 3",
-    "text": "Las Mercancías peligrosas de clase 8 son:",
-    "options": ["Explosivos", "Corrosivos", "Gases", "Líquidos Inflamables"],
-    "correctIndex": 1
+    "text": "¿Debemos apagar la radiobaliza después del rescate?",
+    "options": [
+      "Sí, colocándola en posición horizontal.",
+      "No es necesario pues ya nos han encontrado.",
+      "Solo si estamos en zonas deshabitadas.",
+      "No, ya se apagará cuando se termine la pila."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen3_49",
     "topic": "Examen 3",
-    "text": "Indica cual/es de los siguientes elementos son hipersustentadores:",
-    "options": ["Spoiler", "Flaps y Slats", "Alerones", "Ninguna es correcta"],
-    "correctIndex": 1
+    "text": "En una situación en la que no dispongamos ni de agua potable ni de medios de desalinización ¿podríamos beber agua del mar?",
+    "options": [
+      "Solo si la dejamos 3 horas al sol.",
+      "En esta situación no está establecido lo que hay que hacer.",
+      "Nunca.",
+      "En este caso se podría beber poca cantidad."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen3_50",
     "topic": "Examen 3",
-    "text": "¿De qué color son las etiquetas de las mercancías peligrosas de clase 1?",
-    "options": ["Verde", "Naranja", "Azul", "Negro"],
-    "correctIndex": 1
+    "text": "Las cunas flotantes están diseñadas para niños de:",
+    "options": [
+      "0-24 meses.",
+      "0-18 meses.",
+      "0-6 meses.",
+      "0-12 meses."
+    ],
+    "correctIndex": 0
   }
 ]

@@ -16,7 +16,7 @@
     "topic": "Examen 1",
     "text": "Si en el meridiano 0 (Greenwich) son las 17:30 GMT. ¿Qué hora es a 40º Este?",
     "options": ["Son las 14:30h.", "La misma hora GMT.", "Las 21:15.", "Las 20:00h."],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_3",
@@ -120,7 +120,7 @@
     "topic": "Examen 1",
     "text": "La matrícula de una aeronave española estará formada por:",
     "options": ["3 letras.", "2 letras.", "3 letras y 2 números.", "2 letras y 3 números."],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "examen_15",
@@ -211,7 +211,7 @@
       "El estado de la mar.",
       "La succión hacia la zona de los motores."
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "examen_23",
@@ -416,7 +416,7 @@
       "Inicial, de conversión y diferencias, de refresco.",
       "Inicial, de conversión y diferencias, periódico."
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "examen_43",
@@ -459,7 +459,7 @@
     "topic": "Examen 1",
     "text": "¿Qué incluye la comprobación pre-vuelo en relación con los guantes de protección?",
     "options": ["Presencia.", "Precinto.", "Presencia y precinto.", "Presencia, ubicación y precinto."],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "examen_47",

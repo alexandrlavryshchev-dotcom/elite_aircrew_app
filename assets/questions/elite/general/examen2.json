@@ -32,14 +32,14 @@
     "topic": "Examen General",
     "text": "En la identificación de las aeronaves españolas figurarán las siguientes marcas:",
     "options": ["Nacionalidad (bandera española) y en su interior la matrícula (tres letras)", "Código de la matrícula (tres letras), código de la nacionalidad (EC) y nacionalidad (bandera española)", "Código de la nacionalidad (ES) y nacionalidad (bandera española)", "La nacionalidad (bandera española) mas el número de avión (tres letras y dos números)"],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_general_6",
     "topic": "Examen General",
     "text": "La validez del Certificado de TCP está supeditado a que el TCP:",
     "options": ["Este dado de alta en una compañía aérea y volando", "Realice los entrenamientos marcados por la compañía", "Haya pagado las tasas de dicho certificado", "Posea un certificado médico clase 2 vigente"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_general_7",
@@ -130,7 +130,7 @@
     "topic": "Examen General",
     "text": "A los sistemas de sujeción infantil homologados para ser utilizados en un avión, se les conoce con las siglas:",
     "options": ["CFR", "INF", "CRD", "SIH"],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_general_20",
@@ -165,7 +165,7 @@
     "topic": "Examen General",
     "text": "En una despresurización a 50.000 ft de altura, contamos con un TUC de:",
     "options": ["6 – 10 minutos", "3 – 5 minutos", "6 – 8 segundos", "15 – 20 segundos"],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_general_25",
@@ -179,14 +179,14 @@
     "topic": "Examen General",
     "text": "¿Cuál será según la normativa la capacidad mínima de cada botella portátil de oxígeno?",
     "options": ["310 L", "1.800 PSI", "120 L", "1.500 PSI"],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen_general_27",
     "topic": "Examen General",
     "text": "El peso máximo para un perro lazarillo en cabina de pasajeros es de:",
     "options": ["12 kilos", "18 kilos", "25 kilos", "No hay limite de peso"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_general_28",
@@ -200,21 +200,21 @@
     "topic": "Examen General",
     "text": "La radiobaliza tipo RESCU99 se activa:",
     "options": ["A los 5 minutos en agua salada y a los 5 segundos en agua dulce", "A los 5 minutos en agua dulce y a los 5 segundos en agua salada", "Tanto en agua dulce como en agua salada se activa a los 5 segundos", "Apretando botón ON lateral"],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_general_30",
     "topic": "Examen General",
     "text": "¿De acuerdo con la calificación europea, de que clase es un fuego cuyo combustible son gases inflamables como el butano?:",
     "options": ["Clase A", "Clase B", "Clase C", "Clase D"],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_general_31",
     "topic": "Examen General",
     "text": "En un Boeing 767 de fuselaje ancho, configurado con 375 asientos de pasajeros, el número de TCPs mínimo requerido será de:",
     "options": ["4", "5", "6", "8"],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "examen_general_32",
@@ -242,6 +242,6 @@
     "topic": "Examen General",
     "text": "Según la legislación vigente, el plazo de validez del certificado médico aeronáutico de un TCP de 35 años es de:",
     "options": ["3 años", "5 años", "10 años", "4 años"],
-    "correctIndex": 0
+    "correctIndex": 1
   }
 ]

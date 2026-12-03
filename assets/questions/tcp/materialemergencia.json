@@ -1,432 +1,601 @@
 [
   {
-    "id": "tcp_071",
-    "topic": "Seguridad",
-    "text": "¿Cuál de los siguientes elementos se considera equipo de emergencia adicional?",
-    "options": ["Equipo de demostración", "BCF", "PBE", "Linterna de emergencia"],
-    "correctIndex": 0
+    "id": "material_emergencia_1",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál de los siguientes elementos se considera equipo de emergencia adicional?.",
+    "options": [
+      "Linterna de emergencia.",
+      "PBE.",
+      "BCF.",
+      "Equipo de demostración."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_072",
-    "topic": "Seguridad",
+    "id": "material_emergencia_2",
+    "topic": "Material de emergencia",
     "text": "¿Qué tenemos que hacer para usar el megáfono?",
     "options": [
-      "Sujetar por el mango y poner el botón en posición ON",
-      "Sujetar por el mango y mantener presionado el botón 'pulsar para hablar'",
-      "Sujetar por el mango y hablar directamente",
-      "Sujetar por el mango y, una vez seleccionado el botón en ON, pulsar el botón 'pulsar para hablar'"
+      "Sujetar por el mango y poner el botón en posición ON.",
+      "Sujetar por el mango y, una vez seleccionado el botón en ON, pulsar el botón “pulsar para hablar”.",
+      "Sujetar por el mango y mantener presionado el botón “pulsar para hablar”.",
+      "Sujetar por el mango y hablar directamente."
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
-    "id": "tcp_073",
-    "topic": "Seguridad",
+    "id": "material_emergencia_3",
+    "topic": "Material de emergencia",
     "text": "¿Qué nos indica un precinto amarillo puesto en un botiquín de primeros auxilios?",
     "options": [
-      "Que el botiquín de primeros auxilios está inoperativo",
-      "Que el botiquín de primeros auxilios no ha sido utilizado aún",
-      "Que el botiquín de primeros auxilios ha sido utilizado con anterioridad, pero aún está operativo",
-      "Que el botiquín de primeros auxilios ha sido utilizado y no quedaban precintos rojos"
+      "Que el botiquín de primeros auxilios está inoperativo.",
+      "Que el botiquín de primeros auxilios no ha sido utilizado aún.",
+      "Que el botiquín de primeros auxilios ha sido utilizado y no quedaban precintos rojos.",
+      "Que el botiquín de primeros auxilios ha sido utilizado con anterioridad, pero aún está operativo."
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
-    "id": "tcp_074",
-    "topic": "Seguridad",
+    "id": "material_emergencia_4",
+    "topic": "Material de emergencia",
     "text": "¿Cuándo se encienden las luces de emergencia de las rampas?",
     "options": [
-      "Se encienden automáticamente durante la secuencia de inflado",
-      "Pulsando el botón en el FAP",
-      "Las rampas no tienen luces de emergencia",
-      "Con el pulsador EMER LIGHT de cabina de vuelo"
+      "Con el pulsador EMER LIGHT de cabina de vuelo.",
+      "Las rampas no tienen luces de emergencia.",
+      "Se encienden automáticamente durante la secuencia de inflado.",
+      "Pulsando el botón en el FAP."
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
-    "id": "tcp_075",
-    "topic": "Seguridad",
+    "id": "material_emergencia_5",
+    "topic": "Material de emergencia",
     "text": "¿A qué caudal fluye el oxígeno en las botellas de oxígeno de primera ayuda?",
     "options": [
-      "2L en LOW y 4L en HIGH",
-      "4L en LOW y 8L en HIGH",
-      "4L en LOW y 6L en HIGH",
-      "2L en LOW y 3L en HIGH"
+      "4L en LOW y 8L en HIGH.",
+      "2L en LOW y 3L en HIGH.",
+      "4L en LOW y 6L en HIGH.",
+      "2L en LOW y 4L en HIGH."
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
-    "id": "tcp_076",
-    "topic": "Seguridad",
-    "text": "git¿Cuántos detectores de humo hay en cada lavabo?",
-    "options": ["1", "2", "Depende del modelo de avión", "Ninguno"],
-    "correctIndex": 0
-  },
-  {
-    "id": "tcp_077",
-    "topic": "Seguridad",
-    "text": "¿Qué hay que comprobar en el chequeo pre-vuelo de las salidas de emergencia?",
+    "id": "material_emergencia_6",
+    "topic": "Material de emergencia",
+    "text": "¿Cuántos detectores de humo hay en cada lavabo?",
     "options": [
-      "Adecuado estado general de la salida, posibles daños o falta de elementos; presencia de la rampa y adecuada presión de su botella de inflado (se comprobará en el FAP o físicamente)",
-      "Adecuado estado general, presencia de la rampa y adecuada presión de su botella de inflado, así como la presencia y condición general de las señales EXIT/SALIDA",
-      "Adecuado estado general, posibles daños; presencia de la rampa y condición de las señales de SALIDA/EXIT",
-      "Adecuado estado general, posibles daños; presencia de la rampa y adecuada presión de la botella"
+      "2",
+      "1",
+      "Depende del modelo de avión."
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp_078",
-    "topic": "Seguridad",
-    "text": "Chequeo prevuelo y duración de las linternas DME",
+    "id": "material_emergencia_7",
+    "topic": "Material de emergencia",
+    "text": "¿ Qué hay que comprobar en el chequeo pre-vuelo de las salidas de emergencia?",
     "options": [
-      "Buen estado, precinto y testigo rojo a intervalos <10 s. Vida útil >5 h una vez extraída del soporte",
-      "Buen estado, precinto y testigo rojo a intervalos <15 s. Vida útil >5 h",
-      "Buen estado, precinto y testigo rojo a intervalos <15 s. Vida útil >3 h",
-      "Buen estado, precinto y testigo rojo a intervalos <10 s. Vida útil >3 h"
+      "Adecuado estado general de la salida de emergencia, posibles daños o falta de elementos; presencia de la rampa, así como la presencia y condición general de las señales de SALIDA/EXIT.",
+      "Adecuado estado general de la salida de emergencia, posibles daños o falta de elementos; presencia de la rampa y adecuada presión de su botella de inflado.",
+      "Adecuado estado general de la salida de emergencia, presencia de la rampa y adecuada presión de su botella de inflado, así como la presencia y condición general de las señales EXIT/SALIDA.",
+      "Adecuado estado general de la salida de emergencia, posibles daños o falta de elementos; presencia de la rampa y adecuada presión de su botella de inflado (se comprobará en el FAP o físicamente cuando no esté disponible dicha información)."
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
-    "id": "tcp_079",
-    "topic": "Seguridad",
+    "id": "material_emergencia_8",
+    "topic": "Material de emergencia",
+    "text": "Chequeo prevuelo y duración de las linternas DME.",
+    "options": [
+      "Buen estado, precinto y testigo rojo a intervalos inferiores a 10 segundos. Vida útil de mas de tres horas una vez extraída dl soporte.",
+      "Buen estado, precinto y testigo rojo a intervalos inferiores a 15 segundos. Vida útil de mas de cinco horas una vez extraída dl soporte.",
+      "Buen estado, precinto y testigo rojo a intervalos inferiores a 15 segundos. Vida útil de mas de tres horas una vez extraída dl soporte.",
+      "Buen estado, precinto y testigo rojo a intervalos inferiores a 10 segundos. Vida útil de mas de cinco horas una vez extraída dl soporte."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_9",
+    "topic": "Material de emergencia",
     "text": "¿En qué vuelos llevaremos bolsa de señales?",
     "options": [
-      "Vuelos transatlánticos, a zonas subsaharianas, Federación Rusa o zonas con búsqueda y salvamento complicado",
-      "Vuelos de más de tres horas",
-      "Vuelos con más de 60 minutos de aeropuerto alternativo",
-      "Todos los vuelos"
+      "Vuelos transatlánticos,vuelos a zonas subsaharianas o vuelos a la Federación Rusa y cuando se sobrevuelen zonas en las que la búsqueda y salvamento sean especialmente complicadas.",
+      "En todos los vuelos, ya que es requisito para la aeronavegabilidad.",
+      "En vuelos de más de tres horas.",
+      "En vuelos en los que en algún punto de la ruta se esté a mas de 60 minutos de un aeropuerto alternativo."
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp_080",
-    "topic": "Seguridad",
-    "text": "¿Cuál es el chequeo de los chalecos salvavidas bajo cada butaca?",
+    "id": "material_emergencia_10",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es el chequeo de los chalecos salvavidas que hay debajo de cada butaca de pasajero?",
     "options": [
-      "No es requisito obligatorio chequearlos",
-      "Que haya el número correspondiente en cada fila",
-      "Comprobación mediante muestreo de presencia y caducidad",
-      "Número suficiente para bebés presentes"
+      "Que haya un numero suficiente para los bebés que viajen en ese momento.",
+      "Que haya el número correspondiente en cada fila.",
+      "En general se hace una comprobación mediante muestreo de la presencia y caducidad de los chalecos.",
+      "No es requisito obligatorio chequearlos."
     ],
     "correctIndex": 2
   },
   {
-    "id": "tcp_081",
-    "topic": "Seguridad",
+    "id": "material_emergencia_11",
+    "topic": "Material de emergencia",
     "text": "¿Qué ocurre si abrimos desde el exterior una puerta de emergencia que tiene la rampa armada en un Airbus?",
     "options": [
-      "No se pueden abrir las puertas desde el exterior",
-      "La rampa se desplegará, precaución, desarmar la rampa",
-      "La apertura desde el exterior desarma la rampa de evacuación",
-      "Los equipos de emergencia no deben manipular las puertas sin permiso del comandante"
+      "La rampa se desplegará, por lo que tendremos la precaución, ya que vienen a rescatarnos, de desarmar la rampa.",
+      "La apertura desde el exterior desarma la rampa de evacuación.",
+      "Los equipos de emergencia no están autorizados a manipular las puertas sin permiso del comandante o piloto al mando.",
+      "No se pueden abrir las puertas desde el exterior."
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
-    "id": "tcp_082",
-    "topic": "Seguridad",
+    "id": "material_emergencia_12",
+    "topic": "Material de emergencia",
     "text": "¿De qué manera podrá activarse el sistema de oxígeno fijo?",
     "options": [
-      "Automáticamente, cuando la altitud de presión de cabina pasa por 14.000ft",
-      "Automáticamente a 14.000ft y manualmente desde el FAP pulsador “OXY PAX”",
-      "Manual desde cabina cuando pilotos detectan altitud >14.000ft",
-      "Automáticamente a 14.000 ±500ft y manual desde cabina mediante MASK MAN ON y útiles de apertura (MRT)"
+      "Automáticamente, cuando la altitud de presión de cabina pasa aproximadamente por 14.000ft. Manualmente, desde el FAP desde el pulsador “OXY PAX”.",
+      "Manualmente, desde cabina de vuelo cuando los pilotos detectan que la altitud de vuelo supera los 14.000ft.",
+      "Automáticamente, cuando la altitud de presión de cabina pasa aproximadamente por 14.000ft.",
+      "Automáticamente, cuando la altitud de presión de cabina pasa por 14.000 +- 500ft. Manualmente desde cabina de vuelo mediante el selector MASK MAN ON y empleando los útiles de apertura (MRT)."
     ],
     "correctIndex": 3
   },
   {
-    "id": "tcp_083",
-    "topic": "Seguridad",
-    "text": "De acuerdo con la normativa, se debe instalar el botiquín médico de emergencia en vuelos cuya ruta planificada esté a más de 60 min (velocidad crucero) de:",
+    "id": "material_emergencia_13",
+    "topic": "Material de emergencia",
+    "text": "De acuerdo con la normativa, se debe instalar el botiquín medico de emergencia en todos los vuelos cuya ruta planificada esté a mas de 60 minutos (velocidad normal de crucero):",
     "options": [
-      "Cualquier base de la compañía",
-      "Aeródromo",
-      "Aeropuerto",
-      "Aeródromo con asistencia médica cualificada"
+      "De un aeródromo en el que se pueda considerar que exista asistencia médica cualificada.",
+      "De un aeródromo.",
+      "De un aeropuerto.",
+      "De cualquiera de las bases de la compañía."
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
-    "id": "tcp_084",
-    "topic": "Seguridad",
+    "id": "material_emergencia_14",
+    "topic": "Material de emergencia",
     "text": "Los letreros EXIT se encienden automáticamente cuando estén encendidas las señales “NO SMOKING/NO PED”, con tren abajo y blocado o:",
     "options": [
-      "Altitud de cabina excesiva 7.300 ±350ft",
-      "Altitud de cabina excesiva 9.300 ±350ft",
-      "Altitud de cabina excesiva 11.300 ±350ft",
-      "Altitud de cabina excesiva 13.300 ±350ft"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_085",
-    "topic": "Seguridad",
-    "text": "A los 11.300ft ±350ft de altitud de cabina se encienden automáticamente:",
-    "options": [
-      "Señales de “NO SMOKING/NO PED”",
-      "Señales de “ABRÓCHENSE EL CINTURÓN”",
-      "Señales de “EXIT”",
-      "Señales de “NO SMOKING/NO PED”, “ABRÓCHENSE EL CINTURÓN” y “EXIT”, luces de cabina a máxima intensidad"
+      "En caso de altitud de cabina excesiva (7.300 +- 350ft)",
+      "En caso de altitud de cabina excesiva (13.300 +- 350ft)",
+      "En caso de altitud de cabina excesiva (9.300 +- 350ft)",
+      "En caso de altitud de cabina excesiva (11.300 +- 350ft)"
     ],
     "correctIndex": 3
   },
   {
-    "id": "tcp_086",
-    "topic": "Seguridad",
+    "id": "material_emergencia_15",
+    "topic": "Material de emergencia",
+    "text": "A los 11.300ft (+- 350ft) de altitud de cabina se encienden automáticamente:",
+    "options": [
+      "Las señales de “NO SMOKING/NO PED”.",
+      "Las señales de “ABRÓCHENSE EL CINTURÓN”.",
+      "Las señales de “EXIT”.",
+      "Las señales de “NO SMOKING/NO PED”, “ABRÓCHENSE EL CINTURÓN” y “EXIT”, así como las luces de cabina a máxima intensidad."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_16",
+    "topic": "Material de emergencia",
     "text": "¿Cómo actuaremos si al intentar abrir la puerta en operación normal se enciende la luz blanca de SLIDE ARMED?",
     "options": [
-      "Seguir con la apertura normalmente",
-      "Mantener la puerta cerrada y avisar a cabina de vuelo",
-      "Bajar la palanca, desarmar la rampa y volver a abrir",
-      "Mantener cerrada y avisar al sobrecargo"
+      "Bajaremos la palanca de apertura de la puerta, desarmaremos la rampa y volveremos a abrir.",
+      "Mantendremos la puerta cerrada y avisaremos a cabina de vuelo.",
+      "Seguiremos con la apertura normalmente.",
+      "Mantendremos la puerta cerrada y avisaremos al sobrecargo."
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
-    "id": "tcp_087",
-    "topic": "Seguridad",
-    "text": "En el A330 hay dos ventanas correderas en la cabina de mando que solo pueden abrirse desde el interior y proporcionan una salida alternativa a:",
+    "id": "material_emergencia_17",
+    "topic": "Material de emergencia",
+    "text": "En el A330 hay dos ventanas correderas en la cabina de mando que solo pueden abrirse desde el interior y que proporcionan una salida alternativa a:",
     "options": [
-      "Tripulación de cabina",
-      "Tripulación de cabina y pasajeros",
-      "Tripulación técnica",
-      "Cualquier tripulante"
+      "A cualquier tripulante.",
+      "A la tripulación técnica.",
+      "A la tripulación de cabina.",
+      "A la tripulación de cabina y a los pasajeros."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "material_emergencia_18",
+    "topic": "Material de emergencia",
+    "text": "El sistema fijo de oxígeno para la cabina de pasajeros está formado por unidades generadoras y dispensadoras de oxígeno, independientes, situadas sobre los asientos de los pasajeros, asientos de TCP, lavabos, galleys y en los compartimentos de descanso de los TCP. ¿Cuál es la duración de dichos generadores?",
+    "options": [
+      "30 minutos.",
+      "25 minutos.",
+      "10 minutos.",
+      "15 minutos."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_19",
+    "topic": "Material de emergencia",
+    "text": "¿Hasta qué altitud de presión de cabina está certificada la PBE AIR LIQUIDE?",
+    "options": [
+      "20.000ft.",
+      "14.000ft.",
+      "25.000ft.",
+      "10.000ft."
     ],
     "correctIndex": 2
   },
   {
-    "id": "tcp_088",
-    "topic": "Seguridad",
-    "text": "El sistema fijo de oxígeno para cabina de pasajeros está formado por unidades generadoras y dispensadoras independientes. ¿Cuál es la duración de dichos generadores?",
-    "options": ["10 minutos", "15 minutos", "30 minutos", "25 minutos"],
-    "correctIndex": 1
+    "id": "material_emergencia_20",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es la autonomía  de las PBE?",
+    "options": [
+      "10 minutos al menos.",
+      "5 minutos al menos.",
+      "25 minutos al menos.",
+      "15 minutos al menos."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_089",
-    "topic": "Seguridad",
-    "text": "¿Hasta qué altitud de presión de cabina está certificada la PBE AIR LIQUIDE?",
-    "options": ["14.000ft", "25.000ft", "20.000ft", "10.000ft"],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp_090",
-    "topic": "Seguridad",
-    "text": "¿Cuál es la autonomía de las PBE?",
-    "options": ["10 minutos al menos", "25 minutos al menos", "15 minutos al menos", "5 minutos al menos"],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_091",
-    "topic": "Seguridad",
+    "id": "material_emergencia_21",
+    "topic": "Material de emergencia",
     "text": "La comprobación prevuelo de los extintores consiste en verificar:",
     "options": [
-      "Precinto y presencia",
-      "Precinto y presión",
-      "Buen estado general, existencia y estado del precinto, presión y fecha aceptable",
-      "Presencia y fecha aceptable"
+      "Buen estado general, existencia y estado del precinto, presión y que la fecha resulte aceptable en términos de aeronavegabilidad.",
+      "Precinto y presencia.",
+      "Presencia y que la fecha resulte aceptable en términos de aeronavegabilidad.",
+      "Precinto y presión."
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
-    "id": "tcp_092",
-    "topic": "Seguridad",
+    "id": "material_emergencia_22",
+    "topic": "Material de emergencia",
     "text": "¿Cuál es la comprobación prevuelo de los extintores sobre el contenedor de desperdicios?",
     "options": [
-      "La fecha de caducidad",
-      "Que el indicador del manómetro esté en la zona verde",
-      "Fecha de última revisión por mantenimiento",
-      "No es necesario chequearlo, lo hace mantenimiento"
+      "Que el indicador del manómetro esté en la zona verde.",
+      "No es necesario chequearlo, ya que se encarga mantenimiento.",
+      "La fecha de última revisión por parte de mantenimiento.",
+      "La fecha de caducidad."
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
-    "id": "tcp_093",
-    "topic": "Seguridad",
-    "text": "La duración mínima de la radiobaliza RESCUE 406 es de:",
-    "options": ["24 horas", "48 horas", "72 horas", "100 horas"],
-    "correctIndex": 1
+    "id": "material_emergencia_23",
+    "topic": "Material de emergencia",
+    "text": "La duración del funcionamiento de la radiobaliza  RESCUE 406 es de mínimo:",
+    "options": [
+      "24 horas.",
+      "100 horas.",
+      "72 horas.",
+      "48 horas."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_094",
-    "topic": "Seguridad",
+    "id": "material_emergencia_24",
+    "topic": "Material de emergencia",
     "text": "¿Cómo se pone en funcionamiento la radiobaliza KANNAD 406?",
     "options": [
-      "Interruptor en cabina de mando",
-      "En mar: ARM + water switch conectado, antena vertical; en tierra: manual ON y desplegar antena",
-      "Solo manual ON y desplegar antena vertical",
-      "Interruptor en ARM, antena extendida y transmisión automática al detectar satélite"
+      "Con el interruptor en posición ARM se activa siempre que se extienda la antena empieza a transmitir cuando detecta un satélite.",
+      "Se activa desde un interruptor en la cabina de mando.",
+      "Solo se puede activar manualmente poniendo el interruptor en ON, extendiendo la antena y poniéndola en posición vertical.",
+      "En mar, con el interruptor en ARM y el water switch sensor conectado se activa automáticamente el extender la antena, al ponerla en contacto con un líquido y que esté en posición vertical. En tierra, se activa manualmente poniendo el interruptor en ON y extendiendo la antena."
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
-    "id": "tcp_095",
-    "topic": "Seguridad",
-    "text": "¿Se puede suministrar algún medicamento del EMK aunque no haya personal sanitario a bordo?",
+    "id": "material_emergencia_25",
+    "topic": "Material de emergencia",
+    "text": "¿Se puede suministrar algún medicamento del EMK, aunque no haya ningún médico o personal sanitario cualificado a bordo?",
     "options": [
-      "Sí, con autorización del sobrecargo",
-      "No, si no hay personal sanitario no se puede abrir",
-      "Sí, fármacos por vía oral no deben ser denegados",
-      "Tanto fármacos como instrumentación pueden usarse haya o no personal sanitario"
+      "Sí, los fármacos por vía oral no deben ser denegados en situaciones médicas de emergencia cuando no hay a bordo personal médico cualificado.",
+      "Tanto los fármacos como la instrumentación podrán ser utilizados haya o no personal sanitario.",
+      "Sí, se podrá hacer uso del botiquín con autorización del sobrecargo si no hay personal sanitario.",
+      "No, si no hay personal sanitario a bordo no se puede abrir."
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
-    "id": "tcp_096",
-    "topic": "Seguridad",
+    "id": "material_emergencia_26",
+    "topic": "Material de emergencia",
     "text": "El chaleco salvavidas universal lo pueden utilizar:",
     "options": [
-      "Adultos y niños >2 años",
-      "Adultos y niños de cualquier edad, incluidos bebés",
-      "Adultos",
-      "Niños <12 años y bebés"
+      "Adultos y niños de cualquier edad, incluidos bebés.",
+      "Adultos y niños mayores de 2 años.",
+      "Niños menores de 12 años y bebés.",
+      "Adultos."
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
-    "id": "tcp_097",
-    "topic": "Seguridad",
+    "id": "material_emergencia_27",
+    "topic": "Material de emergencia",
     "text": "El sistema de oxígeno suplementario para los TCP se compone de:",
     "options": [
-      "Botellas de oxígeno portátil",
-      "PBE AVOX",
-      "Oxígeno fijo en cabina + portátiles suficientes para todos los TCP requeridos",
-      "PBE AIR LIQUIDE"
+      "Botellas de oxígeno portátil.",
+      "PBE AVOX.",
+      "Oxígeno fijo de cada PSU en puestos de TCP, galleys, aseos y zona de cabina de pasaje y unidades de oxígeno portátiles con máscaras suficientes para ser utilizadas por todos los TCP requeridos.",
+      "PBE AIR LIQUIDE."
     ],
     "correctIndex": 2
   },
   {
-    "id": "tcp_098",
-    "topic": "Seguridad",
-    "text": "¿En qué momento se descarga el extintor sobre el contenedor de desperdicios de cada lavabo?",
+    "id": "material_emergencia_28",
+    "topic": "Material de emergencia",
+    "text": "¿En qué momento se descarga el extintor de incendios situado sobre el contenedor de desperdicios de cada lavabo?",
     "options": [
-      "Cuando detecta humo",
-      "Cuando se produce un incendio y la temperatura alcanza 77°C",
-      "Cuando hay incendio clase A",
-      "Cuando se produce un incendio y la temperatura alcanza 100°C"
+      "Cuando se produce un incendio de clase A en la clasificación europea.",
+      "Cuando se produce un incendio en dicho contenedor y la temperatura alcanza 100°C.",
+      "Cuando detecta humo.",
+      "Cuando se produce un incendio en dicho contenedor y la temperatura alcanza 77°C."
     ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp_099",
-    "topic": "Seguridad",
-    "text": "¿Cómo activamos manualmente la radiobaliza KANNAD 406 en tierra?",
-    "options": [
-      "Interruptor en ARM",
-      "Interruptor en ON y desplegar antena",
-      "Water switch conectado + ARM",
-      "Water switch conectado + ON"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp_100",
-    "topic": "Seguridad",
-    "text": "¿Hasta qué altitud de cabina está certificada la PBE modelo AVOX SYSTEM?",
-    "options": ["25.000ft", "15.000ft", "40.000ft", "30.000ft"],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_141",
-    "topic": "Seguridad",
-    "text": "¿Qué altura pueden alcanzar las mini bengalas?",
-    "options": ["20m", "50m", "70m", "150m"],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_142",
-    "topic": "Seguridad",
-    "text": "¿Cuál es el alcance del heliógrafo?",
-    "options": ["500m en un día claro", "2km en un día nublado", "40km si es de noche", "30km con luz solar"],
     "correctIndex": 3
   },
   {
-    "id": "tcp_143",
-    "topic": "Seguridad",
-    "text": "¿Qué significa una V en el código internacional de búsqueda y rescate?",
-    "options": ["Afirmativo", "Victor", "Necesitamos ayuda", "Ir hacia abajo"],
+    "id": "material_emergencia_29",
+    "topic": "Material de emergencia",
+    "text": "¿Cómo actuamos para activar manualmente la radiobaliza KANNAD 406 en tierra?",
+    "options": [
+      "Deberá tener el water switch sensor conectado y el interruptor en posición ARM.",
+      "Deberá tener el water switch sensor conectado y el interruptor en posición ON.",
+      "Poner el interruptor en posición ON y desplegar la antena.",
+      "Poner el interruptor en posición ARM."
+    ],
     "correctIndex": 2
   },
   {
-    "id": "tcp_144",
-    "topic": "Seguridad",
+    "id": "material_emergencia_30",
+    "topic": "Material de emergencia",
+    "text": "¿Hasta qué altitud de cabina está certificada la PBE modelo AVOX SYSTEM?",
+    "options": [
+      "15.000ft.",
+      "25.000ft.",
+      "40.000ft.",
+      "30.000ft."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "material_emergencia_31",
+    "topic": "Material de emergencia",
+    "text": "¿Dónde encontramos el control de volumen del megáfono?",
+    "options": [
+      "No tiene.",
+      "En el lateral.",
+      "Debajo del micrófono.",
+      "En el asa."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_32",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es la duración de la pila de la linterna?",
+    "options": [
+      "3 horas.",
+      "Al menos 4 horas.",
+      "2 horas.",
+      "Más de 5 horas."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_33",
+    "topic": "Material de emergencia",
+    "text": "¿Qué nos indica el testigo rojo en la caja de las PBE (AIR LIQUIDE)?",
+    "options": [
+      "Que ha habido un escape de oxígeno en el interior.",
+      "Que está caducado.",
+      "Que la caja está vacía.",
+      "No tiene testigo rojo."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_34",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es la duración del oxígeno en las PBE AIR LIQUIDE?",
+    "options": [
+      "15 min.",
+      "20 min.",
+      "22 min.",
+      "10 min."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_35",
+    "topic": "Material de emergencia",
+    "text": "¿Por qué debe estar abierto el parasol de la ventanilla de observación de las puertas de cabina de pasaje durante el despegue y aterrizaje?",
+    "options": [
+      "Para que la pupila se adapte a la luz exterior.",
+      "Para que desde el exterior puedan observar el interior en caso de emergencia.",
+      "Para poder observar el exterior.",
+      "Para que puedan verse las luces de CABIN PRESSURE y SLIDE ARMED."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_36",
+    "topic": "Material de emergencia",
+    "text": "La máscara de oxígeno del sistema fijo consta de:",
+    "options": [
+      "Válvula de inspiración de oxígeno con bolsa.",
+      "Válvula de espiración.",
+      "Válvula de inspiración de oxígeno con bolsa, válvula de espiración, válvula de admisión de aire ambiente y cuerda y pasador.",
+      "Válvula de admisión de aire ambiente."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "material_emergencia_37",
+    "topic": "Material de emergencia",
+    "text": "¿Qué es la fluoresceína?",
+    "options": [
+      "El componente de los tubos fluorescentes del avión.",
+      "Un conservante para las comidas que se transportan en el avión.",
+      "Un protector dental recomendado para las tripulaciones aéreas.",
+      "Un colorante para agua, nieve o hielo para atraer la atención de los equipos de rescate."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "material_emergencia_38",
+    "topic": "Material de emergencia",
+    "text": "¿Dónde encontramos el indicador de flujo si proporcionamos oxígeno de primera ayuda y cómo se nos indica que el oxígeno está fluyendo?",
+    "options": [
+      "No hay indicador de flujo.",
+      "El indicador de flujo es la parte verde de la bolsa contenedora y se hincha cuando el oxígeno está fluyendo.",
+      "En el tubo de alimentación de cada máscara mediante un indicador verde.",
+      "El indicador de flujo está en la parte verde de la bolsa contenedora y si el oxígeno no fluye la bolsa se pone roja."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "material_emergencia_39",
+    "topic": "Material de emergencia",
+    "text": "Para la apertura manual de las tapas de los receptáculos de las máscaras de oxígeno, con el fin de desbloquear el mecanismo de cierre, es necesario:",
+    "options": [
+      "Introducir la varilla del útil de apertura (MRT) por el orificio practicado a tal fin en la tapa del receptáculo presionando hacia arriba con la varilla.",
+      "Sacar el DOOR STOP y girarlo en sentido de las agujas del reloj.",
+      "Introducir la varilla del útil de apertura (MRT) por el orificio practicado a tal fin en la tapa del receptáculo y haciendo una palanca.",
+      "Con dar un golpecito con la mano en la tapa de la PSU, conseguiremos la apertura de la tapa."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_40",
+    "topic": "Material de emergencia",
+    "text": "Las ventanas correderas de cockpit:",
+    "options": [
+      "Tan solo se pueden utilizar en operaciones de emergencia, constituyendo una salida de emergencia para pasajeros y tripulantes.",
+      "Conforman una vía de escape para la tripulación técnica y pueden ser abiertas únicamente desde el interior, pudiendo blocarse en posición abierta.",
+      "Se pueden abrir tanto desde el interior como desde el exterior.",
+      "No se consideran salida de emergencia y sirven para poder hablar con el coordinador en caso de que falle el sistema de interfonos."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "material_emergencia_41",
+    "topic": "Material de emergencia",
+    "text": "¿Qué altura pueden alcanzar las mini bengalas?",
+    "options": [
+      "50m.",
+      "20m.",
+      "70m.",
+      "150m."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "material_emergencia_42",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es el alcance del heliógrafo?",
+    "options": [
+      "2km en un día nublado.",
+      "30km con luz solar.",
+      "500m en un día claro.",
+      "40km si es de noche."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "material_emergencia_43",
+    "topic": "Material de emergencia",
+    "text": "¿Qué significa una V en el código internacional de búsqueda y rescate?",
+    "options": [
+      "Necesitamos ayuda.",
+      "Victor.",
+      "Ir hacia abajo.",
+      "Afirmativo."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_44",
+    "topic": "Material de emergencia",
     "text": "¿Qué equipo auxiliar contra incendios (hacha y/o barra de pata de cabra) tiene aislamiento eléctrico?",
     "options": [
-      "El mango del hacha contra incendios está aislado eléctricamente",
-      "El mango de la pata de cabra está aislado eléctricamente",
-      "Tanto el hacha como la pata de cabra son herramientas con aislamiento eléctrico",
-      "Ni el hacha ni la pata de cabra tienen ningún tipo de aislamiento eléctrico"
+      "El mango de la pata de cabra está aislado eléctricamente.",
+      "El mango del hacha contra incendios está aislado eléctricamente.",
+      "Ni el hacha ni la pata de cabra tienen ningún tipo de aislamiento eléctrico.",
+      "Tanto el hacha como la pata de cabra son herramientas con aislamiento eléctrico."
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp_145",
-    "topic": "Seguridad",
+    "id": "material_emergencia_45",
+    "topic": "Material de emergencia",
     "text": "Los sistemas de suministro de oxígeno fijo en el avión son:",
     "options": [
-      "Hay un único sistema de suministro de oxígeno fijo en todo el avión que suministra oxígeno tanto a los pasajeros como a toda la tripulación",
-      "Hay dos sistemas de suministro de oxígeno, fijos e independientes. Uno de ellos proporciona oxígeno a la tripulación de vuelo y el otro para el pasaje y los TCP",
-      "Hay tres sistemas de suministro de oxígeno fijo en el avión: uno para los pilotos, otro para los TCP y otro para los pasajeros",
-      "Todos los sistemas de suministro de oxígeno en el avión son portátiles"
+      "Todos los sistemas de suministro de oxígeno en el avión son portátiles.",
+      "Hay dos sistemas de suministro de oxígeno, fijos e independientes. Uno de ellos proporciona oxígeno a la tripulación de vuelo y el otro para el pasaje y los TCP.",
+      "Hay un único sistema de suministro de oxígeno fijo en todo el avión que suministra oxígeno tanto a los pasajeros como a toda la tripulación.",
+      "Hay tres sistemas de suministro de oxígeno fijo en el avión: uno para los pilotos, otro para los TCP y otro para los pasajeros."
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp_146",
-    "topic": "Seguridad",
+    "id": "material_emergencia_46",
+    "topic": "Material de emergencia",
     "text": "Las botellas de oxígeno y máscaras de oxígeno de primera ayuda:",
     "options": [
-      "Son para suministrar oxígeno de primera ayuda exclusivamente a los pasajeros",
-      "Son para suministrar oxígeno de primera ayuda a los pilotos",
-      "Son para suministrar oxígeno de primera ayuda a los pasajeros y si es necesario también a los TCP",
-      "Son para suministrar oxígeno de primera ayuda a pilotos y TCP"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_147",
-    "topic": "Seguridad",
-    "text": "¿Qué pasajeros pueden utilizar los chalecos mixtos?",
-    "options": [
-      "Todos los pasajeros, puesto que son chalecos universales",
-      "Adultos y niños mayores de 2 años",
-      "Adultos y niños mayores de 6 años",
-      "Adultos y niños mayores de 12 años"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp_148",
-    "topic": "Seguridad",
-    "text": "Si disponemos de dos radiobalizas móviles, ¿cómo optimizaremos su funcionamiento?",
-    "options": [
-      "Utilizándose simultáneamente para aumentar la potencia de la señal",
-      "Utilizándose sucesivamente",
-      "No hay ninguna diferencia",
-      "Si en 24 horas no hemos sido localizados y rescatados, sin duda las utilizaremos simultáneamente"
+      "Son para suministrar oxígeno de primera ayuda exclusivamente a los pasajeros.",
+      "Son para suministrar oxígeno de primera ayuda a los pasajeros y si es necesario también a los TCP.",
+      "Son para suministrar oxígeno de primera ayuda a los pilotos.",
+      "Son para suministrar oxígeno de primera ayuda a pilotos y TCP."
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp_149",
-    "topic": "Seguridad",
-    "text": "En caso de tener que hacer uso de todos los fármacos del EMK, ¿quién se considera personal médico cualificado?",
+    "id": "material_emergencia_47",
+    "topic": "Material de emergencia",
+    "text": "¿Qué pasajeros pueden utilizar los chalecos mixtos?",
     "options": [
-      "Médicos y enfermeros cualificados",
-      "Médicos, enfermeros, paramédicos y técnicos en emergencias médicas",
-      "Estudiantes de medicina, estudiantes paramédicos, estudiantes técnicos en emergencias médicas, auxiliares de enfermería, médicos, enfermeros, paramédicos y técnicos en emergencias médicas",
-      "Personal del servicio médico de la compañía"
+      "Adultos y niños mayores de 6 años.",
+      "Adultos y niños mayores de 2 años.",
+      "Adultos y niños mayores de 12 años.",
+      "Todos los pasajeros, puesto que son chalecos universales."
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
-    "id": "tcp_150",
-    "topic": "Seguridad",
-    "text": "¿Cuál es el sistema fijo de oxígeno en cabina de vuelo?",
+    "id": "material_emergencia_48",
+    "topic": "Material de emergencia",
+    "text": "Si disponemos de dos radiobalizas móviles,¿cómo optimizaremos su funcionamiento?",
     "options": [
-      "Generadores químicos de oxígeno",
-      "2 capuchas AVOX",
-      "2 capuchas L’AIR LIQUIDE",
-      "4 máscaras de colocación rápida QDM"
+      "Utilizándose simultáneamente para aumentar la potencia de la señal.",
+      "Utilizándose sucesivamente.",
+      "No hay ninguna diferencia.",
+      "Si en 24 horas no hemos sido localizados y rescatados, sin duda las utilizaremos simultáneamente."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "material_emergencia_49",
+    "topic": "Material de emergencia",
+    "text": "En caso de tener que hacer uso de todos los fármacos del EMK, ¿quién se considera personal médico cualificado?",
+    "options": [
+      "Estudiantes de medicina, estudiantes paramédicos, estudiantes técnicos en emergencias médicas, auxiliares de enfermería, médicos, enfermeros, paramédicos y técnicos en emergencias médicas.",
+      "Médicos y enfermeros cualificados.",
+      "Médicos, enfermeros, paramédicos y técnicos en emergencias médicas.",
+      "Personal del servicio médico de la compañía."
     ],
     "correctIndex": 0
+  },
+  {
+    "id": "material_emergencia_50",
+    "topic": "Material de emergencia",
+    "text": "¿Cuál es el sistema fijo de oxígeno en cabina de vuelo?",
+    "options": [
+      "2 capuchas L’AIR LIQUIDE.",
+      "4 máscaras de colocación rápida QDM.",
+      "Generadores químicos de oxígeno.",
+      "2 capuchas AVOX."
+    ],
+    "correctIndex": 1
   }
 ]

@@ -109,7 +109,7 @@
     "topic": "Examen 1",
     "text": "¿Qué debe hacer el sobrecargo cuando se iluminen los letreros de 'Abróchense los cinturones'?",
     "options": ["Sentarse lo más pronto posible", "Continuar con la operación rutinaria", "Contactar inmediatamente con el comandante", "Revisar antes de abrochar su cinturón que todos los TCPs lo tienen puesto"],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen_17",
@@ -158,14 +158,14 @@
     "topic": "Examen 1",
     "text": "El peso máximo para un perro lazarillo en cabina es de:",
     "options": ["12 kilos", "18 kilos", "25 kilos", "No hay límite de peso"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_24",
     "topic": "Examen 1",
     "text": "¿Cuándo evacuarán los PRMs que no necesiten ayuda para desplazarse o puedan desplazarse fácilmente?",
     "options": ["Siempre en primer lugar", "En cuanto la situación lo permita", "Siempre en último lugar", "Cuando les toque"],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "examen_25",
@@ -305,7 +305,7 @@
     "topic": "Examen 1",
     "text": "En el Boeing 767 de fuselaje ancho, configurado con 375 asientos de pasajeros, el número de TCPs mínimo requerido será de:",
     "options": ["4", "5", "6", "8"],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "examen_45",
@@ -319,7 +319,7 @@
     "topic": "Examen 1",
     "text": "¿Cuántas hachas, como mínimo, habrá en un avión certificado para 150 pasajeros?",
     "options": ["2", "3", "1", "Ninguna"],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen_47",
@@ -333,20 +333,20 @@
     "topic": "Examen 1",
     "text": "Contando con los medios actuales, ¿qué tiempo es de esperar que transcurra antes de que los supervivientes de un accidente aéreo sean localizados?",
     "options": ["24 horas", "3 días", "48 horas", "1 semana"],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "examen_49",
     "topic": "Examen 1",
     "text": "Si tenemos sed en un amaraje:",
     "options": ["Beberíamos agua del mar, pero poca", "Si no tenemos agua potable, utilizaremos las pastillas desalinizadoras para beber agua del mar", "No beberemos nada", "Comeríamos a cambio"],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "examen_50",
     "topic": "Examen 1",
     "text": "La radiobaliza tipo RESCUE99 se activa:",
     "options": ["A los 5 minutos en agua salada y a los 5 segundos en agua dulce", "A los 5 minutos en agua dulce y a los 5 segundos en agua salada", "Tanto en agua dulce como en agua salada se activa a los 5 segundos", "Apretando el botón ON del lateral"],
-    "correctIndex": 0
+    "correctIndex": 1
   }
 ]

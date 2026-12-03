@@ -81,7 +81,7 @@
       "No varía de la que tenía en tierra.",
       "No tenemos datos suficientes."
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "examen3_8",
@@ -141,7 +141,7 @@
       "UEE.",
       "EASA."
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "examen3_13",
@@ -285,7 +285,7 @@
       "TCPs sin puesto de emergencia asignado.",
       "Personal sanitario a bordo."
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen3_25",

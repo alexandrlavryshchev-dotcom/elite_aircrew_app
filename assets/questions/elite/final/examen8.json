@@ -102,7 +102,7 @@
     "topic": "Examen 1",
     "text": "El “tiempo de actividad” del TCP es:",
     "options": ["El necesario para preparar, realizar y finalizar un vuelo o varios vuelos en el día.", "El tiempo durante el cual un tripulante realiza tareas de algún tipo encomendadas por el operador.", "El transcurrido desde que llega al aeropuerto hasta que éste finaliza y se entrega el avión a otra tripulación.", "El que pasa desde que el avión despega hasta que vuelve a aterrizar."],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_16",
@@ -151,14 +151,14 @@
     "topic": "Examen 1",
     "text": "¿Qué nombre reciben las máscaras de colocación rápidas para los pilotos ubicadas en Cockpit?",
     "options": ["MCR.", "QQM.", "HDQ.", "QDM."],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_23",
     "topic": "Examen 1",
     "text": "A los sistemas de sujeción infantil homologados para ser utilizados en un avión, se les conoce con las siglas:",
     "options": ["CFR.", "INF.", "CRD.", "SIH."],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_24",
@@ -242,14 +242,14 @@
     "topic": "Examen 1",
     "text": "Los TCP a bordo de una aeronave tienen una condiciones laborales especiales en cuanto a:",
     "options": ["Humedad, presión, temperatura y % de oxígeno ambiente.", "Humedad, presión, espacio y % de oxígeno ambiente.", "Presión, espacio, temperatura y condiciones de precariedad laboral.", "Temperatura, compañerismo y trato de los clientes."],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_36",
     "topic": "Examen 1",
     "text": "En una despresurización a 40.000ft. de altura, los TCPs en movimiento contamos con un TUC de:",
     "options": ["6-10 minutos.", "3-5 minutos.", "8-10 segundos.", "20-30 segundos."],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen_37",
@@ -312,7 +312,7 @@
     "topic": "Examen 1",
     "text": "¿Cuál será según la normativa la capacidad mínima de cada botella de oxígeno portátil?",
     "options": ["310L.", "1800psi.", "120L.", "1500psi."],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen_46",
@@ -333,7 +333,7 @@
     "topic": "Examen 1",
     "text": "En caso de conseguir agua pura de lluvia, ¿qué debemos hacer antes de consumirla?",
     "options": ["Filtrarla.", "Nada, la bebemos directamente.", "Añadirle una pequeña cantidad de agua de mar, té o café para aumentar sus beneficios o potabilizarla dejándola al sol un mínimo de 6 horas.", "Desalinizarla."],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_49",

@@ -2,426 +2,584 @@
   {
     "id": "examen_151",
     "topic": "Examen 1",
-    "text": "¿Cómo se considera a cualquier paralelo distinto al Ecuador?",
-    "options": ["Un círculo menor", "Un círculo mayor", "Un meridiano menor", "Un meridiano mayor"],
-    "correctIndex": 0
+    "text": "Para conseguir la estabilidad longitudinal de una aeronave los centros de gravedad y aerodinámicos han de estar:",
+    "options": [
+      "Da igual como estén mientras la aeronave esté nivelada.",
+      "El centro de gravedad y el centro aerodinámico deben coincidir.",
+      "El centro de gravedad debe estar por delante del centro aerodinámico.",
+      "El centro aerodinámico debe estar por delante del centro de gravedad."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_152",
     "topic": "Examen 1",
-    "text": "¿Qué longitud tendrá un punto situado en la superficie terrestre en el meridiano opuesto a Greenwich?",
-    "options": ["0º", "180º", "90 W", "90 E"],
-    "correctIndex": 1
+    "text": "Las turbulencias se clasifican según su intensidad en:",
+    "options": [
+      "Fuerza I, II y III.",
+      "Categoría I, II y III.",
+      "Ligera, moderada, fuerte y severa.",
+      "Leves o graves."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_153",
     "topic": "Examen 1",
-    "text": "¿Alrededor de qué eje del avión se produce el movimiento denominado alabeo?",
-    "options": ["Lateral", "Longitudinal", "Oblicuo", "Vertical"],
-    "correctIndex": 1
+    "text": "¿Qué condiciones deben darse en la atmósfera para que se forme una tormenta?",
+    "options": [
+      "Que haya nubes de tipo cumuliformes y mucho viento.",
+      "Que haya nubes de tipo estratiforme y mucho viento.",
+      "Que la atmósfera esté cargada de humedad y el aire sea seco.",
+      "Que la atmósfera sea inestable y el aire sea húmedo."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen_154",
     "topic": "Examen 1",
-    "text": "¿Cómo se denomina al movimiento del avión alrededor de su eje vertical?",
-    "options": ["Guiñada", "Alabeo", "Cabeceo", "Barrena"],
-    "correctIndex": 0
+    "text": "¿En cuál de estos casos puede el Comandante denegar el embarque de una persona?",
+    "options": [
+      "Cuando haya tomado antiinflamatorios.",
+      "Cuando sea una persona ciega sin acompañamiento.",
+      "Cuando se sepa que es portador de sustancias psicotrópicas.",
+      "Cuando parezca estar sobria."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_155",
     "topic": "Examen 1",
-    "text": "¿Cuál de los siguientes elementos se considera una superficie de mando de vuelo?",
-    "options": ["Empenaje de cola", "Tubo Pitot", "Timón de profundidad", "Encastre del ala"],
-    "correctIndex": 2
-  },
-  {
-    "id": "examen_156",
-    "topic": "Examen 1",
-    "text": "En un avión comercial de pasajeros, ¿qué parte del ala tiene mayor curvatura?",
+    "text": "Los cirros son nubes de aspecto:",
     "options": [
-      "El intradós, para acelerar las partículas de aire en esta superficie.",
-      "El intradós, para decelerar las partículas de aire en esta superficie.",
-      "El extradós, para acelerar las partículas de aire en esta superficie.",
-      "El extradós, para decelerar las partículas de aire en esta superficie."
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "examen_157",
-    "topic": "Examen 1",
-    "text": "Si creemos que las condiciones exteriores de una salida de emergencia son inseguras para una evacuación ¿Qué deberíamos hacer?",
-    "options": [
-      "Advertir a los pasajeros y decidir todos juntos lo que hacemos",
-      "Se actuará según se crea conveniente dependiendo del momento",
-      "Impedir la apertura de la misma, montar la cinta de seguridad si disponemos de ella e impedir la evacuación por esa salida",
-      "No importan las condiciones exteriores. Hay que abrir la salida."
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "examen_158",
-    "topic": "Examen 1",
-    "text": "En una emergencia prevista, el comandante deberá informar al sobrecargo de los siguientes puntos:",
-    "options": [
-      "Tipo de emergencia, ETA (Estimated Time of Arrival), lugar de aterrizaje, señal de protección convenida e instrucciones especiales.",
-      "Tiempo de vuelo, condiciones atmosféricas e información adicional.",
-      "Tiempo para impacto e instrucciones especiales.",
-      "ETA (Estimated Time of Arrival), lugar de aterrizaje e instrucciones especiales"
+      "Filamentoso que no provocan precipitaciones.",
+      "Denso y potente que provocan chubascos y tormentas eléctricas.",
+      "Gris que pueden provocar lloviznas.",
+      "Aislado y denso que se desarrollan verticalmente."
     ],
     "correctIndex": 0
   },
   {
+    "id": "examen_156",
+    "topic": "Examen 1",
+    "text": "La parte del avión que puede ir no presurizada es:",
+    "options": [
+      "La bodega.",
+      "Los Galleys.",
+      "Los compartimentos eléctricos y electrónicos."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "examen_157",
+    "topic": "Examen 1",
+    "text": "La Temperatura del Punto de Rocío es:",
+    "options": [
+      "Aquella en la cual se evapora el rocío.",
+      "Aquella en la cual se condensa el vapor de agua.",
+      "Aquella en la cual se evapora el agua.",
+      "Aquella en la cual se condensa la niebla."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "examen_158",
+    "topic": "Examen 1",
+    "text": "¿Qué explica el teorema de Bernouilli acerca de la presión y la velocidad?",
+    "options": [
+      "Si disminuye la velocidad del aire, disminuye la presión.",
+      "Si aumenta la velocidad del aire, aumenta la presión.",
+      "Si disminuye la velocidad del aire, aumenta la presión y viceversa."
+    ],
+    "correctIndex": 2
+  },
+  {
     "id": "examen_159",
     "topic": "Examen 1",
-    "text": "¿Cuál es el procedimiento correcto a seguir, en caso de que saltase un “circuit breaker” y quedase desconectado?",
+    "text": "La función del compresor es:",
     "options": [
-      "Volvemos a introducir el CB y si salta de nuevo, avisamos al comandante",
-      "Desconectar el aparato y no utilizarlo más",
-      "El comandante deberá ser informado y pediremos su autorización para volverlo a conectar",
-      "Anotarlo en el LogBook y llegados a tierra comentárselo al comandante."
+      "Aumentar la velocidad del volumen del aire.",
+      "Comprimir y quemar aire.",
+      "Comprimir y enviar el aire a la cámara de combustión.",
+      "Disminuir la presión del volumen del aire."
     ],
     "correctIndex": 2
   },
   {
     "id": "examen_160",
     "topic": "Examen 1",
-    "text": "En caso de amaraje, es muy importante ordenar a los pasajeros que:",
+    "text": "El movimiento del avión alrededor de su eje longitudinal (X) se llama:",
     "options": [
-      "No se coloquen el chaleco hasta haber salido del avión",
-      "Lleven consigo todo lo que consideren conveniente de cara a la supervivencia",
-      "Que no abran las salidas de emergencia bajo ningún concepto",
-      "A los pasajeros que evacuan por los planos, la importancia de hacerlo por el borde de ataque"
+      "Alabeo.",
+      "Cabeceo.",
+      "Guiñada."
     ],
     "correctIndex": 0
   },
   {
     "id": "examen_161",
     "topic": "Examen 1",
-    "text": "Si tuviésemos la necesidad de emplear el chaleco salvavidas, para su correcta utilización será necesario:",
+    "text": "Las reglas de la OACI referentes a los TCP se establecen en el:",
     "options": [
-      "Inflarlo dentro del avión antes de salir.",
-      "Salir con él en la mano y ponérnoslo e inflarlo cuando estemos en el agua.",
-      "Sacarlo de su alojamiento, ponérnoslo, ajustarlo bien e inflarlo fuera del avión.",
-      "Primero se lo pondremos a los niños que lo puedan necesitar y luego nos lo pondremos nosotros."
+      "Anexo 6.",
+      "Anexo 10.",
+      "Anexo 15.",
+      "Anexo 12."
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "examen_162",
     "topic": "Examen 1",
-    "text": "¿Cuál es el procedimiento habitual en la comprobación prevuelo de los megáfonos?",
+    "text": "De acuerdo con la Ley de Navegación Aérea de España, el personal de vuelo es:",
     "options": [
-      "Comprobar si tiene pilas",
-      "Comprobar si está en su sitio",
-      "Ubicarlo en compañía del sobrecargo para así dar fe de su correcta comprobación",
-      "Ubicación correcta y apretando el gatillo se hace audible un clic, lo que significa que tiene pilas y está operativo."
+      "Toda persona que se encuentra al servicio de una empresa de transporte aéreo.",
+      "Toda persona que ejerce una actividad de servicio de transporte aéreo de manera remunerada.",
+      "Toda persona que, teniendo los títulos adecuados, ejerce funciones a bordo.",
+      "Toda persona que está en posesión de una licencia aeronáutica."
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen_163",
     "topic": "Examen 1",
-    "text": "¿De qué color son las etiquetas de las Mercancías Peligrosas de la Clase 6 (Sustancias tóxicas y sustancias infecciosas)?",
-    "options": ["Verde.", "Rojo", "Amarillo y Blanco", "Blanco"],
-    "correctIndex": 3
+    "text": "La Federal Aviation Administration (FAA) es:",
+    "options": [
+      "La máxima autoridad aeronáutica norteamericana.",
+      "La administración de líneas aéreas regulares americanas.",
+      "La Federación Aeronáutica Asiática.",
+      "La Autoridad de Aviación Civil Internacional-"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_164",
     "topic": "Examen 1",
-    "text": "La clase 5 de la clasificación de MMPP en función del riesgo que supone su transporte, corresponde a:",
-    "options": ["Sólidos inflamables.", "ComburIentes. (con i)", "Líquidos inflamables.", "Todas son incorrectas"],
-    "correctIndex": 1
+    "text": "La Comisión encargada de gestionar las notificaciones de sucesos para su posterior análisis se llama:",
+    "options": [
+      "CEANITA.",
+      "CEETA.",
+      "CIAIAC."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_165",
     "topic": "Examen 1",
-    "text": "El servicio de búsqueda y salvamento (S.A.R. Search and Rescue) tiene por misión localizar aeronaves siniestradas y hacer llegar lo más rápidamente posible ayuda. Para ello cuenta con:",
+    "text": "Considere el siguiente ejemplo: Air Berlin transporta pasajeros entre Palma de Mallorca e Ibiza ¿Qué libertad del aire ampara este vuelo?",
     "options": [
-      "Jefatura a nivel nacional, Centros Coordinadores de Salvamento (RCC), Centros Secundarios de Salvamento y medios aéreos de búsqueda y rescate y red de comunicaciones.",
-      "Jefatura a nivel nacional, Centros Coordinadores de Salvamento y medios aéreos y terrestres de búsqueda y rescate",
-      "Jefatura a nivel provincial, Centros Coordinadores de Salvamento (RCA) y Centros Secundarios de Salvamento (RCS) así como medios aéreos de búsqueda y rescate.",
-      "Jefatura a nacional, Asamblea y Centros de Activación de Emergencias."
+      "Séptima.",
+      "Octava.",
+      "Tercera.",
+      "Primera."
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_166",
     "topic": "Examen 1",
-    "text": "La insubordinación o alzamiento contra la autoridad, incluida la autoridad del comandante de una aeronave se llama:",
-    "options": ["Apoderamiento ilícito", "Sedición", "Desacato", "Alzamiento"],
-    "correctIndex": 1
+    "text": "Una vez realizado el asegurado de cabina antes del despegue y el aterrizaje, qué es lo primero que deben hacer los TCPs:",
+    "options": [
+      "Notificar cabina asegurada.",
+      "Sentarse y asegurarse con sus cinturones.",
+      "Masticar chicle para evitar un barotrauma.",
+      "Esperar la señal de \"Abróchense los Cinturones\" para sentarse."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_167",
     "topic": "Examen 1",
-    "text": "¿Qué condiciones han de cumplir los embalajes?",
+    "text": "¿Desde dónde deben operarse las señales de \"Abróchense los Cinturones\" y \"No Fumar\"?",
     "options": [
-      "Deben ser de buena calidad y cerrar de modo seguro",
-      "Si están en contacto con mercancías peligrosas, deben ser resistentes a toda reacción química con ellas.",
-      "El material de relleno o absorbente no reaccionará peligrosamente con los recipientes",
-      "Todas son correctas"
+      "Saltan solas automáticamente.",
+      "Desde el panel del sobrecargo.",
+      "Desde el cockpit."
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen_168",
     "topic": "Examen 1",
-    "text": "Si durante un vuelo, un pasajero presentase una crisis de epilepsia. ¿Cuál de los siguientes medicamentes podríamos administrarle?",
-    "options": ["Valium", "Fortasec", "Gluscomón", "Aspirina"],
-    "correctIndex": 0
+    "text": "¿Cada cuánto tiempo es necesario realizar el chequeo en la cabina de mando?",
+    "options": [
+      "Cada 60 minutos.",
+      "Cada 45 minutos.",
+      "Cada 30 minutos.",
+      "Cada 20 minutos."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen_169",
     "topic": "Examen 1",
-    "text": "Señala cuál de las siguientes medicaciones no está indicada para el tratamiento de una crisis alérgica:",
-    "options": ["Polaramine", "Urbasón", "Digoxina", "Adrenalina"],
-    "correctIndex": 2
+    "text": "Una vez en la oficina, ¿qué información y de qué tipo nos darán en el briefing?",
+    "options": [
+      "Información sobre carga de combustible.",
+      "Información sobre tiempos de vuelo, condiciones meteorológicas, tipo de servicio, pasajeros especiales y cualquier otra información relevante para el vuelo."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_170",
     "topic": "Examen 1",
-    "text": "Ante un pasajero que presenta una crisis hipertensiva, ¿Qué medicamento de los siguientes está contraindicado administrárselo?",
-    "options": ["Captopril", "Adrenalina", "Adalat", "Seguril"],
-    "correctIndex": 1
+    "text": "Si observamos que un pasajero está consumiendo alcohol de una botella de su propiedad, deberemos:",
+    "options": [
+      "Comunicárselo al comandante.",
+      "Informarle de que está prohibido consumir alcohol no vendido por la compañía, y si no cesa su actitud, le invitaremos a abandonar la aeronave.",
+      "Informarle que está prohibido consumir alcohol no vendido por la compañía, y si no cesa en su actitud, avisaremos al comandante y le requisaremos la botella para entregársela a la llegada."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_171",
     "topic": "Examen 1",
-    "text": "¿Qué podemos utilizar para desinfectar una herida?",
-    "options": ["Clorina", "Cristalmina", "Algodón", "A y B son correctas"],
-    "correctIndex": 3
+    "text": "Los signos y síntomas de una despresurización explosiva incluyen:",
+    "options": [
+      "Taponamiento de oídos y lento aumento del nivel de ruido.",
+      "Taponamiento de oídos, brusco aumento del nivel de ruido y fuerte sensación de calor.",
+      "Ruido intenso en cabina, asfixia e hipoxia, daño en los oídos y abundante niebla en cabina.",
+      "Taponamiento de las vías nasales con sangrado y brusco aumento del nivel de ruido en cabina."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_172",
     "topic": "Examen 1",
-    "text": "Si durante un vuelo un pasajero comienza a presentar mareos o vértigos debido a que el avión está pasando una zona de turbulencias, le daremos:",
-    "options": ["Valium", "Caproamín", "Methergin", "Stugeron"],
-    "correctIndex": 3
+    "text": "¿De cuántos FAKs (botiquines de primeros auxilios) deberá estar equipado, como mínimo, un avión con 399 asientos?",
+    "options": [
+      "De 4.",
+      "De 3.",
+      "De 2.",
+      "De 1."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_173",
     "topic": "Examen 1",
-    "text": "El Valium se le administrará a un pasajero con:",
-    "options": ["Convulsiones", "Ansiedad", "Una hipertensión arterial severa", "Todas son correctas"],
+    "text": "En caso de pasajeros INAD (no admitidos en destino) no peligrosos, ¿hay limite de número en en vuelo?",
+    "options": [
+      "No más del 10% de la capacidad del avión.",
+      "No existe límite de número.",
+      "El máximo por aeronave son 2 con 2 escoltas de la compañía.",
+      "Nunca más del 50% de la capacidad del avión."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen_174",
     "topic": "Examen 1",
-    "text": "A un pasajero que presenta acidez gástrica, debemos darle:",
-    "options": ["Almax", "Priperam", "Abundante agua", "A y C son ciertas"],
+    "text": "Las cuerdas de las que disponen algunos modelos de avión para ayudarnos a evacuar a través de las OWE reciben el nombre de:",
+    "options": [
+      "Escape ropes.",
+      "Cuerdas de salida.",
+      "Cuerdas de evacuación.",
+      "Cuerdas de emergencia."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen_175",
     "topic": "Examen 1",
-    "text": "El Polaramine debemos administrárselo a una persona que presenta:",
-    "options": ["Una reacción alérgica", "Cefálea", "Vómitos", "Vértigo"],
-    "correctIndex": 0
+    "text": "¿Cómo se pueden abrir las PSUs situadas en la Cabina de Pasajeros?",
+    "options": [
+      "Mediante un interruptor ON/OFF situado en un cajetín.",
+      "Desde el panel del sobrecargo.",
+      "Con un objeto punzante o MRT."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_176",
     "topic": "Examen 1",
-    "text": "Un dolor de cabeza puede aliviarse con:",
-    "options": ["Apiretal", "Termalgin", "Nolotil", "Todas ellas"],
-    "correctIndex": 3
+    "text": "El Debriefing es la reunión que mantiene la tripulación:",
+    "options": [
+      "Antes del vuelo.",
+      "Después del vuelo.",
+      "Durante el vuelo.",
+      "Está mal escrito, es briefing."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_177",
     "topic": "Examen 1",
-    "text": "A un pasajero al que le damos una Valeriana o un Valium, presenta:",
-    "options": ["Vómitos", "Una crisis de ansiedad", "Un Infarto", "Una lipotimia"],
-    "correctIndex": 1
+    "text": "Sabemos que una persona respira:",
+    "options": [
+      "Mirando, escuchando y sintiendo el aire y los movimientos respiratorios.",
+      "Comprobando su presión sanguínea.",
+      "Comprobando su pulso central."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_178",
     "topic": "Examen 1",
-    "text": "A un pasajero al que le hemos administrado Valium, le hemos aislado la vía aérea y colocado un tubo de Guedel a modo de mordedor, hemos apartado todas las cosas que hay a su alrededor para evitar golpes y le hemos puesto oxígeno, será porque esa persona presenta:",
-    "options": ["Desmayo", "Convulsiones", "Shock", "Hemorragia"],
-    "correctIndex": 1
+    "text": "La maniobra de Heimlich se utiliza para:",
+    "options": [
+      "Extraer un cuerpo extraño alojado en la vía aérea.",
+      "Introducir una sonda vesical.",
+      "Tomar la tensión arterial.",
+      "Abrir la vía aérea."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_179",
     "topic": "Examen 1",
-    "text": "Cualquier bulto considerado mercancía peligrosa deberá ir marcado con:",
+    "text": "Un pasajero está sufriendo una arritmia conocida como bradicardia cuando su corazón late a un ritmo:",
     "options": [
-      "Tipo de embalaje.",
-      "Nombre de la empresa expedidora, remitente y destinatario.",
-      "Número ONU y/o denominación del artículo.",
-      "Todas las respuestas son correctas."
+      "Superior a 100 latidos/minuto.",
+      "Superior a 60 latidos/minuto.",
+      "Inferior a 60 latidos/minuto.",
+      "Inferior a 100 latidos/minuto."
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen_180",
     "topic": "Examen 1",
-    "text": "Según el teorema de Bernoulli:",
+    "text": "¿Qué células sanguíneas son las encargadas de la coaguylación en el organismo?",
     "options": [
-      "A más velocidad del aire, más presión.",
-      "A más presión, más velocidad del aire.",
-      "A más velocidad del aire, menor presión.",
-      "Todas las respuestas son falsas."
+      "Los glóbulos blancos o leucocitos.",
+      "Los glóbulos rojos o hematíes.",
+      "Las plaquetas o trombocitos.",
+      "El plasma."
     ],
     "correctIndex": 2
   },
   {
     "id": "examen_181",
     "topic": "Examen 1",
-    "text": "La fuerza que se opone al empuje durante un vuelo a altitud de crucero y debidamente nivelado se denomina:",
-    "options": ["Resistencia", "Tracción", "Aceleración", "Sustentación"],
+    "text": "La alteración más común sufrida en vuelo cuando se atraviesan turbulencias es:",
+    "options": [
+      "La ansiedad.",
+      "La claustrofobia.",
+      "Los infartos.",
+      "Las convulsiones."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen_182",
     "topic": "Examen 1",
-    "text": "Uno de los mandos de vuelos situados en el borde de ataque del ala y que ayudan a la sustentación del avión son llamados:",
-    "options": ["Flaps", "Slaps", "Slats", "Spoiler"],
-    "correctIndex": 2
+    "text": "¿Cómo podemos ayudar a un pasajero que sufre un ataque epiléptico con convulsiones?",
+    "options": [
+      "Sujetarle rápidamente para que no se mueva mucho.",
+      "No impedir la crisis y retirar objetos que pudieran lesionarle."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_183",
     "topic": "Examen 1",
-    "text": "¿Cómo se manipulan los mandos del timón de profundidad?",
-    "options": ["Moviendo la palanca de izquierda a derecha", "Moviendo la palanca hacia delante o hacia detrás", "Accionando los pedales", "Extendiendo los flaps"],
+    "text": "¿Dónde está situado el diafragma?",
+    "options": [
+      "Envolviendo el corazón.",
+      "Entre el tórax y el abdomen.",
+      "Envolviendo los pulmones."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen_184",
     "topic": "Examen 1",
-    "text": "Si un cohete despegara de la Tierra, con destino al espacio, ¿en qué orden se iría encontrando las diferentes capas de la atmósfera?",
+    "text": "La trombosis venosa profunda (TVP) es:",
     "options": [
-      "Troposfera, estratosfera, mesosfera, termosfera, exosfera.",
-      "Troposfera, termosfera, mesosfera, estratosfera, exosfera",
-      "Estratosfera, mesosfera, exosfera, termosfera, troposfera.",
-      "Exosfera, estratosfera, mesosfera, troposfera, termosfera."
+      "Una manera de circular la sangre.",
+      "Una enfermedad cerebral.",
+      "Una complicación vascular.",
+      "Falta de oxígeno en la sangre."
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen_185",
     "topic": "Examen 1",
-    "text": "¿Cuántos grados gira la Tierra en 1 hora?",
-    "options": ["10º", "15º", "30º", "20º"],
-    "correctIndex": 1
+    "text": "¿Cómo definirias la sinapsis?",
+    "options": [
+      "Zona cerebral donde se dan los procesos intelectuales.",
+      "Lugar donde se organiza y coordinan los movimientos.;Conexión funcional entre dos neuronas.",
+      "Conexión funcional entre dos neuronas.",
+      "Lugar donde se organiza y coordinan los movimientos."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "examen_186",
     "topic": "Examen 1",
-    "text": "La hora local en el meridiano 0 (Greenwich) corresponde a las 17:30, ¿qué hora es a 30 grados este?",
-    "options": ["Las 16.30h", "Las 17.30h", "Las 19.30h", "Es la misma"],
-    "correctIndex": 2
+    "text": "Para evitar el contagio por cólera, entre otros, se ha de:",
+    "options": [
+      "Hervir bien el agua y lavarse las manos habitualmente.",
+      "No es necesario tomar medidas higiénicas, basta con vacunarse.",
+      "Tomar fruta cortada a la que haya dado el aire.",
+      "No respirar en la misma habitación que una persona infectada de cólera."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_187",
     "topic": "Examen 1",
-    "text": "Las articulaciones se encuentran:",
-    "options": ["En los tejidos musculares.", "Recubriendo el sistema nervioso.", "Entre los huesos.", "Entre los ligamentos."],
+    "text": "El color de fondo de las etiquetas de clase 5 es:",
+    "options": [
+      "Blanco y rojo.",
+      "Azul.",
+      "Amarillo.",
+      "Naranja."
+    ],
     "correctIndex": 2
   },
   {
     "id": "examen_188",
     "topic": "Examen 1",
-    "text": "¿Qué es lo más importante durante la reanimación cardiaca?",
+    "text": "¿Qué documentación es requerida para el despacho de una mercancía peligrosa?",
     "options": [
-      "Usar desfibriladores nada más empezar",
-      "Esperar a los equipos de emergencia sin actuar",
-      "Mantener la circulación",
-      "Poner a la víctima en la posición denominada: trendelenburg"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "examen_189",
-    "topic": "Examen 1",
-    "text": "La definición de contrato de transporte aéreo explica que:",
-    "options": [
-      "Es aquel en el que una persona o entidad se obliga, a cambio de un precio, a trasladar de un lugar a otro, en una aeronave, a una persona o bienes determinados o ambos a la vez.",
-      "La respuesta a) es correcta añadiendo además la necesidad de existir un documento que así lo determina, llamado billete de pasaje.",
-      "Es aquel a través del cual una compañía aérea se compromete al transporte de pasajeros y no de mercancías a cualquier punto geográfico, sin la necesidad de realizarlo en aeronaves.",
-      "Todas son falsas"
+      "Un certificado de la Guardia Civil.",
+      "Declaración del expedidor y el NOTOC.",
+      "Un informe médico de potenciales riesgos para la salud."
     ],
     "correctIndex": 1
   },
   {
+    "id": "examen_189",
+    "topic": "Examen 1",
+    "text": "¿Cuántas clases de mercancías peligrosas hay?",
+    "options": [
+      "7.",
+      "10.",
+      "9.",
+      "12."
+    ],
+    "correctIndex": 2
+  },
+  {
     "id": "examen_190",
     "topic": "Examen 1",
-    "text": "A la hora de calcular la cantidad a indemnizar por parte del transportista en caso de lesión o muerte, se utiliza una unidad común para todos los países europeos:",
+    "text": "Las etiquetas de las divisiones 6.2 pueden tener unas dimensiones mínimas de:",
     "options": [
-      "Dicha unidad se denomina porte aéreo.",
-      "Dicha unidad se denomina derecho especial de giro.",
-      "Dicha unidad se denomina derecho de giro, y su valor lo determina el país que esté presidiendo la comunidad europea en el momento de aplicar la indemnización.",
-      "La indemnización se determina en función del valor de la moneda del país donde se produce el incidente o accidente que requiere indemnización."
+      "15x15 cm.",
+      "5x5 cm.",
+      "1x1 cm.",
+      "2x2 cm."
     ],
     "correctIndex": 1
   },
   {
     "id": "examen_191",
     "topic": "Examen 1",
-    "text": "¿Qué clave identifica a un PRM por su sordera?",
-    "options": ["BED", "BLND", "DEAF", "MEDA"],
-    "correctIndex": 2
+    "text": "Las normas internacionales sobre mercancías peligrosas están reguladas en el:",
+    "options": [
+      "Anexo 15.",
+      "Anexo 28.",
+      "Anexo 17.",
+      "Anexo 18."
+    ],
+    "correctIndex": 3
   },
   {
     "id": "examen_192",
     "topic": "Examen 1",
-    "text": "En el transporte de carga, ¿qué documento se considera contrato de transporte?",
-    "options": ["La carta de porte aéreo.", "El billete.", "Talón de equipajes.", "Ninguna de las anteriores es cierta."],
+    "text": "Todos los miembros de la tripulación de cabina deben llevar puestos sus uniformes de tripulantes de cabina de la compañía:",
+    "options": [
+      "Siempre, para ser identificados como miembros de la tripulación de cabina de pasajeros.",
+      "No es obligatorio que sea el de la compañía, con tal de que vayan uniformados igual.",
+      "Solo en vuelos comerciales."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen_193",
     "topic": "Examen 1",
-    "text": "¿Cómo se llama la capa de la atmósfera en la que transcurren normalmente los vuelos comerciales?",
-    "options": ["Estratosfera.", "Tropopausa.", "Troposfera.", "Mesosfera."],
-    "correctIndex": 2
+    "text": "Los entrenamientos de refresco se imparten cuando el TCP:",
+    "options": [
+      "Cada 6 meses de trabajo efectivo para no olvidar conceptos.",
+      "Lleva más de 6 meses alejado de sus funciones.",
+      "Cada vez que se cambia de tipo de avión dentro de la misma compañía.",
+      "Va a volar en época estival donde hay mucha más actividad."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_194",
     "topic": "Examen 1",
-    "text": "¿Dónde se sitúa la ozonosfera?",
-    "options": ["La troposfera.", "La estratosfera.", "La termosfera.", "La ionosfera."],
-    "correctIndex": 1
+    "text": "En el Airbus 350 de fuselaje ancho, configurado con 366 asientos de pasajeros, el número de TCPs mínimo requerido será de:",
+    "options": [
+      "8.",
+      "6.",
+      "5."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "examen_195",
     "topic": "Examen 1",
-    "text": "¿Cuál es la duración mínima del oxígeno de emergencia o suplementario para pasajeros?:",
-    "options": ["15 minutos", "10 minutos", "20 minutos", "25 minutos"],
-    "correctIndex": 0
+    "text": "¿Cuál será la duración mínima de los equipos de oxígeno de protección para la tripulación?",
+    "options": [
+      "10 minutos.",
+      "15 minutos.",
+      "25 minutos.",
+      "20 minutos."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_196",
     "topic": "Examen 1",
-    "text": "La salida de sangre pulsátil de una herida nos indica que el sangrado es:",
-    "options": ["Venoso", "Arterial", "Capilar Venoso", "Capilar arterial"],
+    "text": "De acuerdo con la clasificación europea, ¿de qué clase es un fuego cuyo combustible son metales combustibles como el magnesio o el potasio?",
+    "options": [
+      "Clase C.",
+      "Clase D.",
+      "Clase B.",
+      "Clase A."
+    ],
     "correctIndex": 1
   },
   {
     "id": "examen_197",
     "topic": "Examen 1",
-    "text": "¿Por encima de qué altitud entramos en la llamada 'fase crítica' por hipoxia?:",
-    "options": ["10.000 ft", "12.000 ft", "15.000 ft", "20.000 ft"],
+    "text": "Para que el oxígeno de la PBE fluya, hemos de:",
+    "options": [
+      "No hemos de hacer nada. Una vez puesta la capucha fluye automáticamente.",
+      "Una vez puesta la capucha tiraremos de la anilla a nuestra derecha.",
+      "Para que el oxígeno salga hay que tirar de los dos cordones que cuelgan a los lados de la cabeza."
+    ],
     "correctIndex": 0
   },
   {
     "id": "examen_198",
     "topic": "Examen 1",
-    "text": "La aerocinetosis está relacionada con:",
-    "options": ["Gases internos", "Falta de humedad", "Respiración lenta", "Mareos repentinos"],
-    "correctIndex": 3
+    "text": "En supervivencia en zona ártica ¿qué tipo de hielo debemos utilizar para conseguir agua potable?",
+    "options": [
+      "Ningún tipo de hielo es potable.",
+      "Hielo viejo marino.",
+      "Cualquier tipo de hielo.",
+      "Hielo nuevo marino."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_199",
     "topic": "Examen 1",
-    "text": "De acuerdo con la clasificación europea, ¿cómo clasificaríamos un fuego originado en un compartimento eléctrico o electrónico?",
-    "options": ["Clase A", "Clase D", "Clase C", "Clase E"],
-    "correctIndex": 2
+    "text": "¿Se dispondrá de medios para achicar el agua que haya podido entrar en la balsa dentro de la bolsa de supervivencia?",
+    "options": [
+      "No.",
+      "Sí.",
+      "Solo en las balsas adicionales.",
+      "Solo en las rampas balsa."
+    ],
+    "correctIndex": 1
   },
   {
     "id": "examen_200",
     "topic": "Examen 1",
-    "text": "La evacuación total de pasaje y tripulación en una emergencia ha de durar menos de:",
-    "options": ["90 minutos", "90 segundos", "9 segundos", "60 segundos"],
-    "correctIndex": 1
+    "text": "Los supervivientes de un posible accidente hacen una señal en forma de V. Esto significa que:",
+    "options": [
+      "Necesitan ayuda.",
+      "No hay heridos.",
+      "Necesitan ayuda médica.",
+      "No hay supervivientes."
+    ],
+    "correctIndex": 0
   }
 ]

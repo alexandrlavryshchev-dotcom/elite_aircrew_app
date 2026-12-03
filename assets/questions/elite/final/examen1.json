@@ -225,7 +225,7 @@
       "El Copiloto.",
       "Personas enfermas, ancianos o impedidos."
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_20",
@@ -570,7 +570,7 @@
       "Comida y bebida para todas las plazas y durante 7 días.",
       "Botiquín de primeros auxilios y kit de supervivencia."
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "examen_50",

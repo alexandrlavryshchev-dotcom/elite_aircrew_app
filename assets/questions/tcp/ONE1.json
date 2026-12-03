@@ -1,603 +1,603 @@
 [
   {
-    "id": "tcp2_001",
-    "topic": "General",
+    "id": "one1_1",
+    "topic": "ONE1",
     "text": "El objetivo primario de la existencia a bordo de un avión de un TCP es:",
     "options": [
-      "Atender a las tareas relacionadas con el servicio al pasajero",
       "Asumir el control de la cabina de pasajeros en cualquier situación de emergencia",
+      "Atender a las tareas relacionadas con el servicio al pasajero",
       "Repartir bebidas, comidas, periódicos...",
       "Ser la imagen de la compañía"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
-    "id": "tcp2_002",
-    "topic": "Seguridad",
+    "id": "one1_2",
+    "topic": "ONE1",
     "text": "La seguridad en un vuelo depende de:",
     "options": [
+      "La seguridad de las aeronaves utilizadas",
       "La seguridad de las operaciones",
       "La seguridad de las operaciones y de las personas",
-      "La seguridad de las operaciones, de las personas y de las infraestructuras",
-      "La seguridad de las aeronaves utilizadas"
+      "La seguridad de las operaciones, de las personas y de las infraestructuras"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
-    "id": "tcp2_003",
-    "topic": "Operaciones",
-    "text": "¿Cuál/es son las fases críticas de un vuelo?",
+    "id": "one1_3",
+    "topic": "ONE1",
+    "text": "¿Cuál/es son las fases críticas de un vuelo?:",
     "options": [
+      "Los despegues abortados",
       "Los despegues y aterrizajes",
-      "Los descensos de emergencia",
       "Las turbulencias",
-      "Los despegues abortados"
+      "Los descensos de emergencia"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_004",
-    "topic": "Normativa",
-    "text": "Los procedimientos incluidos por el operador se clasifican en:",
+    "id": "one1_4",
+    "topic": "ONE1",
+    "text": "Los procedimientos que el operador debe incluir en el Manual de Operaciones y en el Manual de la Tripulación de Cabina de Pasajeros o equivalente se clasifican en:",
     "options": [
-      "Procedimientos normales, anormales y de emergencia",
       "Procedimientos normales y de emergencia",
       "Procedimientos habituales y extraordinarios",
-      "Procedimientos de tripulación técnica y de cabina"
+      "Procedimientos normales, anormales y de emergencia",
+      "Procedimientos de la tripulación técnica y de la tripulación de cabina de pasajeros"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_005",
-    "topic": "Equipos",
+    "id": "one1_5",
+    "topic": "ONE1",
     "text": "Los puestos de TCP están equipados con:",
     "options": [
-      "Arnés de seguridad, luz de lectura, sistema de O2, chaleco, interfono y reposacabezas",
       "Arnés de seguridad, luz de lectura, sistema de O2 y extintor",
-      "Arnés de seguridad, chaleco, reposapiés y sistema de O2",
-      "Arnés de seguridad, reposacabezas, chaleco y sistema fijo de O2"
+      "Arnés de seguridad, luz de lectura, sistema de O2, chaleco, interfono y reposacabezas",
+      "Arnés de seguridad, reposacabezas, chaleco y sistema fijo de O2",
+      "Arnés de seguridad, chaleco, reposapiés y sistema de O2"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_006",
-    "topic": "Normativa",
-    "text": "Al número máximo de pasajeros admisibles se puede añadir:",
+    "id": "one1_6",
+    "topic": "ONE1",
+    "text": "Al número máximo de pasajeros admisibles de acuerdo con el certificado de tipo de avión se puede añadir:",
     "options": [
-      "Los SOD",
       "Los TCP",
-      "Los bebés",
-      "Los niños hasta 4 años"
+      "Los SOD",
+      "Los niños hasta 4 años",
+      "Los bebés"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
-    "id": "tcp2_007",
-    "topic": "Normativa",
-    "text": "El operador garantizará que ningún TCP opere en más de:",
+    "id": "one1_7",
+    "topic": "ONE1",
+    "text": "De acuerdo con lo dispuesto en la normativa vigente, y con carácter general, el operador garantizará que ningún miembro de la tripulación de cabina de un avión opere en más de:",
     "options": [
-      "Un tipo de aeronave",
       "Dos tipos de aeronaves",
       "Tres tipos de aeronaves",
-      "No hay limitación"
+      "No hay limitación",
+      "Un tipo de aeronave"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_008",
-    "topic": "Medicina Aeronáutica",
-    "text": "Caducidad del certificado médico clase 2 si el TCP tiene 28 años:",
+    "id": "one1_8",
+    "topic": "ONE1",
+    "text": "Para poder ejercer las funciones de tripulante de cabina de pasajeros, los TCPs deben ser titulares de un certificado médico de clase 2. ¿Cuándo caducará el certificado si el TCP tiene 28 años?:",
     "options": [
       "Cuando cumple 30 años",
-      "Cuando cumple 32 años",
+      "Cuando cumpla 33 años",
       "Cuando cumpla 29 años",
-      "Cuando cumpla 33 años"
+      "Cuando cumple 32 años"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_009",
-    "topic": "Normativa",
-    "text": "EU-OPS 1990: la tripulación de cabina se calcula según grupos de:",
+    "id": "one1_9",
+    "topic": "ONE1",
+    "text": "De acuerdo con la normativa vigente EU-OPS 1990, el número de tripulantes de cabina de pasajeros que conformarán la tripulación de una aeronave, se calculará, entre otros criterios, teniendo en cuenta la capacidad de la aeronave por grupos o fracciones de:",
     "options": [
-      "60 pasajeros",
+      "60 asientos",
       "50 asientos",
       "50 pasajeros",
-      "60 asientos"
+      "60 pasajeros"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_010",
-    "topic": "CRM",
-    "text": "¿Qué es el 'briefing'?",
+    "id": "one1_10",
+    "topic": "ONE1",
+    "text": "¿Que es el \"briefing\"?:",
     "options": [
-      "Una forma de relación de la tripulación",
-      "Procedimiento para establecer recomendaciones de seguridad",
-      "Un equipo meteorológico",
+      "Procedimiento para establecer las recomendaciones de seguridad",
+      "Un equipo meteorológico de la aeronave",
+      "Una forma de relación de los miembros de la tripulación",
       "Un tipo de vuelo transoceánico"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp2_011",
-    "topic": "CRM",
-    "text": "¿Qué es el 'debriefing'?",
-    "options": [
-      "Una forma de relación entre tripulantes",
-      "Procedimientos para analizar y corregir desviaciones",
-      "Un elemento importante de comunicación",
-      "Un tipo de operación especial"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp2_012",
-    "topic": "Operaciones",
-    "text": "Repostando con pasajeros a bordo:",
-    "options": [
-      "Pasajeros sentados sin cinturón, puertas abiertas, rampas desarmadas",
-      "Pasajeros sentados con cinturón, puertas abiertas, rampas armadas en puertas contrarias a la carga",
-      "Pasajeros sentados sin cinturón y puertas abiertas",
-      "No se repostará con pasajeros"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_013",
-    "topic": "Operaciones",
-    "text": "Antes del rodaje:",
+    "id": "one1_11",
+    "topic": "ONE1",
+    "text": "¿Qué es el \"debriefing\"?:",
     "options": [
-      "Se arman rampas y se realiza demostración",
-      "Se arman rampas",
-      "Se hace demostración de seguridad",
-      "No hay nada específico"
+      "Procedimientos para analizar, evaluar y corregir las posibles desviaciones en aras de la seguridad",
+      "Un tipo de operación especial",
+      "Una forma de relación entre los miembros de la tripulación",
+      "Un elemento específico y muy importante en el ámbito de la comunicación"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
-    "id": "tcp2_014",
-    "topic": "Equipos",
-    "text": "¿Cuándo son obligatorias las balsas?",
+    "id": "one1_12",
+    "topic": "ONE1",
+    "text": "Cuando se está repostando combustible con los pasajeros a bordo del avión se seguirá un procedimiento consistente en:",
     "options": [
-      "Nunca",
-      "Más de 50 NM de la costa",
-      "Más de 400 NM y 2 horas",
-      "Más de 200 NM y 4 horas"
+      "Los pasajeros estarán sentados sin cinturón de seguridad y las puertas abiertas",
+      "Los pasajeros estarán sentados con el cinturón de seguridad, las puertas estarán abiertas y las salidas contrarias al lado por el que se realiza la carga tendrán rampas armadas",
+      "Los pasajeros estarán sentados, sin cinturón de seguridad, las puertas estarán abiertas y las salidas que permanezcan cerradas tendrán las rampas armadas",
+      "Los pasajeros estarán sentados, sin cinturón de seguridad, las puertas estarán abiertas y las salidas que permanezcan cerradas tendrán las rampas desarmadas",
+      "No se cargará combustible con pasajeros en el avión"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
-    "id": "tcp2_015",
-    "topic": "Equipos",
-    "text": "Chalecos salvavidas según EU-OPS:",
+    "id": "one1_13",
+    "topic": "ONE1",
+    "text": "Antes de iniciar el rodaje de la aeronave para llegar a la pista de despegue:",
     "options": [
-      "Un avión deberá llevar chalecos a más de 50 NM de la costa",
-      "Durante despegue/aterrizaje sobre agua",
+      "Se armarán las rampas y se realizará la \"Demostración de Seguridad\" a los pasajeros",
+      "Se hará la \"Demostración de Seguridad\" a los pasajeros",
+      "Se armarán las rampas",
+      "No hay nada específico señalado para este momento"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "one1_14",
+    "topic": "ONE1",
+    "text": "¿Cuándo es obligatorio la presencia a bordo de balsas en el avión en rutas sobre el agua?:",
+    "options": [
+      "Nunca es obligatorio",
+      "Cuando vuelen rutas sobre el agua de más de 50 NM de la costa",
+      "Cuando vuelen rutas sobre el agua de más de 200 NM y 4 horas entre un aeropuerto y otro",
+      "Cuando vuelen rutas sobre el agua de más de 400 NM y 2 horas entre un aeropuerto y otro"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "one1_15",
+    "topic": "ONE1",
+    "text": "En relación a la normativa vigente EU-OPS, en referencia a los chalecos salvavidas, ¿cuál de las siguientes afirmaciones es cierta?:",
+    "options": [
+      "Un avión deberá llevar chalecos salvavidas cuando sobrevuela el agua a una distancia de más de 50 NM de la costa",
+      "Cuando después del despegue, o antes del aterrizaje y/o durante la aproximación de la trayectoria, el avión esté situado por encima del agua",
       "Siempre",
       "A y B son correctas"
     ],
     "correctIndex": 3
   },
   {
-    "id": "tcp2_016",
-    "topic": "Normativa",
-    "text": "Se requerirá TCP siempre que la aeronave esté configurada:",
+    "id": "one1_16",
+    "topic": "ONE1",
+    "text": "Se requerirá tripulación de cabina de pasajeros siempre que se opere una aeronave que esté configurada de la siguiente manera:",
     "options": [
-      "Para llevar pasajeros",
-      "Para un mínimo de 50 pasajeros",
-      "Para más de 19 pasajeros",
-      "Mixta, pasajeros y carga"
+      "Para llevar pasajeros únicamente",
+      "Para el transporte de un mínimo de 50 pasajeros",
+      "Cuando sea mixta, pasajeros y carga",
+      "Certificada para transportar más de 19 pasajeros"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
-    "id": "tcp2_017",
-    "topic": "Operaciones",
-    "text": "Repostaje con pasajeros:",
+    "id": "one1_17",
+    "topic": "ONE1",
+    "text": "Según el procedimiento, en caso de repostar combustible con pasajeros a bordo...:",
     "options": [
-      "FSB encendido",
-      "Se pueden usar hornos",
-      "Puertas no utilizadas cerradas con rampas desarmadas",
-      "Ninguna"
+      "Las puertas entrada/salida que no se utilicen deben permanecer cerradas con las rampas desarmadas",
+      "Se pueden utilizar los hornos para calentar comida",
+      "Los letreros de \"abróchense el cinturón\" deben estar encendidos",
+      "Las puertas entrada/salida que no se utilicen deben permanecer cerradas con las rampas armadas",
+      "Ninguna es correcta"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
-    "id": "tcp2_018",
-    "topic": "Operaciones",
-    "text": "Rampa en puertas de servicio durante repostaje:",
+    "id": "one1_18",
+    "topic": "ONE1",
+    "text": "¿Cómo debe estar la rampa (en las puertas de servicio) en caso de que estemos repostando combustible con pasajeros a bordo?",
     "options": [
-      "Armada",
-      "Desarmada",
-      "Desarmada, blocada y libre de obstáculos",
-      "Desarmada, desblocada y libre de obstáculos"
+      "Deberá estar desarmada, desblocada y libre de obstáculos",
+      "Deberá estar desarmada, blocada y libre de obstáculos",
+      "Deberá estar desarmada",
+      "Deberá estar armada",
+      "Deberá estar armada, blocada y libre de obstáculos"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_019",
-    "topic": "Operaciones",
-    "text": "Pasajeros durante repostaje:",
+    "id": "one1_19",
+    "topic": "ONE1",
+    "text": "En el caso de estar repostando con pasajeros a bordo, éstos deberán permanecer en sus asientos con los cinturones de seguridad:",
     "options": [
-      "Abrochados",
-      "Apretados fuerte",
       "Como deseen",
+      "Apretados fuertemente",
+      "Abrochados",
       "Desabrochados"
     ],
     "correctIndex": 3
   },
   {
-    "id": "tcp2_020",
-    "topic": "Normativa",
-    "text": "Está totalmente prohibido fumar...",
+    "id": "one1_20",
+    "topic": "ONE1",
+    "text": "Está totalmente prohibido fumar en una aeronave...",
     "options": [
-      "En vuelos de más de tres horas",
-      "Desde que se entra hasta que se sale",
-      "En zonas determinadas",
-      "Cuando lo indique el Comandante"
+      "Cuando lo indique expresamente el Comandante",
+      "Desde que se entra a la misma hasta que se sale",
+      "En vuelos de más de tres horas de duración",
+      "En espacios determinados de la aeronave"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_021",
-    "topic": "Operaciones",
-    "text": "Durante repostaje deberán permanecer TCP y al menos:",
+    "id": "one1_21",
+    "topic": "ONE1",
+    "text": "Durante el repostado con pasajeros a bordo, deberá permanecer en el avión la tripulación de cabina de pasajeros y al menos...",
     "options": [
+      "Todos los tripulantes técnicos",
       "Un tripulante técnico",
-      "Dos tripulantes técnicos",
-      "Un técnico y mecánico",
-      "Todos"
+      "Un tripulante técnico y el mecánico de a bordo",
+      "Dos tripulantes técnicos"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_022",
-    "topic": "Seguridad",
-    "text": "Instrucciones antes del despegue deben incluir:",
+    "id": "one1_22",
+    "topic": "ONE1",
+    "text": "Las instrucciones dadas a los pasajeros antes del despegue, contendrán como mínimo los siguientes elementos:",
     "options": [
-      "Tabaco, asientos, salidas y senda luminosa",
-      "Salidas, equipaje, asientos y folleto",
-      "Asientos, cinturón y salidas",
-      "Tabaco, asientos, salidas, senda, equipaje, electrónicos y folleto"
+      "Reglamentación del uso del tabaco, posición de los asientos, situación de las salidas de emergencia, conocimiento y uso de la senda luminosa de evacuación",
+      "Reglamentación del uso de tabaco, posición de los asientos, situación de las salidas de emergencia, conocimiento y uso de la senda luminosa de evacuación, colocación del equipaje de mano, restricciones en el uso de equipos electrónicos y situación del folleto de instrucciones de seguridad",
+      "Posición de los asientos, uso del cinturón y situación de las salidas de emergencia",
+      "Situación de las salidas de emergencia, colocación del equipaje de mano, posición de los asientos y situación del folleto de seguridad"
     ],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_023",
-    "topic": "Seguridad",
-    "text": "Instrucciones de seguridad habladas o audiovisuales:",
+    "id": "one1_23",
+    "topic": "ONE1",
+    "text": "Los pasajeros deben recibir instrucciones de seguridad habladas o mediante una presentación audiovisual:",
     "options": [
+      "Antes del despegue y antes del aterrizaje",
+      "Ninguna es cierta",
       "Antes del despegue",
-      "Antes del despegue y aterrizaje",
-      "Antes/después de despegue y aterrizaje",
-      "Ninguna"
+      "Antes del despegue, después del despegue, antes del aterrizaje y después del aterrizaje"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
-    "id": "tcp2_024",
-    "topic": "Normativa",
-    "text": "Teléfonos móviles pueden usarse:",
+    "id": "one1_24",
+    "topic": "ONE1",
+    "text": "Los teléfonos móviles, de acuerdo con la normativa española, pueden ser utilizados en las aeronaves:",
     "options": [
+      "Siempre",
       "Nunca",
-      "Desde cierre hasta apertura de puertas",
-      "Siempre",
-      "Con autorización de tripulación"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_025",
-    "topic": "Equipos",
-    "text": "¿Cuándo son obligatorios los chalecos salvavidas?",
-    "options": [
-      "Siempre",
-      "Rutas sobre el agua > 50NM",
-      "Rutas sobre el agua > 100NM",
-      "Rutas sobre el agua > 200NM"
+      "Siempre que se tenga autorización de la tripulación",
+      "Desde que se cierran las puertas para despegar hasta que se abren las puertas después del aterrizaje"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_026",
-    "topic": "Operaciones",
-    "text": "¿Con cuánto tiempo se da la señal de despegue?",
+    "id": "one1_25",
+    "topic": "ONE1",
+    "text": "¿Cuándo es obligatorio la presencia a bordo de chalecos salvavidas?",
     "options": [
-      "No existe previo aviso",
+      "Siempre",
+      "Cuando se vuele en rutas por encima del agua de más de 50NM",
+      "Cuando se vuele en rutas por encima del agua de mas de 100NM",
+      "Cuando se vuele en rutas por encima del agua de más de 200NM"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_26",
+    "topic": "ONE1",
+    "text": "¿Con cuánto tiempo de antelación se dará la señal de despegue?",
+    "options": [
       "30 segundos",
-      "1 minuto",
-      "5 minutos"
+      "5 minutos",
+      "No existe previo aviso ni \"call out\" antes del despegue",
+      "1 minuto"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_027",
-    "topic": "Operaciones",
-    "text": "Antes del aterrizaje, el TCP se sujeta con arnés:",
+    "id": "one1_27",
+    "topic": "ONE1",
+    "text": "Momentos antes del aterrizaje, ¿cuándo debe sujetarse el TCP con el atalaje de seguridad?",
     "options": [
-      "Tras encenderse cinturones",
-      "Tras terminar servicio",
-      "Tras terminar comprobaciones y avisar cabina asegurada",
-      "Cuando crea"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp2_028",
-    "topic": "Operaciones",
-    "text": "Se enciende señal cinturones, el TCP designado:",
-    "options": [
-      "Da anuncio",
-      "No da aviso",
-      "Solo señal basta",
-      "Depende avión"
+      "Inmediatamente después de que terminen las comprobaciones de seguridad de la cabina de pasajeros y haya notificado al Comandante que la cabina está asegurada",
+      "Puede hacerlo cuando crea correspondiente",
+      "Inmediatamente después de que se encienda la señal de \"abróchense el cinturón\"",
+      "Inmediatamente después de terminar el servicio"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_029",
-    "topic": "Operaciones",
-    "text": "TCP sentados hasta:",
+    "id": "one1_28",
+    "topic": "ONE1",
+    "text": "Al encenderse la señal de cinturones el TCP designado:",
     "options": [
-      "Avión parado totalmente",
-      "Aterrizaje",
-      "Orden del comandante",
-      "Salir de pista"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "tcp2_030",
-    "topic": "Normativa",
-    "text": "Reglas prioritarias en caso de conflicto:",
-    "options": [
-      "Las del operador",
-      "Las de seguridad de operación",
-      "Las del servicio a bordo",
-      "Las de IATA"
+      "No dará ningún aviso a no ser que lo crea oportuno",
+      "Dará el anuncio correspondiente por megafonía",
+      "Es suficiente con la señal encendida",
+      "Depende del tipo de avión"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_031",
-    "topic": "Seguridad",
-    "text": "¿Qué puede usarse en crucero?",
+    "id": "one1_29",
+    "topic": "ONE1",
+    "text": "Los TCPs deberán permanecer sentados y con los atalajes abrochados desde que terminan la revisión de seguridad de la cabina antes del aterrizaje hasta que:",
     "options": [
-      "Móviles",
-      "Coches RC",
+      "Lo ordene el Comandante",
+      "El avión se pare totalmente",
+      "El avión haya aterrizado",
+      "El avión salga de pista de vuelo"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_30",
+    "topic": "ONE1",
+    "text": "Valore cuál es el conjunto de reglas, de las que se enumera a continuación, que ha de seguirse en primer lugar en el caso de que existan interferencias entre ellas:",
+    "options": [
+      "Las relacionadas con la seguridad de la operación",
+      "Las que establecen las condiciones del servicio a bordo",
+      "Las establecidas por la Asociación Mundial de Compañías Aéreas",
+      "Las establecidas por el operador en el Manual correspondiente"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "one1_31",
+    "topic": "ONE1",
+    "text": "¿Cuál de los siguientes elementos se puede utilizar en crucero (vuelo recto y nivelado) porque no interfieren el los instrumentos de navegación del avión?",
+    "options": [
+      "Reproductor mp3",
       "Walkie Talkie",
-      "mp3"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_032",
-    "topic": "Operaciones",
-    "text": "Fallo del PA, señal de inminencia de despegue:",
-    "options": [
-      "Megáfono",
-      "FSB dos veces",
-      "No fumar dos veces",
-      "5-6 timbres"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_033",
-    "topic": "Operaciones",
-    "text": "El copiloto ocupará:",
-    "options": [
-      "Asiento delantero derecho",
-      "Asiento delantero izquierdo",
-      "Trasero",
-      "Asignado por comandante"
+      "Coches activados y dirigidos por control remoto",
+      "Teléfonos móviles"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_034",
-    "topic": "Pasajeros",
-    "text": "PMR: limitaciones de plazas:",
+    "id": "one1_32",
+    "topic": "ONE1",
+    "text": "En caso de fallo del sistema de P.A y una vez informado de ello el sobrecargo ¿cómo se hará saber al resto de los TCPs la inminencia del despegue?",
     "options": [
-      "No obstruir equipos de emergencia",
-      "No impedir evacuación",
-      "No impedir funciones tripulación",
-      "Todas"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_035",
-    "topic": "Pasajeros",
-    "text": "Pasajero con discapacidad sensorial:",
-    "options": [
-      "Explicar procedimientos",
-      "Ayuda con comida",
-      "Asistencia adecuada",
-      "Todas"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_036",
-    "topic": "Pasajeros",
-    "text": "Pasajero con perro guía:",
-    "options": [
-      "Perro con bozal, collar y correa",
-      "Pasajero junto al perro",
-      "Sin cargo",
-      "Todas"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp2_037",
-    "topic": "Emergencias",
-    "text": "Primeras premisas en una emergencia:",
-    "options": [
-      "Serenidad, sentido común, responsabilidad y disciplina",
-      "Salir por primera salida disponible",
-      "Improvisación y responsabilidad",
-      "Sentido común y asertividad"
+      "Encendiendo y apagando 2 veces la señal de no fumar",
+      "Con 5 o 6 timbres de llamada",
+      "Encendiendo y apagando 2 veces la señal de cinturones",
+      "Diciendo por el megáfono \"despegue inmediato\""
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_038",
-    "topic": "Emergencias",
-    "text": "Uniforme completo en emergencia:",
+    "id": "one1_33",
+    "topic": "ONE1",
+    "text": "Como norma general, el Copiloto ocupará el asiento:",
     "options": [
-      "Estética",
-      "Política comercial",
-      "Ser mejor identificados",
-      "No es necesario"
+      "Delantero izquierdo de la cabina de mando",
+      "Delantero derecho de la cabina de mando",
+      "Trasero y/o centro de la cabina de mando",
+      "El que le asigne el Comandante ese día"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_34",
+    "topic": "ONE1",
+    "text": "Cuando se transporten PMR se han de tener en cuenta determinadas limitaciones en la asignación de plazas:",
+    "options": [
+      "No ocuparán plazas que impidan la evacuación de emergencia",
+      "Todas son correctas",
+      "No ocuparán plazas que obstruyan el acceso a los equipos de emergencia",
+      "No ocuparán plazas que impidan ejercer sus funciones a la tripulación"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_35",
+    "topic": "ONE1",
+    "text": "Si un pasajero presenta una discapacidad sensorial el personal de la compañía aérea deberá:",
+    "options": [
+      "Ofrecerle un adecuado nivel de asistencia durante el vuelo",
+      "Todas son correctas",
+      "Ayudarle con los envases de comida",
+      "Explicarle los procedimientos en caso de emergencia"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_36",
+    "topic": "ONE1",
+    "text": "Si un pasajero viaja con su perro-guía o perro de asistencia...",
+    "options": [
+      "Todas son correctas",
+      "El pasajero irá junto al perro en el lugar asignado por la tripulación",
+      "El perro deberá ir debidamente equipado con bozal, collar y correa",
+      "El perro deberá embarcar sin cargo adicional"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "one1_37",
+    "topic": "ONE1",
+    "text": "¿Cuáles son las primeras premisas en una emergencia?",
+    "options": [
+      "Valorando la improvisación y la responsabilidad",
+      "Sentido común, responsabilidad y asertividad absoluta",
+      "Salir de la forma más efectiva por la primera salida de emergencia disponible",
+      "Serenidad, sentido común, sentido de la responsabilidad y disciplina"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "one1_38",
+    "topic": "ONE1",
+    "text": "En una emergencia, ¿porqué los TCPs deben llevar el uniforme reglamentario completo?",
+    "options": [
+      "Por razones de estética e imagen",
+      "Por razones de política comercial de la compañía",
+      "Para ser mejor identificados",
+      "No hay que preocuparse del uniforme"
     ],
     "correctIndex": 2
   },
   {
-    "id": "tcp2_039",
-    "topic": "Evacuación",
-    "text": "Pasajeros deben esperar sentados hasta:",
+    "id": "one1_39",
+    "topic": "ONE1",
+    "text": "En una evacuación de emergencia los TCPs deberán informar al pasaje que permanezcan sentados aunque el avión esté totalmente parado hasta...",
     "options": [
-      "Orden de evacuación",
-      "Ver fuego",
-      "Llegar bomberos",
-      "Abrir salidas"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "tcp2_040",
-    "topic": "Evacuación",
-    "text": "Tripulantes técnicos ayudarán:",
-    "options": [
-      "Tan pronto como posible",
-      "Justo antes de salir",
-      "No ayudarán",
-      "Ninguna"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "tcp2_041",
-    "topic": "Equipos",
-    "text": "Ubicación de hachas:",
-    "options": [
-      "Armarios de emergencia",
-      "Compartimentos de servicio",
-      "Cabina de vuelo",
-      "Compartimento acorazado"
+      "Que se abran las salidas de emergencia",
+      "Que se vea fuego",
+      "Que se ordene la evacuación de emergencia",
+      "Que vengan los bomberos"
     ],
     "correctIndex": 2
   },
   {
-    "id": "tcp2_042",
-    "topic": "Evacuación",
-    "text": "Salidas NO utilizables en amerizaje:",
+    "id": "one1_40",
+    "topic": "ONE1",
+    "text": "¿Cuándo ayudarán los tripulantes técnicos en una evacuación?",
     "options": [
-      "Traseras",
-      "Sobre alas",
-      "Cabina mando",
-      "Bajo el agua o castigadas por oleaje"
+      "No ayudarán en una evacuación",
+      "Tan pronto la situación lo permita",
+      "Justo antes de salir de la aeronave",
+      "Ninguna es correcta"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_41",
+    "topic": "ONE1",
+    "text": "Para romper puertas de compartimentos o cortar paneles dentro del avión en caso de emergencia, el avión irá dotado de un número de hachas calculado según el número de pasajeros que pueda transportar. Estas hachas en situación normal están situadas en:",
+    "options": [
+      "Los compartimentos de servicio del avión",
+      "En un compartimento especialmente acorazado para evitar su uso fraudulento",
+      "Los armarios y boxes que contienen el equipo de emergencia",
+      "La cabina de vuelo"
     ],
     "correctIndex": 3
   },
   {
-    "id": "tcp2_043",
-    "topic": "Evacuación",
-    "text": "Salida idónea en evacuación al mar:",
+    "id": "one1_42",
+    "topic": "ONE1",
+    "text": "¿Qué salida de emergencia no se abrirán en un amerizaje?",
     "options": [
-      "Sobre planos",
-      "L2 y R2",
-      "Ventanas cockpit",
-      "Cualquier vía es idónea"
+      "Las situadas sobre los planos",
+      "Las de cabina de mando",
+      "Las que estén total o parcialmente bajo el agua o castigadas por el oleaje",
+      "Las traseras"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
-    "id": "tcp2_044",
-    "topic": "Equipos",
-    "text": "Medios de flotación en amerizaje:",
+    "id": "one1_43",
+    "topic": "ONE1",
+    "text": "En una evacuación en el mar, ¿cuál sería la salida de emergencia idónea?",
     "options": [
-      "Chalecos adulto, niño, cunas flotantes y balsas",
-      "Chalecos adulto, cunas y balsas",
-      "Chalecos y balsas",
-      "Solo chalecos"
+      "Cualquier vía de escape es una salida idónea en todos los casos",
+      "Las salidas de emergencia situadas en/sobre los planos",
+      "Las ventanas de cockpit",
+      "Las puertas L2 y R2"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "tcp2_045",
-    "topic": "Equipos",
-    "text": "¿Inflar chaleco dentro del avión?",
+    "id": "one1_44",
+    "topic": "ONE1",
+    "text": "Para los casos de un amerizaje de emergencia, los aviones han de ir dotados de medios de flotación. Estos serán los siguientes:",
     "options": [
+      "Chalecos salvavidas y balsas salvavidas",
+      "Chalecos salvavidas de adultos, chalecos salvavidas de niños, cunas flotantes y balsas salvavidas",
+      "Chalecos salvavidas de adultos, cunas flotantes y balsas salvavidas"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "one1_45",
+    "topic": "ONE1",
+    "text": "¿Se puede inflar un chaleco dentro del avión?",
+    "options": [
+      "Sí, pero solo niños, bebés y minusválidos que inflarán una sola cámara",
+      "Sí, pero solo en caso de emergencia",
       "No, nunca",
-      "Sí, solo en emergencia",
-      "Sí, solo niños/bebés/PMR una cámara",
-      "Si lo autoriza sobrecargo"
+      "Sí, siempre y cuando lo autorice el Sobrecargo"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tcp2_046",
-    "topic": "Equipos",
-    "text": "¿Se pueden usar chalecos de demostración?",
+    "id": "one1_46",
+    "topic": "ONE1",
+    "text": "¿Pueden utilizarse los chalecos empleados en las demostraciones de seguridad?",
     "options": [
-      "Perfectamente utilizables",
-      "No pueden usarse",
-      "Solo comprobando su estado",
-      "Solo tripulación"
+      "Sólo después de comprobar su estado",
+      "No pueden utilizarse",
+      "Solo por la tripulación",
+      "Son perfectamente utilizables"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_047",
-    "topic": "Equipos",
-    "text": "Chalecos tripulación vs pasajeros:",
+    "id": "one1_47",
+    "topic": "ONE1",
+    "text": "¿Los chalecos salvavidas de la tripulación y los de pasajeros son exactamente iguales?",
     "options": [
-      "Exactamente iguales",
-      "Tripulación: rojo/naranja, pasajeros: amarillo",
-      "Tripulación: amarillo, pasajeros: naranja",
-      "Tripulación más robustos"
+      "Sí, siempre",
+      "No, ya que el color de los chalecos de la tripulación es de color anaranjado o rojo, mientras que el de los pasajeros es de color amarillo",
+      "No, ya que el color de los chalecos de la tripulación es de color amarillo, mientras que el de los pasajeros es de color anaranjado"
     ],
     "correctIndex": 1
   },
   {
-    "id": "tcp2_048",
-    "topic": "Evacuación",
-    "text": "Color de luces durante alarma de evacuación:",
-  },
-  "options": [
-  "Azules",
-  "Blancas intermitentes",
-  "Rojas",
-  "Rojas intermitentes"
-],
-  "correctIndex": 3
-  },
-  {
-    "id": "tcp2_049",
-    "topic": "Seguridad",
-    "text": "Amenaza de explosivo en tierra (premisa falsa):",
+    "id": "one1_48",
+    "topic": "ONE1",
+    "text": "¿De que color se encenderán las luces en caso de que se active el Sistema de Alarma de Evacuación?",
     "options": [
-      "El pasaje debe abandonar la aeronave",
-      "El pasajero no debe llevar equipaje de mano",
-      "El comandante determina evacuación",
-      "No se reembarcará equipaje no identificado"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tcp2_050",
-    "topic": "Equipos",
-    "text": "Finalidad principal del megáfono:",
-    "options": [
-      "Dirigirse al pasaje en operación normal",
-      "No es obligatorio",
-      "Ayuda para evacuación",
-      "Medio de comunicación entre TCPs"
+      "Blancas intermitentes",
+      "Rojas",
+      "Rojas intermitentes",
+      "Azules"
     ],
     "correctIndex": 2
+  },
+  {
+    "id": "one1_49",
+    "topic": "ONE1",
+    "text": "En el caso de amenaza de explosivo a bordo, con conocimiento de este hecho por parte del Comandante y el avión en tierra, señala la premisa que es falsa:",
+    "options": [
+      "No se reembarcará el equipaje que no haya sido identificado",
+      "El pasaje debe ser instruido para abandonar la aeronave",
+      "El Comandante determinará el procedimiento de evacuación",
+      "El pasajero no debe llevar consigo el equipaje de mano"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "one1_50",
+    "topic": "ONE1",
+    "text": "¿Cuál es la finalidad principal del megáfono?",
+    "options": [
+      "Es una ayuda para la evacuación",
+      "Dirigirse al pasaje en operación normal",
+      "No es obligatorio llevar megáfono",
+      "Se emplea como medio de comunicación entre los TCPs a modo de interfono"
+    ],
+    "correctIndex": 0
   }
 ]

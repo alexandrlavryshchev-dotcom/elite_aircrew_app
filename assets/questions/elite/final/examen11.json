@@ -60,7 +60,7 @@
     "topic": "Examen 3",
     "text": "Las puertas de los aviones se enumeran:",
     "options": ["De atrás hacia delante.", "De delante hacia atrás.", "De derecha a izquierda.", "Pares a la derecha e impares a la izquierda."],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen3_10",
@@ -116,7 +116,7 @@
     "topic": "Examen 3",
     "text": "¿Qué indica el encendido y apagado intermitente de las luces de “cinturones” en vuelo?",
     "options": ["Es la señal para adoptar la postura de protección para el impacto.", "Es la señal que nos indica una turbulencia imprevista.", "Es la señal para que la tripulación auxiliar ocupe sus puestos de emergencia.", "Es la señal para que el sobrecargo acuda inmediatamente a Cockpit."],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen3_18",
@@ -158,7 +158,7 @@
     "topic": "Examen 3",
     "text": "¿Cómo se identificará a un pasajero incapaz de subir, bajar o desplazarse dentro de una aeronave sin ayuda?",
     "options": ["WCHS.", "WCHR.", "WCHC.", "STCR."],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen3_24",

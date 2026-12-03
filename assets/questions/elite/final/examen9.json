@@ -137,7 +137,7 @@
     "topic": "Examen 2",
     "text": "Ante un amaraje previsto que requiera que un PRM se coloque el chaleco salvavidas, este:",
     "options": ["Se podrá inflar antes de salir del avión.", "Nunca se inflarán antes de salir del avión.", "Da igual cuando se inflen, lo importante es que lo lleve puesto.", "El chaleco de los PRMs se infla automáticamente al detectar el agua."],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "examen2_21",
@@ -165,14 +165,14 @@
     "topic": "Examen 2",
     "text": "¿En qué circunstancias de las planteadas se realizan los chequeos previos al vuelo?",
     "options": ["Las realizará únicamente la tripulación que realice el primer vuelo del día.", "Únicamente es necesario cuando el avión viene de hangares.", "Cuando durante la rotación programada se realiza un cambio de avión.", "Previo a cada uno de los vuelos que realice ese avión ese día."],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen2_25",
     "topic": "Examen 2",
     "text": "¿Qué tendremos en cuenta antes de armar una rampa?",
     "options": ["Que la presión del manómetro sea correcta.", "Que no esté ya armada.", "Que no hay finger o escalera acoplada a la puerta.", "Que el avión ya está rodando."],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen2_26",
@@ -193,7 +193,7 @@
     "topic": "Examen 2",
     "text": "Si un pasajero sufre una crisis de hiperglucemia en pleno vuelo hemos de:",
     "options": ["Suministrar agua con azúcar.", "Solicitar un sanitario a bordo, pues necesita que le inyecten insulina.", "Colocarle en PLS y asegurar la vía aérea.", "Abrigarlo bien."],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "examen2_29",
@@ -319,7 +319,7 @@
     "topic": "Examen 2",
     "text": "¿Qué incluye la comprobación pre vuelo en relación con el hacha/pata de cabra?",
     "options": ["Presencia.", "Presencia y precinto.", "Precinto.", "Presencia, precinto y ubicación."],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "examen2_47",
@@ -333,7 +333,7 @@
     "topic": "Examen 2",
     "text": "¿Cuál es la duración mínima de una bengala día/noche?",
     "options": ["Unos 60 segundos.", "Unos 15 segundos.", "Unos 30 segundos.", "Unos 2 minutos."],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "examen2_49",

@@ -109,7 +109,7 @@
     "topic": "Examen General",
     "text": "Antes de iniciar el rodaje de la aeronave por pista:",
     "options": ["Los TCPs deben realizar la demostración de seguridad", "Los TCPs deben armar las rampas", "El Comandante debe dar a los pasajeros la información sobre el vuelo", "Los TCPs deben estar sentados y asegurados en sus transportines"],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "general_17",
@@ -144,7 +144,7 @@
     "topic": "Examen General",
     "text": "Una vez iniciada una evacuación:",
     "options": ["Puede suspenderse si consideramos que el peligro ya ha pasado", "No deberá interrumpirse nunca, aunque el peligro ya haya pasado", "Puede detenerse solo si lo ordena el Comandante", "Lo que nos dejemos en el avión no podremos volver a recogerlo en ningún momento"],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "general_22",

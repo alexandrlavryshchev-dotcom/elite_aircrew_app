@@ -1,63 +1,78 @@
 [
   {
-    "id": "examen_general_1",
+    "id": "general7_1",
     "topic": "Examen General",
     "text": "El convenio de Varsovia trata de:",
     "options": [
+      "Las cuantias de las indemnizaciones por despido improcedente de los miembros de las tripulaciones",
       "Responsabilidad del transportista frente a los pasajeros y sus mercancías",
       "Normativa Internacional del Transporte Aéreo",
-      "Responsabilidad del Comandante frente a un accidente por el transporte de mercancías peligrosas",
-      "Las cuantias de las indemnizaciones por despido improcedente de los miembros de las tripulaciones"
+      "Responsabilidad del Comandante frente a un accidente por el transporte de mercancías peligrosas"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "examen_general_2",
+    "id": "general7_2",
     "topic": "Examen General",
     "text": "El órgano propulsor de un motor de reacción es:",
-    "options": ["El compresor", "La hélice", "La tobera", "La turbina"],
+    "options": [
+      "La turbina",
+      "El compresor",
+      "La helice",
+      "La tobera"
+    ],
     "correctIndex": 3
   },
   {
-    "id": "examen_general_3",
+    "id": "general7_3",
     "topic": "Examen General",
     "text": "Una milla nautica (1NM) equivale a:",
-    "options": ["1,582 KM", "1,852 m", "1,852 Km", "118,520 cm"],
-    "correctIndex": 2
+    "options": [
+      "1,582 KM",
+      "118,520 cm",
+      "1,852 m",
+      "1,852 Km"
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "examen_general_4",
+    "id": "general7_4",
     "topic": "Examen General",
     "text": "¿Que significa la palabra ELEVACIÓN?",
     "options": [
       "Distancia vertical de un punto con la superficie terrestre",
-      "Distancia vertical de un punto con relación al nivel del mar",
       "Distancia vertical de un punto sobre la superficie terrestre y el nivel del mar",
+      "Distancia vertical de un punto con relación al nivel del mar",
       "Ninguna de las respuestas anteriores es correcta"
     ],
     "correctIndex": 1
   },
   {
-    "id": "examen_general_5",
+    "id": "general7_5",
     "topic": "Examen General",
     "text": "¿Que es un KT?",
     "options": [
       "Medida de altura",
-      "Medida de longitud",
       "Medida de la velocidad del sonido",
-      "Ninguna de las anteriores es correcta"
+      "Ninguna de las anteriores es correcta",
+      "Medida de longitud"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
-    "id": "examen_general_6",
+    "id": "general7_6",
     "topic": "Examen General",
     "text": "La velocidad que podemos observar en el anemómetro es la:",
-    "options": ["IAS", "TAS", "MACH", "GS"],
+    "options": [
+      "IAS",
+      "MACH",
+      "GS",
+      "TAS"
+    ],
     "correctIndex": 0
   },
   {
-    "id": "examen_general_7",
+    "id": "general7_7",
     "topic": "Examen General",
     "text": "El APU (Auxiliary Power Unit) es:",
     "options": [
@@ -69,259 +84,339 @@
     "correctIndex": 3
   },
   {
-    "id": "examen_general_8",
+    "id": "general7_8",
     "topic": "Examen General",
     "text": "¿Cuantos grados centigrados serian 50ºF?",
-    "options": ["15ºC", "10ºC", "20ºC", "25ºC"],
+    "options": [
+      "20ºC",
+      "15ºC",
+      "25ºC",
+      "10ºC"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "general7_9",
+    "topic": "Examen General",
+    "text": "¿Las libertades del aire consideradas como técnicas son?",
+    "options": [
+      "Tercera, Cuarta y Quinta",
+      "Todas",
+      "Primera y Segunda",
+      "Primera"
+    ],
     "correctIndex": 2
   },
   {
-    "id": "examen_general_9",
-    "topic": "Examen General",
-    "text": "¿Las libertades del aire consideradas como técnicas son?",
-    "options": ["Primera", "Primera y Segunda", "Tercera, Cuarta y Quinta", "Todas"],
-    "correctIndex": 3
-  },
-  {
-    "id": "examen_general_10",
+    "id": "general7_10",
     "topic": "Examen General",
     "text": "Un avión de bandera Española transporta pasajeros desde Genova hasta Madrid. Esta haciendo uso de:",
     "options": [
-      "Tercera libertad del aire",
       "Cuarta libertad del aire",
-      "Quinta libertad del aire",
-      "Sexta libertad del aire"
+      "Tercera libertad del aire",
+      "Sexta libertad del aire",
+      "Quinta libertad del aire"
     ],
     "correctIndex": 0
   },
   {
-    "id": "examen_general_11",
+    "id": "general7_11",
     "topic": "Examen General",
     "text": "Los miembros de la tripulación no deberán consumir alcohol ¿Desde cuantas horas antes del vuelo?",
-    "options": ["12 Horas", "8 Horas", "10 Horas", "24 Horas"],
+    "options": [
+      "8 Horas",
+      "10 Horas",
+      "12 Horas",
+      "24 Horas"
+    ],
     "correctIndex": 0
   },
   {
-    "id": "examen_general_12",
+    "id": "general7_12",
     "topic": "Examen General",
     "text": "¿Que es un MEDA?",
     "options": [
-      "Una tarjeta de seguro internacional",
-      "Medicación Asistida para un PAX",
       "Un medico a bordo",
-      "Aquel pasajero que requiere autorización medica para volar"
+      "Aquel pasajero que requiere autorización medica para volar",
+      "Una tarjeta de seguro internacional",
+      "Medicación Asistida para un PAX"
     ],
-    "correctIndex": 3
-  },
-  {
-    "id": "examen_general_13",
-    "topic": "Examen General",
-    "text": "La hemoglobina tiene una afinidad por el monoxido de carbono con respecto a la de oxigeno. Por un factor de:",
-    "options": ["100-120", "200-210", "300", "10-20"],
     "correctIndex": 1
   },
   {
-    "id": "examen_general_14",
+    "id": "general7_13",
+    "topic": "Examen General",
+    "text": "La hemoglobina tiene una afinidad por el monoxido de carbono con respecto a la de oxigeno. Por un factor de:",
+    "options": [
+      "200-210",
+      "100-120",
+      "300",
+      "10-20"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "general7_14",
     "topic": "Examen General",
     "text": "Señala la correcta:",
     "options": [
       "Las venas salen del corazón",
-      "Las venas entran en el corazón",
       "Algunas venas salen y otras entran",
-      "Ninguna es correcta"
+      "Ninguna es correcta",
+      "Las venas entran en el corazón"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
-    "id": "examen_general_15",
+    "id": "general7_15",
     "topic": "Examen General",
     "text": "Las dos regiones mas vulnerables de la columna vertebral son:",
     "options": [
       "Región lumbar y dorsal",
+      "Ninguna es correcta",
       "Región dorsal y sacra",
-      "Región cervical y lumbar",
-      "Ninguna es correcta"
+      "Región cervical y lumbar"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
-    "id": "examen_general_16",
+    "id": "general7_16",
     "topic": "Examen General",
     "text": "El T.U.C a 40.000 pies es de:",
-    "options": ["1 a 2 minutos", "2 a 4 minutos", "15 a 20 segundos", "40 a 60 segundos"],
+    "options": [
+      "2 a 4 minutos",
+      "15 a 20 segundos",
+      "40 a 60 segundos",
+      "1 a 2 minutos"
+    ],
     "correctIndex": 1
   },
   {
-    "id": "examen_general_17",
+    "id": "general7_17",
     "topic": "Examen General",
     "text": "Llamamos Cianosis a:",
     "options": [
       "Coloración amarillenta de los ojos",
-      "Palidez de la piel y las mucosas",
       "Coloración azulada de la piel y la mucosidad",
+      "Palidez de la piel y las mucosas",
       "Ninguna de las anteriores"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "general7_18",
+    "topic": "Examen General",
+    "text": "La trombosis venosa profunda (TVP) es:",
+    "options": [
+      "Una forma de circulacion de la sangre",
+      "Una complicación vascular",
+      "Una enfermedad veterinaria",
+      "Una enfermedad cerebral"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "general7_19",
+    "topic": "Examen General",
+    "text": "¿Cuantos megáfonos debe llevar un avión de 80 asientos de pasajeros?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "general7_20",
+    "topic": "Examen General",
+    "text": "¿Con cuanto tiempo de antelación se dará la señal de despegue?",
+    "options": [
+      "No existe ningún aviso previo ni call out previo al despegue",
+      "5 min",
+      "30 seg",
+      "1 min"
     ],
     "correctIndex": 2
   },
   {
-    "id": "examen_general_18",
+    "id": "general7_21",
     "topic": "Examen General",
-    "text": "La trombosis venosa profunda (TVP) es:",
-    "options": [
-      "Una complicación vascular",
-      "Una enfermedad cerebral",
-      "Una forma de circulacion de la sangre",
-      "Una enfermedad veterinaria"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "examen_general_19",
-    "topic": "Examen General",
-    "text": "¿Cuantos megáfonos debe llevar un avión de 80 asientos de pasajeros?",
-    "options": ["4", "3", "2", "1"],
-    "correctIndex": 3
-  },
-  {
-    "id": "examen_general_20",
-    "topic": "Examen General",
-    "text": "¿Con cuanto tiempo de antelación se dará la señal de despegue?",
-    "options": ["No existe ningún aviso previo ni call out previo al despegue", "30 seg", "1 min", "5 min"],
-    "correctIndex": 0
-  },
-  {
-    "id": "examen_general_21",
-    "topic": "Examen General",
-    "text": "Hasta cuando se debe mantener la posición de impacto?",
+    "text": "¿Hasta cuando se debe mantener la posición de impacto?",
     "options": [
       "Hasta que hayan pasado los impactos mas fuertes y duros",
       "Hasta que el avión se haya parado completamente",
       "Hasta que se apague la señal de NO SMOKING",
       "Las respuestas A y C son correctas"
     ],
-    "correctIndex": 0
-  },
-  {
-    "id": "examen_general_22",
-    "topic": "Examen General",
-    "text": "Para que un avión sea certificado deberá demostrarse que es posible abandonarlo por la totalidad de los pasajeros, excluidos los menores de dos años y la tripulación, utilizando el 50 % de las salidas de emergencia en un tiempo igual o inferior a:",
-    "options": ["60 seg", "90 seg", "120 seg", "150 seg"],
     "correctIndex": 1
   },
   {
-    "id": "examen_general_23",
+    "id": "general7_22",
+    "topic": "Examen General",
+    "text": "Para que un avión sea certificado deberá demostrarse que es posible abandonarlo por la totalidad de los pasajeros, excluidos los menores de dos años y la tripulación, utilizando el 50 % de las salidas de emergencia en un tiempo igual o inferior a :",
+    "options": [
+      "120 seg",
+      "150 seg",
+      "90 seg",
+      "60 seg"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "general7_23",
     "topic": "Examen General",
     "text": "¿Cuanto dura el sistema de O2 del pasaje?",
     "options": [
-      "Al menos unos 15 minutos",
-      "Mas de 20 minutos",
       "Lo que se tarde durante el descenso de emergencia",
-      "Lo que establezca el MBO y la tripulación técnica"
+      "Lo que establezca el MBO y la tripulación técnica",
+      "Al menos unos 15 minutos",
+      "Mas de 20 minutos"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
-    "id": "examen_general_24",
+    "id": "general7_24",
     "topic": "Examen General",
     "text": "Si se produce un fuego en la cabina de pasajeros, este deberá ser atacado por:",
     "options": [
-      "Por el primer TCP que lo vea",
-      "Por el Sobrecargo",
       "Por el TCP mas antiguo",
+      "Por el Sobrecargo",
+      "Por el primer TCP que lo vea",
       "El tripulante de mayores aptitudes"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
-    "id": "examen_general_25",
+    "id": "general7_25",
     "topic": "Examen General",
     "text": "El fuego se combate atacando:",
     "options": [
       "Su contorno y los alrededores",
-      "La base del mismo",
       "La zona mas caliente y azulada",
-      "La parte superior del mismo"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "examen_general_26",
-    "topic": "Examen General",
-    "text": "Una de las frecuencias de radiobaliza es de:",
-    "options": ["120.5 Mhz", "121.5 Mhz", "122.5 Mhz", "125.5 Mhz"],
-    "correctIndex": 1
-  },
-  {
-    "id": "examen_general_27",
-    "topic": "Examen General",
-    "text": "Entre las señales visuales que pueden utilizar los supervivientes de un accidente para hacer indicaciones a quienes los buscan desde el aire, se encuentra la V, que significa:",
-    "options": ["Necesitamos ayuda medica", "Necesitamos ayuda", "Estamos todos bien", "Necesitamos ayuda alimenticia"],
-    "correctIndex": 1
-  },
-  {
-    "id": "examen_general_28",
-    "topic": "Examen General",
-    "text": "¿Es verdadera la sentencia: `` Si no tiene agua no coma´´?",
-    "options": ["Es falsa", "Es verdadera", "Depende de las circunstancias", "Dicha afirmación no tiene ninguna relación"],
-    "correctIndex": 1
-  },
-  {
-    "id": "examen_general_29",
-    "topic": "Examen General",
-    "text": "¿Cual seria el deletreo correcto según el alfabeto aeronáutico de la palabra MALETA?",
-    "options": [
-      "MIKE-ALFA-LOSA-HECTOR-TIERRA-ALFA",
-      "MICROPHONE-ALFA-LIMA-ECHO-TANGO-ALFA",
-      "MICROPHONE-ALFA-LOSA-ECHO-TANGO-ALFA",
-      "MIKE-ALFA-LIMA-ECHO-TANGO-ALFA"
+      "La parte superior del mismo",
+      "La base del mismo"
     ],
     "correctIndex": 3
   },
   {
-    "id": "examen_general_30",
+    "id": "general7_26",
     "topic": "Examen General",
-    "text": "Los canales semicirculares se encuentran en:",
-    "options": ["El pabellón auricular", "El oído interno", "El oído externo", "El oído medio"],
-    "correctIndex": 1
-  },
-  {
-    "id": "examen_general_31",
-    "topic": "Examen General",
-    "text": "Un pasajero puede sufrir un ataque de taquicardia cuando su corazón late a un ritmo:",
+    "text": "Una de las frecuencias de radiobaliza es de :",
     "options": [
-      "Superior a 100 latidos por minuto",
-      "Superior a 60 latidos por minuto",
-      "Menor a 60 latidos por minuto",
-      "Menor de 100 latidos por minuto"
+      "121.5 Mhz",
+      "122.5 Mhz",
+      "120.5 Mhz",
+      "125.5 Mhz"
     ],
     "correctIndex": 0
   },
   {
-    "id": "examen_general_32",
+    "id": "general7_27",
     "topic": "Examen General",
-    "text": "El anexo 4 del convenio de Chicago corresponde a",
-    "options": ["Operación de aeronaves", "Seguridad", "Cartas aeronáuticas", "Servicio de transito aéreo"],
-    "correctIndex": 2
-  },
-  {
-    "id": "examen_general_33",
-    "topic": "Examen General",
-    "text": "¿Como se denomina el sistema de frenado que depende directamente de los motores de los aviones?",
-    "options": ["Spoilers", "Reversas", "Aerofrenos", "Ninguna de las anteriores"],
+    "text": "Entre las señales visuales que pueden utilizar los supervivientes de un accidente para hacer indicaciones a quienes los buscan desde el aire, se encuentra la V, que significa:",
+    "options": [
+      "Necesitamos ayuda alimenticia",
+      "Necesitamos ayuda",
+      "Estamos todos bien",
+      "Necesitamos ayuda medica"
+    ],
     "correctIndex": 1
   },
   {
-    "id": "examen_general_34",
+    "id": "general7_28",
     "topic": "Examen General",
-    "text": "La División 2.3 de la Clase 2 ``Gases´´, corresponde a:",
-    "options": ["Gases inflamables", "Gases no inflamables no toxicos", "Gases volatiles", "Gases tóxicos"],
+    "text": "¿Es verdadera la sentencia: `` Si no tiene agua no coma´´?",
+    "options": [
+      "Es falsa",
+      "Dicha afirmación no tiene ninguna relación",
+      "Es verdadera",
+      "Depende de las circunstancias"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "general7_29",
+    "topic": "Examen General",
+    "text": "¿Cual seria el deletreo correcto según el alfabeto aeronáutico de la palabra MALETA?",
+    "options": [
+      "MICROPHONE-ALFA-LOSA-ECHO-TANGO-ALFA",
+      "MIKE-ALFA-LIMA-ECHO-TANGO-ALFA",
+      "MIKE-ALFA-LOSA-HECTOR-TIERRA-ALFA",
+      "MICROPHONE-ALFA-LIMA-ECHO-TANGO-ALFA"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "general7_30",
+    "topic": "Examen General",
+    "text": "Los canales semicirculares se encuentran en:",
+    "options": [
+      "El oído externo",
+      "El pabellón auricular",
+      "El oído interno",
+      "El oído medio"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "general7_31",
+    "topic": "Examen General",
+    "text": "Un pasajero puede sufrir un ataque de taquicardia cuando su corazón late a un ritmo:",
+    "options": [
+      "Menor de 100 latidos por minuto",
+      "Menor a 60 latidos por minuto",
+      "Superior a 60 latidos por minuto",
+      "Superior a 100 latidos por minuto"
+    ],
     "correctIndex": 3
   },
   {
-    "id": "examen_general_35",
+    "id": "general7_32",
+    "topic": "Examen General",
+    "text": "El anexo 4 del convenio de Chicago corresponde a",
+    "options": [
+      "Operación de aeronaves",
+      "Servicio de transito aéreo",
+      "Seguridad",
+      "Cartas aeronáuticas"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "general7_33",
+    "topic": "Examen General",
+    "text": "¿Como se denomina el sistema de frenado que depende directamente de los motores de los aviones?",
+    "options": [
+      "Aerofrenos",
+      "Reversas",
+      "Spoilers",
+      "Ninguna de las anteriores"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "general7_34",
+    "topic": "Examen General",
+    "text": "La División 2.3 de la Clase 2 ``Gases´´, corresponde a:",
+    "options": [
+      "Gases tóxicos",
+      "Gases volatiles",
+      "Gases no inflamables no toxicos",
+      "Gases inflamables"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "general7_35",
     "topic": "Examen General",
     "text": "Las sustancias tóxicas, infecciosas y radioactivas de la Categoría I, usan una etiqueta color:",
-    "options": ["Blanco", "Negro", "Rojo", "Naranja"],
+    "options": [
+      "Naranja",
+      "Negro",
+      "Blanco",
+      "Rojo"
+    ],
     "correctIndex": 2
   }
 ]

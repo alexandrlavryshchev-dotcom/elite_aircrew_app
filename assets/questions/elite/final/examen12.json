@@ -122,14 +122,14 @@
     "topic": "Examen 1",
     "text": "Considere el siguiente ejemplo: Air France (matrícula francesa) toma pasajeros en Madrid para llevarlos a París y de allí a Nueva York. ¿Qué libertad del aire ampara este vuelo?",
     "options": ["Tercera.", "Sexta.", "Quinta.", "Séptima."],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "examen_66",
     "topic": "Examen 1",
     "text": "Si tenemos una aeronave de 59 asientos, ¿cuántos megáfonos llevaremos a bordo?",
     "options": ["1.", "1, aunque no es obligatorio.", "2.", "Ninguno. No es obligatorio llevarlos."],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen_67",
@@ -148,7 +148,7 @@
     "topic": "Examen 1",
     "text": "En vuelo que operen por encima de qué altura cada pasajero debe disponer de una máscara de presentación automática?",
     "options": ["Por encima de los 30.000ft.", "Por encima de los 25.000ft.", "Por encima de los 18.000ft.", "Por encima de los 20.000ft."],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_69",
@@ -167,14 +167,14 @@
       "En vuelos en los que la altitud de crucero sea superior a 15.000ft.",
       "Se realizará a criterio del Comandante."
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "examen_71",
     "topic": "Examen 1",
     "text": "Con qué periodicidad se debe realizar durante la noche una inspección a la cabina de pasajeros?",
     "options": ["Cada 60 minutos.", "Cada 30 minutos.", "Cada 15 minutos.", "Cada 120 minutos."],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "examen_72",
@@ -207,7 +207,7 @@
     "topic": "Examen 1",
     "text": "El extintor fijo de los lavabos está compuesto por:",
     "options": ["Agua.", "Halón.", "Freón.", "Halón+freón."],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "examen_76",
@@ -257,14 +257,14 @@
     "topic": "Examen 1",
     "text": "Si se realiza submarinismo, antes de realizar un vuelo hay que dejar pasar un mínimo de:",
     "options": ["6 horas.", "24 horas", "12 horas", "3 días."],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "examen_81",
     "topic": "Examen 1",
     "text": "Son signos de hipoxia, entre otros:",
     "options": ["Disnea y cianosis.", "Hormigueo en los dedos y boca y sensación de opresión.", "Ictericia de piel y mucosas.", "Erupciones en la piel con exudado."],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "examen_82",
@@ -283,7 +283,7 @@
     "topic": "Examen 1",
     "text": "A bordo, el motivo más habitual que provoca hiperventilación en el pasaje es:",
     "options": ["La altura.", "Las turbulencias.", "Los retrasos.", "El jet-lag."],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "examen_84",

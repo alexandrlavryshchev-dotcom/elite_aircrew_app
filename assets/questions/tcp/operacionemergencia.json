@@ -1,212 +1,602 @@
 [
   {
-    "id": "tcp_20",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_1",
+    "topic": "Operación de Emergencia",
+    "text": "Si en un vuelo apreciamos taponamiento de oídos y un silbido localizado, ¿qué puede estar pasando?",
+    "options": [
+      "Una despresurización explosiva.",
+      "No tiene que ser nada preocupante.",
+      "Un fallo del aire acondicionado.",
+      "Una despresurización lenta."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "operacion_emergencia_2",
+    "topic": "Operación de Emergencia",
+    "text": "Si escuchamos: “CABIN CREW, TURBULENCE”,¿qué debemos hacer?",
+    "options": [
+      "Esperar órdenes del sobrecargo.",
+      "La mitad de la tripulación recoge el servicio y la otra comprueba que los pasajeros están con el cinturón de seguridad abrochado.",
+      "Si nos encontramos en el pasillo con un trolley, lo frenaremos y nos sentaremos en cualquier asiento con el cinturón de seguridad si no pudiéramos llegar a nuestro transportín.",
+      "Comprobar que los pasajeros tienen sus cinturones abrochados."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_3",
+    "topic": "Operación de Emergencia",
+    "text": "En caso de amaraje deberíamos:",
+    "options": [
+      "Abrir la puerta y tirar del inflador manual.",
+      "Simplemente abrir la puerta.",
+      "Abrir la puerta y esperar al inflado automático.",
+      "Abrir la puerta y esperar al inflado y, en caso de que no se infle automáticamente, tirar del inflador manual."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "operacion_emergencia_4",
+    "topic": "Operación de Emergencia",
+    "text": "En caso de aborto de despegue, la tripulación de cabina de pasajeros tiene que:",
+    "options": [
+      "En caso de una situación de emergencia debe notificar inmediatamente a la tripulación de cabina de vuelo las condiciones y la naturaleza de la emergencia.",
+      "Realizará una llamada de emergencia a cabina de vuelo inmediatamente para obtener información lo antes posible.",
+      "Permanecer sentada con el arnés asegurado hasta que el avión se detenga completamente, y esperar y seguir las instrucciones de la tripulación de cabina de vuelo. En caso de una situación de emergencia debe notificar inmediatamente a la tripulación de cabina de vuelo las condiciones y la naturaleza de la emergencia.",
+      "Dejar sus asientos para evaluar aún más las condiciones y/o las reacciones de los pasajeros inmediatamente."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_5",
+    "topic": "Operación de Emergencia",
+    "text": "¿Cuánto tiempo tarda en desplegarse una rampa tipo A?",
+    "options": [
+      "4 segundos.",
+      "2 segundos.",
+      "15 segundos.",
+      "8 segundos."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "operacion_emergencia_6",
+    "topic": "Operación de Emergencia",
+    "text": "Si en una despresurización oímos “EMERGENCY DESCENT”, ¿qué callout podremos escuchar a continuación?",
+    "options": [
+      "“ATTENTION CREW, AT STATIONS” (X2).",
+      "“CABIN CREW: REPORT FOR DUTY” (X2).",
+      "Únicamente “CABIN CREW: PASSENGER OXYGEN CHECK”.",
+      "“CABIN CREW, BREATHABLE ATMOSPHERE, SECURE CABIN!” O “CABIN CREW: PASSENGER OXYGEN CHECK!”"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "operacion_emergencia_7",
+    "topic": "Operación de Emergencia",
+    "text": "Una vez oído: “PURSER TO COCKPIT, PLEASE!” (X2)",
+    "options": [
+      "El sobrecargo se pondrá en contacto con el resto de los TCP, via interfono.",
+      "El sobrecargo contactará via interfono con cabina de vuelo inmediatamente.",
+      "El sobrecargo se dirigirá inmediatamente a cabina de vuelo.",
+      "El TCP 1R avisará al sobrecargo"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_8",
+    "topic": "Operación de Emergencia",
+    "text": "¿Qué información proporcionará el comandante al sobrecargo en el apartado “INTENCIONES” del briefing NITSA?",
+    "options": [
+      "Continuar a destino, volver al origen o desviarse a un alternativo. Tipo de aterrizaje (normal, de emergencia bien sobre agua o fuera de campo).",
+      "Tiempo para acondicionar la cabina y tipo de aterrizaje.",
+      "Información suplementaria que pueda recabar la tripulación de cabina, tiempo disponible y anuncio al pasaje.",
+      "Anuncio al pasaje, naturaleza del problema y tiempo disponible."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "operacion_emergencia_9",
+    "topic": "Operación de Emergencia",
+    "text": "El comandante anuncia: “PURSER TO COCKPIT, PLEASE!” (X2), al objeto de proporcionar al sobrecargo:",
+    "options": [
+      "Información sobre condiciones climatológicas en destino.",
+      "Información sobre tiempo restante de vuelo.",
+      "El correspondiente briefing NITSA.",
+      "La postura de impacto."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_10",
+    "topic": "Operación de Emergencia",
+    "text": "Si el origen del fuego estuviera en un lavabo o en un recinto cerrado, ¿cómo debemos actuar?",
+    "options": [
+      "No hacer nada hasta recibir indicaciones del comandante.",
+      "Efectuar un anuncio por el PA para informar a los pasajeros de la situación.",
+      "Mantener cerrada la puerta del mismo hasta que se esté preparado para apagarlo.",
+      "Abrir la puerta donde esté el fuego para así eliminar los gases de la combustión."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_11",
+    "topic": "Operación de Emergencia",
+    "text": "Dentro de los roles de la tripulación de cabina durante la extinción de incendios, el TCP comunicador:",
+    "options": [
+      "Informará al TCP asistente de todo lo relacionado con la emergencia para que este vaya a cabina de vuelo e informe personalmente a los tripulantes técnicos.",
+      "Mantendrá comunicación constante con cabina de vuelo por interfono para informarles de todo lo relativo a la emergencia.",
+      "Sustituirá al TCP activo para que este informe en cabina de vuelo sobre el fuego ya que es el que lo descubre.",
+      "Una vez extinguido el fuego informará a cabina de vuelo sobre el mismo por interfono."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_12",
+    "topic": "Operación de Emergencia",
+    "text": "Funciones del TCP activo:",
+    "options": [
+      "Administra las primeras ayudas a los pasajeros.",
+      "Ayuda a la extinción.",
+      "Alerta a otros TCP, obtiene el extintor más cercano, localiza el origen del fuego, se protege y lucha contra él.",
+      "Mantiene una via de comunicación entre la cabina de pasajeros y la de vuelo a través del interfono más próximo."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_13",
+    "topic": "Operación de Emergencia",
+    "text": "Funciones del TCP asistente:",
+    "options": [
+      "Localiza inmediatamente el origen del fuego.",
+      "Responsable de la vigilancia de la zona afectada durante el resto del vuelo.",
+      "Suministra equipo extra contra incendios, retira material inflamable de la zona y está preparado para sustituir al TCP activo cuando se requiera.",
+      "Proporciona a la tripulación técnica una descripción detallada de la situación en la cabina de pasaje."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_14",
+    "topic": "Operación de Emergencia",
+    "text": "Si el fuego proviene de un PED visible o baterías de repuesto, deben enfriarse:",
+    "options": [
+      "Vertiendo hielo seco.",
+      "Aireando la zona.",
+      "Ubicando el PED o batería de repuesto dentro de una cubitera con hielo.",
+      "Vertiendo agua o líquidos no alcohólicos."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "operacion_emergencia_15",
+    "topic": "Operación de Emergencia",
+    "text": "En caso de notar taponamiento de oídos, brusco aumento del nivel de ruido o incluso una detonación como debida a una explosión, fuerte sensación de frio y eventualmente formación de niebla e iluminación de las luces de aviso a pasajeros de forma automática o manual, ¿qué puede estar sucediendo?",
+    "options": [
+      "Una descompresión lenta.",
+      "Una descompresión rápida.",
+      "Una turbulencia severa.",
+      "Un aterrizaje forzoso."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_16",
+    "topic": "Operación de Emergencia",
+    "text": "A la hora de preparar la cabina de pasaje para una evacuación, ¿qué utilizarán los TCP?",
+    "options": [
+      "El documento 9032, que se encuentra en cabina de vuelo.",
+      "La lista de preparación de la cabina de pasaje para evacuación que está ubicada en cada puesto estándar de TCP.",
+      "El manual de operaciones parte B.",
+      "El manual de operaciones parte A."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_17",
+    "topic": "Operación de Emergencia",
+    "text": "¿Cuántos PSP seleccionaremos en caso de evacuación preparada?",
+    "options": [
+      "Al menos dos por cada salida.",
+      "Uno por cada salida excepto en la puerta del sobrecargo.",
+      "Uno por cada salida cuya rampa sea balsa. En aquellas donde la rampa no sea balsa no es necesario ubicar ningún PSP.",
+      "Al menos uno por cada salida."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "operacion_emergencia_18",
+    "topic": "Operación de Emergencia",
+    "text": "¿Cuál es el briefing que recibirán los PSP asignados a salidas?",
+    "options": [
+      "Salidas sin TCP asignado: se le instruirá en la forma de abrir la salida, inflar la rampa en caso de disponer de las mismas y sobre la importancia de agilizar la evacuación. Salidas con TCP asignado: se le informará de que será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma.",
+      "Tanto con TCP asignado como sin él, ayudará en la evacuación permaneciendo en la puerta que corresponda.",
+      "Salida sin TCP asignado: ayudará a agilizar la evacuación, mientras que el pasajero que esté sentado en esa salida la abrirá. Salidas con TCP asignado: se le informará de que será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma.",
+      "Salidas sin TCP asignado: se le instruirá en la forma de abrir la salida, inflar la rampa en caso de disponer de las mismas y sobre la importancia de agilizar la evacuación. Salidas con TCP asignado: ayudará a agilizar la evacuación."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "operacion_emergencia_19",
+    "topic": "Operación de Emergencia",
+    "text": "¿Cuál es la ubicación menos peligrosa a la hora de recolocar un explosivo?",
+    "options": [
+      "El centro de la puerta delantera derecha de la cabina de pasaje.",
+      "El centro de la puerta trasera derecha de la cabina de pasaje.",
+      "El centro de la puerta trasera izquierda de la cabina de pasaje.",
+      "El baño trasero del pasillo derecho."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_20",
+    "topic": "Operación de Emergencia",
+    "text": "Si falla el sistema automático de caída de máscaras a 14.000ft, ¿de qué maneras podremos abrirlas?",
+    "options": [
+      "Manualmente, abriendo los PSU o desde cabina de vuelo por medio del selector MASK MAN ON.",
+      "Desde cabina de vuelo por medio del selector MASK MAN ON únicamente.",
+      "No existe otra forma de apertura.",
+      "Las máscaras caen a 11.300ft."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "operacion_emergencia_21",
+    "topic": "Operación de Emergencia",
     "text": "¿Quién es el encargado de sacar la bolsa de señales en caso de evacuación?",
-    "options": ["El comandante.", "El sobrecargo.", "El TCP 1R.", "El TCP 4R."],
-    "correctIndex": 1
+    "options": [
+      "El sobrecargo.",
+      "El TCP 1R.",
+      "El TCP 4R.",
+      "El comandante."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_21",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_22",
+    "topic": "Operación de Emergencia",
     "text": "¿En qué momento se inflarán los chalecos?",
-    "options": ["En el momento de saltar del avión, independientemente de la edad.", "Antes de abandonar el avión, en el caso de un niño mayor de 2 años.", "Antes de abandonar el avión, en el caso de un niño menor de 2 años y en el momento de saltar del avión en el caso de adultos y mayores de 2 años.", "Una vez que estemos en el agua."],
-    "correctIndex": 2
+    "options": [
+      "Antes de abandonar el avión, en el caso de un niño menor de 2 años y en el momento de saltar del avión en el caso de adultos y mayores de 2 años.",
+      "Antes de abandonar el avión, en el caso de un niño mayor de 2 años.",
+      "Una vez que estemos en el agua.",
+      "En el momento de saltar del avión, independientemente de la edad."
+    ],
+    "correctIndex": 0
   },
   {
-    "id": "tcp_22",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_23",
+    "topic": "Operación de Emergencia",
     "text": "En caso de amenaza de explosivo a bordo en vuelo, los TCP a instancias del comandante, deberán:",
-    "options": ["Alertar al pasaje de la situación.", "Realizar una discreta búsqueda en el avión.", "Emitir el callout “CABIN CREW REPORT FOR DUTY”.", "Quedar a la espera de algún movimiento extraño por parte de algún pasajero."],
-    "correctIndex": 2
+    "options": [
+      "Alertar al pasaje de la situación.",
+      "Emitir el callout “CABIN CREW REPORT FOR DUTY”.",
+      "Quedar a la espera de algún movimiento extraño por parte de algún pasajero.",
+      "Realizar una discreta búsqueda en el avión."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_23",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_24",
+    "topic": "Operación de Emergencia",
     "text": "A la orden de “BRACE FOR IMPACT/POSTURA DE IMPACTO”:",
-    "options": ["Los TCP demostrarán cuál es la posición de seguridad a adoptar en caso de impacto.", "Tanto los TCP como los pasajeros adoptarán la posición de seguridad.", "Se emitirá el mensaje correspondiente y se hará una comprobación de la cabina para asegurarnos de que los posaderos hacen uso de los cinturones de seguridad.", "El sobrecargo se dirigirá inmediatamente a cabina de vuelo."],
-    "correctIndex": 1
+    "options": [
+      "Los TCP demostrarán cuál es la posición de seguridad a adoptar en caso de impacto.",
+      "El sobrecargo se dirigirá inmediatamente a cabina de vuelo.",
+      "Tanto los TCP como los pasajeros adoptarán la posición de seguridad.",
+      "Se emitirá el mensaje correspondiente y se hará una comprobación de la cabina para asegurarnos de que los posaderos hacen uso de los cinturones de seguridad."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_24",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_25",
+    "topic": "Operación de Emergencia",
     "text": "Briefing de PSP para ayudar a pasajeros con necesidades especiales:",
-    "options": ["Se le instruirá en la forma de abrir la salida, inflar la rampa y sobre la importancia de agilizar la evacuación.", "Se le informará de que será el primero en salir del avión manteniendo la rampa pegada al suelo y ayudando a salir de la misma.", "Indicará a los pasajeros las salidas a las que hay que dirigirse cuando se dé la orden de evacuación.", "Se sentarán al lado del pasajero que necesite ayuda para facilitar su salida del avión."],
-    "correctIndex": 0
+    "options": [
+      "Se le instruirá en la forma de abrir la salida, inflar la rampa y sobre la importancia de agilizar la evacuación.",
+      "Se le informará de que será el primero en salir del avión manteniendo la rampa pegada al suelo y ayudando a salir de la misma.",
+      "Se sentarán al lado del pasajero que necesite ayuda para facilitar su salida del avión.",
+      "Indicará a los pasajeros las salidas a las que hay que dirigirse cuando se dé la orden de evacuación."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_25",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_26",
+    "topic": "Operación de Emergencia",
     "text": "Briefing de PSP asignado a salidas sin TCP asignado:",
-    "options": ["Se le instruirá en la forma de abrir la salida, inflar la rampa y sobre la importancia de agilizar la evacuación.", "Se le informará de que será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma.", "Indicará a los pasajeros las salidas a las que han de dirigirse cuando se dé la orden de evacuación.", "Indicará a los pasajeros que esas salidas no son aptas para una evacuación."],
+    "options": [
+      "Indicará a los pasajeros las salidas a las que han de dirigirse cuando se dé la orden de evacuación.",
+      "Indicará a los pasajeros que esas salidas no son aptas para una evacuación.",
+      "Se le instruirá en la forma de abrir la salida, inflar la rampa y sobre la importancia de agilizar la evacuación.",
+      "Se le informará de que será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma."
+    ],
     "correctIndex": 2
   },
   {
-    "id": "tcp_26",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_27",
+    "topic": "Operación de Emergencia",
     "text": "Un PSP asignado a una salida operada por un TCP:",
-    "options": ["Será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma.", "Abrirá la salida asignada, inflará la rampa y agilizará la evacuación evitando aglomeraciones.", "Saldrá el primero, llevándose parte del material de emergencia.", "Se hará cargo de pasajeros que necesiten ayuda y los evacuará en primer lugar."],
-    "correctIndex": 1
+    "options": [
+      "Saldrá el primero, llevándose parte del material de emergencia.",
+      "Abrirá la salida asignada, inflará la rampa y agilizará la evacuación evitando aglomeraciones.",
+      "Se hará cargo de pasajeros que necesiten ayuda y los evacuará en primer lugar.",
+      "Será el primero en salir del avión, manteniendo la rampa pegada al suelo y ayudando a salir de la misma."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_27",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_28",
+    "topic": "Operación de Emergencia",
     "text": "En caso de amaraje, la cuerda de amarre que une la rampa-balsa de la barra de sujeción se corta:",
-    "options": ["No existe dicha cuerda de amarre.", "Mediante el cuchillo del que va provisto cada rampa-balsa, por un punto de fractura o tirando de un tirador ubicado dentro del bolsillo próximo a la cuerda.", "Tirando del tirador de desenganche.", "Con el hacha."],
-    "correctIndex": 1
+    "options": [
+      "No existe dicha cuerda de amarre.",
+      "Con el hacha.",
+      "Mediante el cuchillo del que va provisto cada rampa-balsa, por un punto de fractura o tirando de un tirador ubicado dentro del bolsillo próximo a la cuerda.",
+      "Tirando del tirador de desenganche."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_28",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_29",
+    "topic": "Operación de Emergencia",
     "text": "Si un TCP detecta una emergencia médica de gravedad en la que necesite la asistencia de algún otro tripulante:",
-    "options": ["Procederá a solicitar la ayuda de un médico.", "El comandante establecerá contacto por radio con tierra pidiendo consejo médico.", "Realizará una llamada a través del interfono “MEDICAL CASE IN ZONE X”.", "Cumplimentará el impreso 08P51."],
-    "correctIndex": 2
+    "options": [
+      "Cumplimentará el impreso 08P51.",
+      "Realizará una llamada a través del interfono “MEDICAL CASE IN ZONE X”.",
+      "Procederá a solicitar la ayuda de un médico.",
+      "El comandante establecerá contacto por radio con tierra pidiendo consejo médico."
+    ],
+    "correctIndex": 1
   },
   {
-    "id": "tcp_29",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_30",
+    "topic": "Operación de Emergencia",
     "text": "Las radiobalizas portátiles deben sacarse del avión en caso de evacuación.",
-    "options": ["Si, siempre.", "Siempre que no estemos en un aeropuerto.", "Si, siempre y cuando el aterrizaje se efectúe en zona desértica o sin comunicaciones.", "A decisión de los TCP responsables."],
+    "options": [
+      "Si, siempre y cuando el aterrizaje se efectúe en zona desértica o sin comunicaciones.",
+      "Siempre que no estemos en un aeropuerto.",
+      "Si, siempre.",
+      "A decisión de los TCP responsables."
+    ],
     "correctIndex": 0
   },
   {
-    "id": "tcp_30",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_31",
+    "topic": "Operación de Emergencia",
     "text": "Después de recibir la orden de evacuación, el primer mensaje que deben gritar los TCP es:",
-    "options": ["“EVACUACIÓN”.", "“MANTENGAN LA CALMA”.", "“DIRÍJANSE A LAS SALIDAS DE EMERGENCIA”.", "“DESABRÓCHENSE EL CINTURÓN”."],
-    "correctIndex": 0
+    "options": [
+      "“DIRÍJANSE A LAS SALIDAS DE EMERGENCIA”.",
+      "“EVACUACIÓN”.",
+      "“MANTENGAN LA CALMA”.",
+      "“DESABRÓCHENSE EL CINTURÓN”."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_31",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_32",
+    "topic": "Operación de Emergencia",
     "text": "¿Quién ejerce de TCP comunicador en caso de fuego/humo?",
-    "options": ["Cualquier TCP.", "Siempre el sobrecargo.", "El segundo TCP en llegar a la zona afectada.", "El TCP responsable de la zona afectada."],
-    "correctIndex": 3
+    "options": [
+      "El TCP responsable de la zona afectada.",
+      "Siempre el sobrecargo.",
+      "El segundo TCP en llegar a la zona afectada.",
+      "Cualquier TCP."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_32",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_33",
+    "topic": "Operación de Emergencia",
     "text": "¿En qué momento actuaremos sobre los C/B sin autorización del comandante?",
-    "options": ["Nunca.", "Reasentaremos el CB ante un fuego relacionado con equipo eléctrico del avión.", "Por temas de ruidos sacaremos CB siempre que lo consideremos.", "Sacaremos los CB ante un fuego relacionado con equipo eléctrico del avión (galley, hornos,…) y en la preparación del cabina para una evacuación."],
-    "correctIndex": 3
+    "options": [
+      "Sacaremos los CB ante un fuego relacionado con equipo eléctrico del avión (galley, hornos,…) y en la preparación del cabina para una evacuación.",
+      "Nunca.",
+      "Reasentaremos el CB ante un fuego relacionado con equipo eléctrico del avión.",
+      "Por temas de ruidos sacaremos CB siempre que lo consideremos."
+    ],
+    "correctIndex": 0
   },
   {
-    "id": "tcp_33",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_34",
+    "topic": "Operación de Emergencia",
     "text": "¿Qué hay que hacer antes de abrir un lavabo por aviso de humo?",
-    "options": ["Llamar para comprobar si hay alguien dentro.", "Comprobar si la puerta está caliente.", "Sacar el CB del lavabo en cuestión.", "Rociar el marco de la puerta con el extintor."],
-    "correctIndex": 1
+    "options": [
+      "Comprobar si la puerta está caliente.",
+      "Rociar el marco de la puerta con el extintor.",
+      "Sacar el CB del lavabo en cuestión.",
+      "Llamar para comprobar si hay alguien dentro."
+    ],
+    "correctIndex": 0
   },
   {
-    "id": "tcp_34",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_35",
+    "topic": "Operación de Emergencia",
     "text": "¿Qué haremos si la puerta del lavabo con aviso de humo está caliente?",
-    "options": ["Entraremos enseguida, el fuego se está extendiendo.", "Lo rociaremos con agua para evitar la propagación del fuego.", "Traeremos equipo extra antes de entrar. El fuego se encuentra en una etapa crítica.", "Actuaremos como siempre, con calma y serenidad."],
-    "correctIndex": 2
+    "options": [
+      "Actuaremos como siempre, con calma y serenidad.",
+      "Traeremos equipo extra antes de entrar. El fuego se encuentra en una etapa crítica.",
+      "Lo rociaremos con agua para evitar la propagación del fuego.",
+      "Entraremos enseguida, el fuego se está extendiendo."
+    ],
+    "correctIndex": 1
   },
   {
-    "id": "tcp_35",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_36",
+    "topic": "Operación de Emergencia",
     "text": "¿Con qué intención el comandante enciende y apaga la señal de cinturones repetidamente?",
-    "options": ["Para comprobar su funcionamiento correcto en la zona de descanso.", "Para hacer una llamada de urgencia a la tripulación de cabina de pasaje.", "Es la forma de avisar para adoptar la postura de impacto.", "No hay una razón lógica para ese proceder"],
-    "correctIndex": 2
+    "options": [
+      "Es la forma de avisar para adoptar la postura de impacto.",
+      "Para comprobar su funcionamiento correcto en la zona de descanso.",
+      "No hay una razón lógica para ese proceder",
+      "Para hacer una llamada de urgencia a la tripulación de cabina de pasaje."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_36",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_37",
+    "topic": "Operación de Emergencia",
     "text": "En una preparación de cabina para un posible aterrizaje de emergencia, ¿qué haremos con los objetos sueltos que puedan convertirse en proyectiles?",
-    "options": ["Los repartiremos por la cabina de pasaje con el fin de minimizar los riesgos.", "Los colocaremos en aquellas filas que puedan estar desocupadas.", "Debemos colocarlos apoyados contra un mamparo de separación de cabinas para evitar que se desplacen.", "Los pondremos en los lavabos y roperos y después bloquearemos las puertas."],
-    "correctIndex": 2
+    "options": [
+      "Debemos colocarlos apoyados contra un mamparo de separación de cabinas para evitar que se desplacen.",
+      "Los pondremos en los lavabos y roperos y después bloquearemos las puertas.",
+      "Los colocaremos en aquellas filas que puedan estar desocupadas.",
+      "Los repartiremos por la cabina de pasaje con el fin de minimizar los riesgos."
+    ],
+    "correctIndex": 1
   },
   {
-    "id": "tcp_37",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_38",
+    "topic": "Operación de Emergencia",
     "text": "¿Qué posición debe adoptar un tripulante que vaya sentado en un transportín en el sentido de la marcha, en caso de aterrizaje de emergencia?",
-    "options": ["Posición erecta apoyando la cabeza contra el respaldo.", "Cabeza inclinada hacia el pecho y piernas abiertas, con pies apoyados.", "Cabeza inclinada con las manos sujetando la nuca.", "Con las rodillas juntas y los tobillos cruzados."],
-    "correctIndex": 2
+    "options": [
+      "Cabeza inclinada hacia el pecho y piernas abiertas, con pies apoyados.",
+      "Posición erecta apoyando la cabeza contra el respaldo.",
+      "Cabeza inclinada con las manos sujetando la nuca.",
+      "Con las rodillas juntas y los tobillos cruzados."
+    ],
+    "correctIndex": 0
   },
   {
-    "id": "tcp_38",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_39",
+    "topic": "Operación de Emergencia",
     "text": "En caso de amaraje, ¿quién separa la rampa-balsa del avión?",
-    "options": ["El último en embarcar será el tripulante que corte o suelte la cuerda de amarre del avión.", "El PSP de esa rampa-balsa, si lo hubiera, o cualquiera que vea el tirador al efecto.", "El responsable nombrado por el tripulante durante el briefing previo al amaraje.", "No es necesario separar la rampa-balsa del avión nos hace mas visible en caso de búsqueda por el SAR."],
+    "options": [
+      "El responsable nombrado por el tripulante durante el briefing previo al amaraje.",
+      "El último en embarcar será el tripulante que corte o suelte la cuerda de amarre del avión.",
+      "No es necesario separar la rampa-balsa del avión nos hace mas visible en caso de búsqueda por el SAR.",
+      "El PSP de esa rampa-balsa, si lo hubiera, o cualquiera que vea el tirador al efecto."
+    ],
     "correctIndex": 1
   },
   {
-    "id": "tcp_39",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_40",
+    "topic": "Operación de Emergencia",
     "text": "¿Qué posición debe adoptar un tripulante que vaya sentado en un transportín en el sentido contrario de la marcha, en caso de aterrizaje de emergencia?",
-    "options": ["Posición erecta apoyando la cabeza contra el respaldo.", "Cabeza inclinada hacia el pecho y piernas abiertas, con pies apoyados firmemente contra el suelo.", "Cabeza inclinada con las manos sujetando la nuca.", "Con las rodillas juntas y los tobillos cruzados."],
-    "correctIndex": 2
+    "options": [
+      "Con las rodillas juntas y los tobillos cruzados.",
+      "Cabeza inclinada con las manos sujetando la nuca.",
+      "Cabeza inclinada hacia el pecho y piernas abiertas, con pies apoyados firmemente contra el suelo.",
+      "Posición erecta apoyando la cabeza contra el respaldo."
+    ],
+    "correctIndex": 3
   },
   {
-    "id": "tcp_40",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_41",
+    "topic": "Operación de Emergencia",
     "text": "Se denomina briefing NITSA:",
-    "options": ["Al briefing del comandante al sobrecargo antes del vuelo.", "Al briefing de seguridad y salvamento.", "Al briefing comercial.", "Al briefing que da el comandante al sobrecargo incluyendo naturaleza, intenciones, tiempo, específicos y anuncio ante una emergencia y del que el sobrecargo ha de hacer colación."],
-    "correctIndex": 3
+    "options": [
+      "Al briefing comercial.",
+      "Al briefing de seguridad y salvamento.",
+      "Al briefing que da el comandante al sobrecargo incluyendo naturaleza, intenciones, tiempo, específicos y anuncio ante una emergencia y del que el sobrecargo ha de hacer colación.",
+      "Al briefing del comandante al sobrecargo antes del vuelo."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_41",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_42",
+    "topic": "Operación de Emergencia",
     "text": "Dentro de la definición de roles del procedimiento de fuego indica la opción correcta:",
-    "options": ["El TCP activo tiene que protegerse para atacar el fuego inmediatamente y, una vez apagado, avisar al resto de la tripulación para vigilar entre todos que no se reactive.", "Si hubiera otros TCP, estos estarán exentos de funciones y proseguirán realizando funciones comerciales.", "El TCP comunicador estará listo para sustituir al TCP activo e intercambiar funciones cuando se requiera.", "El TCP asistente, además de suministrar equipo extra contra incendios, ayudará en la extinción y retirará el material inflamable de la zona, estando preparado para sustituir al TCP activo cuando se requiera."],
-    "correctIndex": 0
+    "options": [
+      "El TCP comunicador estará listo para sustituir al TCP activo e intercambiar funciones cuando se requiera.",
+      "El TCP activo tiene que protegerse para atacar el fuego inmediatamente y, una vez apagado, avisar al resto de la tripulación para vigilar entre todos que no se reactive.",
+      "El TCP asistente, además de suministrar equipo extra contra incendios, ayudará en la extinción y retirará el material inflamable de la zona, estando preparado para sustituir al TCP activo cuando se requiera.",
+      "Si hubiera otros TCP, estos estarán exentos de funciones y proseguirán realizando funciones comerciales."
+    ],
+    "correctIndex": 2
   },
   {
-    "id": "tcp_42",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_43",
+    "topic": "Operación de Emergencia",
     "text": "En el procedimiento de descenso de emergencia ante una descompresión rápida indica la opción correcta:",
-    "options": ["Lo primero que escucharemos será la notificación del inicio de dicho procedimiento, por lo que, aunque veamos caer las máscaras debemos esperar instrucciones de cabina de vuelo.", "Si después del consiguiente viraje y descenso, fase en la que pueden producirse considerables fuerza de aceleración observamos que el avión se ha estabilizado, significa que hemos alcanzado el nivel de atmósfera respirable, por lo que dejaremos de utilizar las máscaras de oxígeno.", "La comprobación del estado de los tripulantes de vuelo no es necesaria, pues ellos disponen de full face.", "El callout “CABIN CREW: BREATHABLE ATMOSPHERE, SECURE CABIN!” Nos indica que ya no es necesario utilizar las máscaras de oxígeno y podemos asegurar la cabina."],
-    "correctIndex": 0
-  },
-  {
-    "id": "tcp_43",
-    "topic": "Seguridad",
-    "text": "En caso de despresurización, ¿cuál es el primer callout que oiremos en cabina de pasaje?",
-    "options": ["“CABIN CREW:OXYGEN CHECK”.", "“CABIN CREW: BREATHABLE ATMOSPHERE, SECURE CABIN”.", "“EMERGENCY DESCENT!”", "“CABIN CREW: PASSENGERS OXYGEN CHECK!”."],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_44",
-    "topic": "Seguridad",
-    "text": "Ante el encendido de la señal de cinturones:",
-    "options": ["Me siento y me abrocho los atalajes sin chequear la cabina de pasaje ya que se trata de turbulencia severa.", "Es solo un aviso para el pasaje, nosotros podremos continuar con el servicio comercial.", "Daré los mensajes oportunos sentándome inmediatamente en la primera butaca que encuentre libre.", "El TCP más cercano a una estación de comunicaciones emitirá el mensaje correspondiente y el sobrecargo pedirá información a la tripulación de vuelo para proseguir con el servicio, si este se estuviera llevando a cabo."],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp_45",
-    "topic": "Seguridad",
-    "text": "¿Qué chalecos salvavidas se pueden inflar dentro del avión en caso de amaraje?",
-    "options": ["No se puede inflar ningún chaleco dentro del avión.", "Solo se pueden inflar los chalecos de los tripulantes de vuelo.", "Solo se pueden inflar los chalecos de los tripulantes de cabina de pasajeros.", "Solo se pueden inflar los chalecos de bebés."],
-    "correctIndex": 3
-  },
-  {
-    "id": "tcp_46",
-    "topic": "Seguridad",
-    "text": "En caso de iniciar el procedimiento de fuego/humo en un compartimento superior, ¿cómo determinaría el TCP activo la temperatura y la presencia del fuego?",
-    "options": ["Abriendo ligeramente el compartimento superior podrá insertar la boquilla del extintor.", "Descargando el extintor alrededor del compartimento superior.", "Utilizando el dorso de la mano, tocando el compartimento superior y así determinar la temperatura y la presencia de fuego.", "Abriendo y cerrando rápidamente el compartimento superior tantas veces como fuera necesario para evaluar la situación."],
-    "correctIndex": 2
-  },
-  {
-    "id": "tcp_47",
-    "topic": "Seguridad",
-    "text": "¿En qué posición estará la rampa de la puerta a la que hayamos desplazado el paquete sospechoso en caso de amenaza de bomba?",
-    "options": ["Armada.", "Desarmada.", "Dependiendo de la fase del vuelo.", "No es relevante."],
+    "options": [
+      "La comprobación del estado de los tripulantes de vuelo no es necesaria, pues ellos disponen de full face.",
+      "El callout “CABIN CREW: BREATHABLE ATMOSPHERE, SECURE CABIN!” Nos indica que ya no es necesario utilizar las máscaras de oxígeno y podemos asegurar la cabina.",
+      "Lo primero que escucharemos será la notificación del inicio de dicho procedimiento, por lo que, aunque veamos caer las máscaras debemos esperar instrucciones de cabina de vuelo.",
+      "Si después del consiguiente viraje y descenso, fase en la que pueden producirse considerables fuerza de aceleración observamos que el avión se ha estabilizado, significa que hemos alcanzado el nivel de atmósfera respirable, por lo que dejaremos de utilizar las máscaras de oxígeno."
+    ],
     "correctIndex": 1
   },
   {
-    "id": "tcp_48",
-    "topic": "Seguridad",
-    "text": "¿Cómo actuaremos si al abrir una puerta en operación de emergencia y al volver a comprobar las condiciones exteriores advertimos que la rampa no se hincha?",
-    "options": ["Bloquear la salida, redirigirlo al pasaje a otra puerta, con órdenes claras, concisas y positivas, gestionando el control de multitudes.", "Cerrar la puerta.", "Actuar sobre el tirador PULL TO INFLATE.", "Informar al piloto al mando."],
-    "correctIndex": 0
+    "id": "operacion_emergencia_44",
+    "topic": "Operación de Emergencia",
+    "text": "En caso de despresurización, ¿cuál es el primer callout que oiremos en cabina de pasaje?",
+    "options": [
+      "“CABIN CREW: BREATHABLE ATMOSPHERE, SECURE CABIN”.",
+      "“EMERGENCY DESCENT!”",
+      "“CABIN CREW: PASSENGERS OXYGEN CHECK!”.",
+      "“CABIN CREW:OXYGEN CHECK”."
+    ],
+    "correctIndex": 1
   },
   {
-    "id": "tcp_49",
-    "topic": "Seguridad",
+    "id": "operacion_emergencia_45",
+    "topic": "Operación de Emergencia",
+    "text": "Ante el encendido de la señal de cinturones:",
+    "options": [
+      "Daré los mensajes oportunos sentándome inmediatamente en la primera butaca que encuentre libre.",
+      "El TCP más cercano a una estación de comunicaciones emitirá el mensaje correspondiente y el sobrecargo pedirá información a la tripulación de vuelo para proseguir con el servicio, si este se estuviera llevando a cabo.",
+      "Es solo un aviso para el pasaje, nosotros podremos continuar con el servicio comercial.",
+      "Me siento y me abrocho los atalajes sin chequear la cabina de pasaje ya que se trata de turbulencia severa."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_46",
+    "topic": "Operación de Emergencia",
+    "text": "¿Qué chalecos salvavidas se pueden inflar dentro del avión en caso de amaraje?",
+    "options": [
+      "Solo se pueden inflar los chalecos de los tripulantes de cabina de pasajeros.",
+      "Solo se pueden inflar los chalecos de bebés.",
+      "Solo se pueden inflar los chalecos de los tripulantes de vuelo.",
+      "No se puede inflar ningún chaleco dentro del avión."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_47",
+    "topic": "Operación de Emergencia",
+    "text": "En caso de iniciar el procedimiento de fuego/humo en un compartimento superior, ¿cómo determinaría el TCP activo la temperatura y la presencia del fuego?",
+    "options": [
+      "Descargando el extintor alrededor del compartimento superior.",
+      "Utilizando el dorso de la mano, tocando el compartimento superior y así determinar la temperatura y la presencia de fuego.",
+      "Abriendo y cerrando rápidamente el compartimento superior tantas veces como fuera necesario para evaluar la situación.",
+      "Abriendo ligeramente el compartimento superior podrá insertar la boquilla del extintor."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "operacion_emergencia_48",
+    "topic": "Operación de Emergencia",
+    "text": "¿En qué posición estará la rampa de la puerta a la que hayamos desplazado el paquete sospechoso en caso de amenaza de bomba?",
+    "options": [
+      "Armada.",
+      "No es relevante.",
+      "Dependiendo de la fase del vuelo.",
+      "Desarmada."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "operacion_emergencia_49",
+    "topic": "Operación de Emergencia",
+    "text": "¿Cómo actuaremos si al abrir una puerta en operación de emergencia y al volver a comprobar las condiciones exteriores advertimos que la rampa no se hincha?",
+    "options": [
+      "Informar al piloto al mando.",
+      "Bloquear la salida, redirigirlo al pasaje a otra puerta, con órdenes claras, concisas y positivas, gestionando el control de multitudes.",
+      "Actuar sobre el tirador PULL TO INFLATE.",
+      "Cerrar la puerta."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "operacion_emergencia_50",
+    "topic": "Operación de Emergencia",
     "text": "Según los roles que adquiere un TCP ante un fuego, ¿podría el TCP comunicador sustituir en algún momento al TCP asistente?",
-    "options": ["No.", "Si.", "No, salvo que el activo necesite ser sustituido.", "Solo cuando lo autorice el comandante."],
+    "options": [
+      "No.",
+      "No, salvo que el activo necesite ser sustituido.",
+      "Solo cuando lo autorice el comandante.",
+      "Si."
+    ],
     "correctIndex": 0
   }
 ]

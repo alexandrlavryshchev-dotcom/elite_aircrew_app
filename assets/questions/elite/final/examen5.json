@@ -213,7 +213,7 @@
     "topic": "examen flaps y movimientos",
     "text": "Para gente sin patología auditiva, se recomienda realizar la Maniobra de Valsalva:",
     "options": ["Durante los ascensos", "Durante el vuelo en general", "Durante los descensos", "Tanto en los ascensos como en los descensos"],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "examen5_29",
@@ -258,7 +258,7 @@
       "Signos cutáneos de la enfermedad descompresiva (EDC)",
       "Signos neurológicos de la enfermedad descompresiva (EDC)"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "examen5_34",
@@ -296,14 +296,14 @@
     "topic": "examen flaps y movimientos",
     "text": "¿Puede un pasajero subir al avión en su equipaje de mano una caja de fósforos de seguridad?",
     "options": ["No puede llevarlo nunca", "Sí, pero tiene que informar al comandante", "Sí, siempre que no lo utilice", "Sí, puede llevarlo sin problema"],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "examen5_38",
     "topic": "examen flaps y movimientos",
     "text": "Hablando de etiquetas de riesgo es correcto decir:",
     "options": ["Que tienen forma cuadrada", "Que tienen forma circular", "Que tienen forma de rombo", "Que tienen forma triangular"],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "examen5_39",
@@ -367,7 +367,7 @@
     "topic": "examen flaps y movimientos",
     "text": "¿Qué nombre reciben las máscaras de colocación rápidas para los pilotos ubicadas en cockpit?",
     "options": ["MCR", "PSE", "APU", "QDM"],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "examen5_46",
@@ -393,14 +393,14 @@
       "Cuando esta se aleje a más de 50NM de la costa",
       "Cuando esta se aleje a más de 400NM de la costa"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "examen5_49",
     "topic": "examen flaps y movimientos",
     "text": "Las aeronaves deben ir provistas de, como mínimo, un transmisor de emergencia capaz de transmitir en las frecuencias civiles:",
     "options": ["121.5 y 243.0 Mhz", "121.5 y 406 Mhz", "121.5/406 y 243.0 Mhz", "121.0/243.5 y 406 Mhz"],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "examen5_50",
